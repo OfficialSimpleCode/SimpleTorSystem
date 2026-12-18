@@ -1,18 +1,37 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
-B=c[0]
-C=c[2]
-A=c[740]
-var z=a.updateTypes([]);(function constants(){A.bez=new B.y(1,1,0.9725490196078431,0.8823529411764706,C.l)
-A.bxv=new B.y(1,1,0.9254901960784314,0.7019607843137254,C.l)
-A.bvE=new B.y(1,1,0.8784313725490196,0.5098039215686274,C.l)
-A.bv8=new B.y(1,1,0.8352941176470589,0.30980392156862746,C.l)
-A.bBU=new B.y(1,1,0.792156862745098,0.1568627450980392,C.l)
-A.biJ=new B.y(1,1,0.7568627450980392,0.027450980392156862,C.l)
-A.bBR=new B.y(1,1,0.7019607843137254,0,C.l)
-A.afp=new B.y(1,1,0.6274509803921569,0,C.l)
-A.bwr=new B.y(1,1,0.5607843137254902,0,C.l)
-A.bnU=new B.y(1,1,0.43529411764705883,0,C.l)
-A.dzA=new B.x([50,A.bez,100,A.bxv,200,A.bvE,300,A.bv8,400,A.bBU,500,A.biJ,600,A.bBR,700,A.afp,800,A.bwr,900,A.bnU],B.t("x<A,y>"))
-A.Bj=new B.qH(A.dzA,1,1,0.7568627450980392,0.027450980392156862,C.l)})()};
-(a=>{a["7OIFFWFijg/KGFNGq5L/CAKmE/c="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
+kzx(d){var x,w,v,u,t,s,r=null,q="dd-MM-yyyy",p=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0),o=Date.now()
+o=A.fv(A.L(q,r).ao(A.L(q,r).E(new A.Y(o,0,!1)),!1,!1),A.ac(7,0,0,0,0,0))
+A.a0(0,1,1,0,0,0,0,0)
+A.a0(0,1,1,0,0,0,0,0)
+A.ZS()
+x=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0)
+w=Date.now()
+w=A.fv(A.L(q,r).ao(A.L(q,r).E(new A.Y(w,0,!1)),!1,!1),A.ac(30,0,0,0,0,0))
+A.a0(0,1,1,0,0,0,0,0)
+A.a0(0,1,1,0,0,0,0,0)
+A.ZS()
+v=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0)
+u=Date.now()
+u=A.i8(A.L(q,r).ao(A.L(q,r).E(new A.Y(u,0,!1)),!1,!1)).CJ(0,-1)
+u.a===$&&A.a()
+u=u.w
+u===$&&A.a()
+u=A.fh(u,r,r,r,r,r,r,r,r,r)
+A.a0(0,1,1,0,0,0,0,0)
+A.a0(0,1,1,0,0,0,0,0)
+A.ZS()
+t=$.x().a.U
+s=$.aY().x1$.a.gaY()
+t=t.b.n(0,s)?"fromBeginOfBusiness":"fromBeginOfWorker"
+s=Date.now()
+s=A.L(q,r).ao(A.L(q,r).E(new A.Y(s,0,!1)),!1,!1)
+A.a0(0,1,1,0,0,0,0,0)
+A.a0(0,1,1,0,0,0,0,0)
+A.ZS()
+return A.b([new A.uu("last7Days",new A.d9(o,p,r),!0,r),new A.uu("last30Days",new A.d9(w,x,r),!0,r),new A.uu("lastYear",new A.d9(u,v,r),!0,r),new A.uu(t,new A.d9(d,s,r),!0,r)],y.d)}}
+A=c[0]
+B=a.updateHolder(c[672],B)
+var z=a.updateTypes([])
+var y={d:A.t("z<uu>")}};
+(a=>{a["ZZpkEctMWxvW1s44BuZbHO8idcA="]=a.current})($__dart_deferred_initializers__);

@@ -1,6 +1,17 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
-A=c[0]
-B=c[713]
-var z=a.updateTypes([]);(function constants(){B.r9=new A.ag(62625,"MaterialIcons",null,!1)})()};
-(a=>{a["4C82hJo1B5Cm7snRcpBgpMPCl+M="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var C,A={
+kz_(d,e){var y=d.k3
+if(y==null)return B.c1c
+return y.az(e)?B.c1b:B.asV},
+bi9:function bi9(d,e){this.a=d
+this.b=e}},B
+C=c[0]
+A=a.updateHolder(c[721],A)
+B=c[1300]
+A.bi9.prototype={
+O(){return"CustomerTermsStatus."+this.b}}
+var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
+y(A.bi9,C.ho)})();(function constants(){B.c1b=new A.bi9(0,"signed")
+B.asV=new A.bi9(1,"signedOlderVersion")
+B.c1c=new A.bi9(2,"notSigned")})()};
+(a=>{a["iRShI56O+UwNFwHnNgYq8wJpt/s="]=a.current})($__dart_deferred_initializers__);

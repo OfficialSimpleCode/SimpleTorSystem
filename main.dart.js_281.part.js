@@ -1,47 +1,67 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,D,C={
-aI6(d,e,f,g,h){var x=0,w=A.l(y.b),v,u,t
-var $async$aI6=A.h(function(i,j){if(i===1)return A.i(j,w)
-for(;;)switch(x){case 0:x=6
-return A.c(A.aQ(e,A.aP("paymentRequestPage","")),$async$aI6)
-case 6:x=j===!0?3:5
-break
-case 3:x=$.af?7:9
-break
-case 7:A.ay("paymentRequestPage")
-x=10
-return A.c(A.eE(B.aR,D.js_(d,f,g,h),e,null),$async$aI6)
-case 10:u=j
-x=8
-break
-case 9:u=y.b
-t=A.agL($.lL(),new C.iOm(h,g,d,f),A.a6(0,0,0,500,0,0),!1,B.nc,u)
-x=11
-return A.c(y.a.b(t)?t:A.eQ(t,u),$async$aI6)
-case 11:u=j
-case 8:v=u
-x=1
-break
-x=4
-break
-case 5:new A.R(A.d("thereIsProblem",null,null,!0),B.r,B.u,B.v,e).A()
-case 4:case 1:return A.j(v,w)}})
-return A.k($async$aI6,w)},
-iOm:function iOm(d,e,f,g){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={bqU:function bqU(d,e,f,g,h,i){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.r=h
+_.a=i},cym:function cym(d,e,f,g){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.a=g},cyz:function cyz(d,e,f){this.c=d
+this.d=e
+this.a=f},fuB:function fuB(d){this.a=d},cys:function cys(d,e,f,g){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.a=g},
+m9I(d){var x=null,w=d.length
+if(w>C.c.gad(E.JG))return A.d("toLong",x,x,!0)
+if(w<10)return A.d("toShort",x,x,!0)
+return x},
+m9K(d){var x,w=null,v=d.length
+if(v>11)return A.d("toLong",w,w,!0)
+if(C.k.n(d," "))return A.d("cantWriteSpaces",w,w,!0)
+x=A.b6("^[A-Za-z\\s]+$",!0,!1,!1,!1)
+if(!x.b.test(d))return A.d("canContainOnlyEnglishChars",w,w,!0)
+if(v<3)return A.d("toShort",w,w,!0)
+return w}},D,E
 A=c[0]
-B=c[2]
-D=c[242]
-C=a.updateHolder(c[659],C)
-var z=a.updateTypes(["aCi()"])
-C.iOm.prototype={
-$0(){var x=this
-A.ay("paymentRequestPage")
-return D.js_(x.c,x.d,x.b,x.a)},
-$S:z+0};(function inheritance(){var x=a.inherit
-x(C.iOm,A.aI)})()
-var y={a:A.t("ak<@>"),b:A.t("@")}};
-(a=>{a["DRUaLKQdIv5PlMsz5KCM09FsU9I="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+B=a.updateHolder(c[614],B)
+D=c[1388]
+E=c[1324]
+B.bqU.prototype={
+k(d){var x=this,w=null,v=x.f
+return A.a3(!0,C.q,w,w,C.G,w,new A.F(D.c6q,A.G(A.b([new A.aX(C.az,w,w,A.u(A.d("senderNameExplain",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,14,w,w,!1,""),w),new A.n(w,5,w,w),new B.cys(v,x.d,!1,w),new A.n(w,10,w,w),new A.aX(C.az,w,w,A.u(A.d("messageContent",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,14,w,w,!1,""),w),new A.n(w,5,w,w),new B.cym(v,x.c,!1,w),new A.n(w,15,w,w),new B.cyz(x.e,!1,w),new A.n(w,10,w,w)],y.e),C.e,w,C.d,C.j,w,C.f),w),w,0,"",!1,w,w,w,C.d,!1,w,w,!0,!0,w,w,w,w,!1,w,w,w,w,w)}}
+B.cym.prototype={
+k(d){var x,w,v,u,t=null,s=this.c
+if(!s){x=$.hP()
+w=x.w
+w===$&&A.a()
+w=w.a.a===""&&!x.y}else w=!1
+v=A.d("messageExample",t,t,!1)
+u=C.c.gad(E.JG)
+return A.d_(!1,w,t,A.dB(A.q(d)).L(0.7),!0,t,t,this.d,t,t,t,t,v,t,B.mND(),t,t,t,!0,t,u,12,4,!1,t,t,t,t,!0,t,t,!1,t,s,t,!0,!0,!0,!0,!0,!1,t,t,t,C.aD,t,t,t,C.dA)}}
+B.cyz.prototype={
+k(d){return new A.w(this.c,new B.fuB(this),null,null,y.h)}}
+B.cys.prototype={
+k(d){var x=null
+return A.d_(!1,!1,x,A.dB(A.q(d)).L(0.7),!0,x,x,this.d,x,x,x,x,"SimpleTor",x,B.mNE(),x,x,x,!1,x,11,x,x,!1,x,x,x,x,!0,x,x,!1,x,this.c,x,!0,!0,!0,!0,!0,!1,x,x,x,C.aD,x,x,x,C.li)}}
+var z=a.updateTypes(["m?(m?)"])
+B.fuB.prototype={
+$3(d,e,f){var x,w,v=null,u=A.q(d).ax,t=u.CW
+u=t==null?u.y:t
+t=A.d("maxLengthMessageCampaign",v,v,!0)
+x=A.d(e===1?"maxLengthOneMessageCampaignExplain":"maxLengthMessageCampaignExplain",v,v,!1)
+w=C.i.m(e)
+return A.a6(v,v,0.3,v,v,A.b3(!1,!1,!1,C.d,C.e,v,!0,!1,!1,!1,v,v,8,!1,!0,!0,!1,!0,v,!1,new A.D(15,10,15,10),v,5,v,v,!1,A.a1(x,"COUNTER",w),!1,v,v,v,13,A.u(C.i.m(e),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,13,v,v,!1,""),v,v,t,15,v,0,v),C.o,u,v,0,!1,v,v,v,v,v,!1,v,v,v,v,v,!1,!1,!1,v)},
+$S:298};(function installTearOffs(){var x=a._static_1
+x(B,"mND","m9I",0)
+x(B,"mNE","m9K",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.o,[B.bqU,B.cym,B.cyz,B.cys])
+w(B.fuB,A.aH)})()
+A.au(b.typeUniverse,JSON.parse('{"bqU":{"o":[],"e":[]},"cym":{"o":[],"e":[]},"cyz":{"o":[],"e":[]},"cys":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),h:A.t("w<y>")};(function constants(){D.c6q=new A.D(20,20,20,8)})()};
+(a=>{a["0XHuEeA6+uzQD8gCbRyYgh926VM="]=a.current})($__dart_deferred_initializers__);

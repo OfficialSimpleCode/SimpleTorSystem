@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Simple Tor</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #1c1c23;
+        color: #fff;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 0 24px;
+        box-sizing: border-box;
+      }
+      p {
+        margin: 6px 0;
+        font-size: 16px;
+        opacity: 0.85;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Return page of an external sign-in opened by flutter_web_auth_2 on web
+      (Google / Outlook calendar connect): the server redirects the sign-in tab
+      here, on the app's own origin, instead of to the mobile apps' custom URL
+      scheme. The page hands its own URL (the result is in the query string)
+      back to the app tab that is waiting in FlutterWebAuth2.authenticate, then
+      closes itself. Same-origin only: nothing is posted to another origin.
+    -->
+    <div>
+      <p>ההתחברות הושלמה. אפשר לסגור את החלון ולחזור ל-Simple Tor.</p>
+      <p dir="ltr">Sign-in complete. You can close this window.</p>
+    </div>
+    <script>
+      (function () {
+        var message = { "flutter-web-auth-2": window.location.href };
+
+        if (window.opener) {
+          window.opener.postMessage(message, window.location.origin);
+        } else if (window.parent && window.parent !== window) {
+          window.parent.postMessage(message, window.location.origin);
+        } else {
+          // Opened with "noopener" (the default of url_launcher): the app tab
+          // polls this key.
+          try {
+            localStorage.setItem("flutter-web-auth-2", window.location.href);
+          } catch (e) {}
+        }
+        window.close();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,36 +1,30 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,D,A={
-jUx(d,e,f,g,h){return new A.bRN(e,g,f,h,d,null)},
-bRN:function bRN(d,e,f,g,h,i){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.f=g
-_.r=h
-_.a=i},
-dSE:function dSE(d){this.a=d},
-dSF:function dSF(d){this.a=d}},E
-B=c[0]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
+bX5(d,e){var x=0,w=A.k(y.e),v,u,t
+var $async$bX5=A.f(function(f,g){if(f===1)return A.h(g,w)
+for(;;)switch(x){case 0:u=e.aB
+t=$.x().a.K.h(0,C.lp)
+if(u<(t==null?0:t)){v=!1
+x=1
+break}x=3
+return A.c(B.dKx(d),$async$bX5)
+case 3:v=!0
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$bX5,w)},
+dKx(d){var x=0,w=A.k(y.f),v
+var $async$dKx=A.f(function(e,f){if(e===1)return A.h(f,w)
+for(;;)switch(x){case 0:x=3
+return A.c(A.jP(d,A.d("forMoreClientsSub",null,null,!0),!1,null,!0),$async$dKx)
+case 3:v=f
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$dKx,w)}}
+A=c[0]
 C=c[2]
-D=c[587]
-A=a.updateHolder(c[172],A)
-E=c[787]
-A.bRN.prototype={
-l(d){var x,w=this,v=null,u=w.r,t=B.d("contact",v,v,!1),s=w.f
-if(s==null)s=B.d("contactBusinessOwner",v,v,!1)
-x=B.b([],y.a)
-if(w.d)x.push(new D.ajS(C.hW,B.d("sendMessage",v,v,!0),new A.dSE(w),v,u,v))
-if(w.e)x.push(new D.ajS(C.a2S,B.d("call",v,v,!1),new A.dSF(w),v,u,v))
-return D.dlx(E.agj,u,C.aqG,x,s,t)}}
+B=a.updateHolder(c[723],B)
 var z=a.updateTypes([])
-A.dSE.prototype={
-$0(){return $.k4().WP(this.a.c)},
-$S:0}
-A.dSF.prototype={
-$0(){return $.k4().u3(this.a.c)},
-$S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.bRN,B.r)
-w(B.aI,[A.dSE,A.dSF])})()
-B.av(b.typeUniverse,JSON.parse('{"bRN":{"r":[],"f":[]}}'))
-var y={a:B.t("C<f>")}};
-(a=>{a["zOiEfHIe6uBHEHlfvu0Jz5JFy4Q="]=a.current})($__dart_deferred_initializers__);
+var y={e:A.t("B"),f:A.t("~")}};
+(a=>{a["fNAvBTmNME0W/lTmgYwGu81bnPk="]=a.current})($__dart_deferred_initializers__);

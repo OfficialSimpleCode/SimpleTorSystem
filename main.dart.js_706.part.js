@@ -1,28 +1,70 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,D={
-a9s(d,e,f,g,h,i){var x=0,w=A.l(y.b),v
-var $async$a9s=A.h(function(j,k){if(j===1)return A.i(k,w)
-for(;;)switch(x){case 0:x=3
-return A.c(A.aQ(d,A.aP("customerPage","")),$async$a9s)
-case 3:if(k!==!0){new A.R(A.d("thereIsProblem",null,null,!0),B.r,B.u,B.v,d).A()
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,D,C={
+aCO(d,e,f,g,h){var x=0,w=A.k(y.f),v,u,t
+var $async$aCO=A.f(function(i,j){if(i===1)return A.h(j,w)
+for(;;)switch(x){case 0:x=e.a===1?3:4
+break
+case 3:u={}
+u.a=null
+t=A.R(d,!1)
+x=5
+return A.c(A.aM("assets/animations/success_animation.json.zip",d,!1,B.O,C.dIz(new A.a7(e,A.K(e).j("a7<2>")).ga2(0),f,g,null,h).Y(new C.jWS(u),y.e),"",null,t,!0,null,!0,!0,null,!1,B.P,!1).ag(),$async$aCO)
+case 5:u=u.a
+if(u==null){new A.S(A.d("invoiceNotFound",null,null,!1),B.r,B.t,B.u,d).v()
+x=1
+break}x=6
+return A.c(A.aut(d,!h,u,null),$async$aCO)
+case 6:x=1
+break
+case 4:x=7
+return A.c(A.aP(d,A.aO("invoicesReferencePicker","")),$async$aCO)
+case 7:if(j!==!0){new A.S(A.d("thereIsProblem",null,null,!0),B.r,B.t,B.u,d).v()
 v=null
 x=1
-break}x=$.af?4:6
-break
-case 4:A.ay("customerPage")
-x=7
-return A.c(A.eE(null,C.jlO(e,f,g,h,i),d,null),$async$a9s)
-case 7:x=5
-break
-case 6:A.ay("customerPage")
+break}A.ay("invoicesReferencePicker")
 x=8
-return A.c(A.fY(d,null,C.jlO(e,f,g,h,i)),$async$a9s)
-case 8:case 5:case 1:return A.j(v,w)}})
-return A.k($async$a9s,w)}},C
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,D.lpB(e,null,f,g,h),1,!0).b3(),$async$aCO)
+case 8:v=j
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$aCO,w)},
+dIz(d,e,f,g,h){var x=0,w=A.k(y.o),v,u,t,s,r
+var $async$dIz=A.f(function(i,j){if(i===1)return A.h(j,w)
+for(;;)switch(x){case 0:x=h?3:5
+break
+case 3:u=$.du()
+t=d.a
+s=d.b
+r=A.L("MM-yyyy",null).E(s)
+x=6
+return A.c(u.a1P(s,d.r,t,r,d.c),$async$dIz)
+case 6:r=j
+t=r
+x=4
+break
+case 5:u=$.du()
+t=d.a
+s=d.b
+x=7
+return A.c(u.PL(t,A.L("MM-yyyy",null).E(s),e,f),$async$dIz)
+case 7:s=j
+t=s
+case 4:v=t
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$dIz,w)},
+jWS:function jWS(d){this.a=d}}
 A=c[0]
 B=c[2]
-D=a.updateHolder(c[676],D)
-C=c[369]
+D=c[312]
+C=a.updateHolder(c[734],C)
 var z=a.updateTypes([])
-var y={b:A.t("~")}};
-(a=>{a["PGlva9eEWipy1e1OdjnKhp7oZCg="]=a.current})($__dart_deferred_initializers__);
+C.jWS.prototype={
+$1(d){this.a.a=d
+return d!=null},
+$S:552};(function inheritance(){var x=a.inherit
+x(C.jWS,A.aH)})()
+var y={e:A.t("B"),o:A.t("ee?"),f:A.t("~")}};
+(a=>{a["x05I3hf2x62cREykIRqqwLyo840="]=a.current})($__dart_deferred_initializers__);

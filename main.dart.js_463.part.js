@@ -1,20 +1,69 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,D,B={bg8:function bg8(d,e){this.c=d
-this.a=e}},C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,B={ble:function ble(d){this.a=d},cks:function cks(d){this.a=d},eRR:function eRR(d){this.a=d},bDd:function bDd(d){this.a=d},hEC:function hEC(d){this.a=d},bkX:function bkX(d,e,f){this.c=d
+this.d=e
+this.a=f},eTS:function eTS(d){this.a=d}},D,F
 A=c[0]
-D=c[2]
-B=a.updateHolder(c[466],B)
-C=c[965]
-B.bg8.prototype={
-l(d){var y,x=null,w=A.q(d).ax,v=w.cx
-w=v==null?w.z:v
-v=A.q(d).ax
-y=v.CW
-v=y==null?v.y:y
-return A.cG(!1,v,w,!1,x,D.fE,!0,!1,!0,!1,x,x,x,x,!0,this.c,!1,x,!1,x,x,0.55,x,x,22,x,!1,x,x)}}
-var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.bg8,A.r)})()
-A.av(b.typeUniverse,JSON.parse('{"bg8":{"r":[],"f":[]}}'));(function constants(){C.alG=new A.a5B(0,null,null,null,null,null)
-C.amt=new A.z(0,40,0,40)
-C.LI=new A.z(12,4,12,20)})()};
-(a=>{a["+caZ+qmXm538evxOfvmA/+SgQDg="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+E=c[919]
+B=a.updateHolder(c[607],B)
+D=c[1386]
+F=c[838]
+B.ble.prototype={
+k(d){var x=null,w=A.q(d).ax.k2
+$.dj()
+return new A.hD(w,A.a6(x,x,0.3,x,x,new A.aX(C.q,x,x,new A.bh(new B.cks(x),!0,!0,x,C.d,x),x),C.o,w,x,0,!1,x,x,x,x,x,!1,x,x,A.mM(d),0,x,!1,!1,!1,x),x)}}
+B.cks.prototype={
+k(d){var x=null
+return A.eO(x,C.cF,!1,0.7,!0,x,x,new B.eRR(d),x,x,x,x,A.d("editYourTickets",x,x,!0))}}
+B.bDd.prototype={
+k(d){var x=null,w=A.d("noAvailableTickets",x,x,!0),v=A.d("hereYouCanChooseATicketYouPrepareFromAdvance",x,x,!0)
+return F.nQ(A.d("addTicket",x,x,!0),"assets/animations/empty_animation.json.zip",x,x,C.aP,new B.hEC(d),x,v,w)}}
+B.bkX.prototype={
+k(d){var x,w,v,u=null,t=this.c
+if(t){x=A.q(d).ax
+w=x.CW
+x=w==null?x.y:w}else x=u
+w=A.d("withoutTicket",u,u,!1)
+v=y.e
+x=A.a3(!0,C.q,u,u,C.G,u,A.b3(!1,!0,!1,C.d,C.e,u,!0,!0,!0,!1,u,u,8,!1,!0,!0,!1,!0,new B.eTS(d),t,C.bj,new A.dW(E.uF,new A.ak(D.cjD,24,!1,1,!1,!1,!1,C.I,u),u,u,!1,u),10,u,u,!1,A.d("emptyTicketExplain",u,u,!0),!1,u,u,u,13,A.W(A.b([new A.n(10,u,u,u),C.fS],v),C.e,u,C.d,C.j,0,u,u,C.f),u,u,w,18,u,0,u),x,0,"",!1,u,u,u,C.d,!1,u,new A.D(0,16,0,16),!1,!0,u,u,u,u,!1,u,u,u,u,u)
+return A.G(A.b([x,this.d.length===0?new A.n(u,u,u,u):new A.F(C.eM,A.eg(A.q(d).ax.k3.L(0.2),u,u,u,1.5),u)],v),C.e,u,C.d,C.j,u,C.f)}}
+var z=a.updateTypes([])
+B.eRR.prototype={
+$0(){var x=0,w=A.k(y.f),v,u=this
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:x=3
+return A.c(A.afH(u.a,null),$async$$0)
+case 3:v=e
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$$0,w)},
+$S:2}
+B.hEC.prototype={
+$0(){var x=0,w=A.k(y.b),v,u=this
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:x=3
+return A.c(A.afH(u.a,null),$async$$0)
+case 3:v=e
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$$0,w)},
+$S:8}
+B.eTS.prototype={
+$0(){var x=0,w=A.k(y.f),v,u=this,t
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:t=A.kuC()
+t.Q=1
+A.R(u.a,!1).H(t)
+v=null
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$$0,w)},
+$S:2};(function inheritance(){var x=a.inheritMany
+x(A.o,[B.ble,B.cks,B.bDd,B.bkX])
+x(A.aG,[B.eRR,B.hEC,B.eTS])})()
+A.au(b.typeUniverse,JSON.parse('{"ble":{"o":[],"e":[]},"cks":{"o":[],"e":[]},"bDd":{"o":[],"e":[]},"bkX":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),b:A.t("@"),f:A.t("~")};(function constants(){D.cjD=new A.af(60576,"MaterialIcons",null,!1)})()};
+(a=>{a["40YoVYrlYn2NSHAW+hrsOKgSf5s="]=a.current})($__dart_deferred_initializers__);

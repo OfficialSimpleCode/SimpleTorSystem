@@ -1,50 +1,28 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B={co5:function co5(d,e,f,g,h,i){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h
-_.f=i
-_.w=!1}}
-J=c[1]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
+kys(d,e,f,g){var x,w,v=$.x().a,u=y.c,t=A.p(u,u)
+t.i(0,"businessId",v.rx)
+t.i(0,"workerId",g)
+if(f!=null&&f.length!==0)t.i(0,"treatments",B.m4v(f)+"--1")
+if(e!=null&&e.length!==0)t.i(0,"multiBookingUniqueId",e)
+if(d!=null)t.i(0,"date",d.cY())
+x=t.$ti.j("bw<1,2>")
+w=A.fr(new A.bw(t,x),new B.jvT(),x.j("U.E"),u).bq(0,"&")
+u=v.ay
+return"https://simpletor.app/business/"+(u==null?v.rx:u)+"/order?"+w},
+jvT:function jvT(){},
+m4v(d){var x,w,v,u,t
+for(x=d,w=0;w<3;++w){v=C.aGP[w]
+u=v[0]
+t=v[1]
+x=A.a1(x,u,t)}return x}}
 A=c[0]
-B=a.updateHolder(c[478],B)
-B.co5.prototype={
-c2i(){if(J.p7(this.a.$0()).length===0)return
-this.az5()},
-az5(){var x=0,w=A.m(y.b),v,u=2,t=[],s=[],r=this,q,p,o,n,m,l,k
-var $async$az5=A.i(function(d,e){if(d===1){t.push(e)
-x=u}for(;;)switch(x){case 0:if(r.w){x=1
-break}r.w=!0
-p=r.f
-p.sk(0,!0)
-u=3
-o=r.e
-n=r.d
-m=r.a
-l=r.c
-k=r.b
-case 6:if(!(J.p7(m.$0()).length!==0&&l.$0()&&k.$0()<12)){x=7
-break}q=o.$0()
-x=8
-return A.c(n.$0(),$async$az5)
-case 8:if(J.I(o.$0(),q)){x=7
-break}x=6
-break
-case 7:s.push(5)
-x=4
-break
-case 3:s=[2]
-case 4:u=2
-r.w=!1
-p.sk(0,!1)
-x=s.pop()
-break
-case 5:case 1:return A.k(v,w)
-case 2:return A.j(t.at(-1),w)}})
-return A.l($async$az5,w)}}
-var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.co5,A.ap)})()
-var y={b:A.t("~")}};
-(a=>{a["JKFoYs/bZUkvkIlBYiSMeIE+qys="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+B=a.updateHolder(c[689],B)
+var z=a.updateTypes([])
+B.jvT.prototype={
+$1(d){return d.a+"="+A.v1(2,d.b,C.bL,!1)},
+$S:833};(function inheritance(){var x=a.inherit
+x(B.jvT,A.aH)})()
+var y={c:A.t("m")}};
+(a=>{a["BjL9mmSq96slbr4V1dHAIzDhNDI="]=a.current})($__dart_deferred_initializers__);

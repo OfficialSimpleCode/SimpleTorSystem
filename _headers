@@ -1,0 +1,68 @@
+# Cloudflare Pages response headers (copied verbatim into build/web by `flutter build web`).
+# Docs: https://developers.cloudflare.com/pages/configuration/headers/
+#
+# Semantics that shape this file:
+# - A request inherits the headers of EVERY rule whose pattern matches it.
+# - The same header set by two matching rules is JOINED with ", " (not overridden),
+#   so Cache-Control is set by exactly ONE rule per path below - no rule here may
+#   overlap another that also sets Cache-Control (e.g. never add `/*.js`: it would
+#   also match /app/<hash>/main.dart.js and merge two Cache-Control values).
+# - A splat `*` matches greedily across `/`. Max 100 rules, 2000 chars per line.
+# - Anything not listed (SPA deep links answered with index.html, unknown files)
+#   keeps the Pages default `Cache-Control: public, max-age=0, must-revalidate` + ETag.
+#
+# Security headers. system.simpletor.app and devsystem.simpletor.app send this full set;
+# the ones not listed in a rule below are added by Cloudflare, outside this file:
+#   X-Frame-Options: SAMEORIGIN
+#   Content-Security-Policy: frame-ancestors 'self'
+#   Permissions-Policy: geolocation=(self), camera=(self), microphone=(self)
+#   X-Content-Type-Options: nosniff
+#   Referrer-Policy: strict-origin-when-cross-origin
+#   Strict-Transport-Security: max-age=31536000; includeSubDomains
+# So the site can be framed only by itself, and the camera (QR scanner), microphone and
+# location work only in the page itself or a same-origin frame - never in a cross-origin iframe.
+# Still deliberately NOT set: COOP/COEP and any CSP beyond frame-ancestors (Firebase Auth
+# popups, the calendar sign-in tab returning to /auth.html, HYP payment iframes, in-app browsers).
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Entry points: always revalidate, so a deploy is picked up on the next load.
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/version.json
+  Cache-Control: no-cache
+/flutter_bootstrap.js
+  Cache-Control: no-cache
+
+# Content-hashed app bundle (scripts/web_postbuild.sh): the URL changes on every build.
+/app/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Un-hashed engine / assets: ETag revalidation (304 when unchanged).
+/canvaskit/*
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+/flutter.js
+  Cache-Control: public, max-age=0, must-revalidate
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Static images that rarely change.
+/icons/*
+  Cache-Control: public, max-age=86400
+/splash/*
+  Cache-Control: public, max-age=86400
+/favicon.png
+  Cache-Control: public, max-age=86400
+
+# Universal links / App Links association files (QR web login, /web-login/* only):
+# the extension-less AASA must be served as JSON.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+/.well-known/assetlinks.json
+  Content-Type: application/json
