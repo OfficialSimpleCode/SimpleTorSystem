@@ -4,7 +4,7 @@ this.fqA$=e},hRl:function hRl(){},dBp:function dBp(){},dBq:function dBq(){},
 l1F(d){var x
 if(typeof d!="string"||d.length===0)return null
 x=B.eM(d)
-return x==null?null:x.kh()},
+return x==null?null:x.ki()},
 ato:function ato(d,e){this.a=d
 this.b=e},
 cZ3:function cZ3(d,e){this.a=d
@@ -25,7 +25,7 @@ _.y=m
 _.z=n
 _.Q=o
 _.as=p},
-b3F:function b3F(d,e){this.a=d
+b3G:function b3G(d,e){this.a=d
 this.b=e},
 lLj(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=B.b([],y.Q),h=y.g.a(J.O(d,"sessions"))
 h=J.b8(h==null?D.bW:h)
@@ -106,7 +106,7 @@ return B.a1(w,"HOURS",x)}if(w===1)return f.$1("connectionsOneDayAgo")
 v=f.$1("connectionsDaysAgo")
 w=D.i.m(w)
 return B.a1(v,"DAYS",w)},
-aFv:function aFv(d,e){this.a=d
+aFw:function aFw(d,e){this.a=d
 this.b=e},
 jBd:function jBd(){}},C,E
 J=c[1]
@@ -136,7 +136,7 @@ x=3
 return B.c(u.a.buc(B.r(["session_id",d],y.N,y.z)),$async$aZf)
 case 3:t=r.bQ(f)
 s=J.a2(t)
-v=new A.b3F(J.H(s.h(t,"revoked"),!0),J.H(s.h(t,"instant"),!0))
+v=new A.b3G(J.H(s.h(t,"revoked"),!0),J.H(s.h(t,"instant"),!0))
 x=1
 break
 case 1:return B.i(v,w)}})
@@ -176,7 +176,7 @@ v=v==null?null:v.be().cY()
 x=w.y
 x=x==null?null:x.be().cY()
 return B.r(["session_id",w.a,"client",w.b.b,"platform",w.c.b,"device_name",w.d,"os",w.e,"method",w.f.b,"city",w.r,"country",w.w,"created_at",v,"last_active_at",x,"is_current",w.z,"approved_from_device",w.Q,"app_version",w.as],y.N,y.z)}}
-A.b3F.prototype={
+A.b3G.prototype={
 D(){return B.r(["revoked",this.a,"instant",this.b],y.N,y.z)}}
 A.hRm.prototype={
 D(){var x=this.a,w=B.a9(x).j("a4<1,E<m,@>>")
@@ -186,7 +186,7 @@ A.hRo.prototype={
 b2N(d){return this.cKd(d)},
 cKd(d){var x=0,w=B.k(y.q),v,u=this
 var $async$b2N=B.f(function(e,f){if(e===1)return B.h(f,w)
-for(;;)switch(x){case 0:v=u.bmP$.ki(0,"/user/sessions",B.r(["device_id",d],y.N,y.z))
+for(;;)switch(x){case 0:v=u.bmP$.kj(0,"/user/sessions",B.r(["device_id",d],y.N,y.z))
 x=1
 break
 case 1:return B.i(v,w)}})
@@ -240,7 +240,7 @@ return J.h7(x.a,new A.esj()).gI(0)}}
 A.ca_.prototype={
 k(d){var x=null,w=B.d("connectionsThisDevice",x,x,!1)
 return B.kK(!1,B.q(d).ax.y,!0,x,x,13,C.eyN,w,1,!0,x,D.cx,8,x,!1,x,11.5,!0,0.15,!0)}}
-A.aFv.prototype={
+A.aFw.prototype={
 O(){return"ConnectionDeviceKind."+this.b}}
 var z=a.updateTypes(["B(u7)","E<m,@>(u7)","Y(u7)","y(u7,u7)"])
 A.hRn.prototype={
@@ -269,11 +269,11 @@ $S:z+0}
 A.jBd.prototype={
 $1(d){return d.length!==0},
 $S:14};(function inheritance(){var x=a.mixin,w=a.inheritMany,v=a.inherit
-w(B.ap,[A.hRj,A.hRl,A.hRq,A.dBp,A.u7,A.b3F,A.hRm,A.hRo,A.hRp,A.dBr,A.esf])
+w(B.ap,[A.hRj,A.hRl,A.hRq,A.dBp,A.u7,A.b3G,A.hRm,A.hRo,A.hRp,A.dBr,A.esf])
 w(A.hRl,[A.hRk,A.hRr])
 v(A.dBq,A.dBp)
 v(A.hRi,A.dBq)
-w(B.ho,[A.ato,A.cZ3,A.atp,A.aFv])
+w(B.ho,[A.ato,A.cZ3,A.atp,A.aFw])
 w(B.aH,[A.hRn,A.esh,A.esk,A.esg,A.esj,A.jBd])
 v(A.dBs,A.dBr)
 v(A.cZ4,A.dBs)
@@ -285,10 +285,10 @@ x(A.dBr,A.hRp)
 x(A.dBs,A.hRo)})()
 B.au(b.typeUniverse,JSON.parse('{"ca_":{"o":[],"e":[]}}'))
 var y=(function rtii(){var x=B.t
-return{s:x("z<m>"),Q:x("z<u7>"),C:x("Z<u7>"),f:x("E<@,@>"),q:x("a9b"),N:x("m"),h:x("u7"),a:x("b3F"),U:x("aA<m>"),z:x("@"),S:x("y"),g:x("Z<@>?")}})();(function constants(){var x=a.makeConstList
-C.a4S=new A.aFv(0,"phone")
-C.OX=new A.aFv(1,"tablet")
-C.a4T=new A.aFv(2,"computer")
+return{s:x("z<m>"),Q:x("z<u7>"),C:x("Z<u7>"),f:x("E<@,@>"),q:x("a9b"),N:x("m"),h:x("u7"),a:x("b3G"),U:x("aA<m>"),z:x("@"),S:x("y"),g:x("Z<@>?")}})();(function constants(){var x=a.makeConstList
+C.a4S=new A.aFw(0,"phone")
+C.OX=new A.aFw(1,"tablet")
+C.a4T=new A.aFw(2,"computer")
 C.aox=new A.ca_(null)
 C.diU=x([],y.Q)
 C.e1x={ios:0,android:1,web:2,macos:3,windows:4,other:5}
@@ -309,10 +309,10 @@ C.bcz=new A.ato(5,"other")
 C.dPS=new B.ah(C.e1v,[C.exN,C.exO,C.exP,C.exQ,C.exR,C.bcz],B.t("ah<m,ato>"))
 C.cmL=new B.af(983571,"MaterialIcons",null,!1)
 C.cm5=new B.af(63553,"MaterialIcons",null,!1)
-C.aZ1=new B.A([C.a4S,E.azo,C.OX,C.cmL,C.a4T,C.cm5],B.t("A<aFv,af>"))
+C.aZ1=new B.A([C.a4S,E.azo,C.OX,C.cmL,C.a4T,C.cm5],B.t("A<aFw,af>"))
 C.exM=new A.cZ3(0,"app")
 C.a24=new A.cZ3(1,"web")
 C.eyN=new B.aL("connectionThisDeviceMark",B.t("aL<m>"))})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"n_y","kmc",()=>new A.hRi(new A.hRk(new A.cZ4(B.eo(),B.eo())),new A.hRr(new A.cZ4(B.eo(),B.eo()))))
 x($,"mRB","aoQ",()=>new A.esf())})()};
-(a=>{a["Jrkbd/u4LZKk5bjWGMC/4kais7U="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NY/vAeKXF8GQkRI6kxasf3gBRU0="]=a.current})($__dart_deferred_initializers__);

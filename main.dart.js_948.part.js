@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,E,F,G,H,I,C={
-kI_(d,e){return new C.bdZ(d,e,null)},
-bdZ:function bdZ(d,e,f){this.c=d
+kI_(d,e){return new C.be_(d,e,null)},
+be_:function be_(d,e,f){this.c=d
 this.d=e
 this.a=f},
 d7S:function d7S(){this.c=this.a=null},
@@ -20,7 +20,7 @@ H=c[728]
 I=c[250]
 C=a.updateHolder(c[15],C)
 D=c[843]
-C.bdZ.prototype={
+C.be_.prototype={
 R(){return new C.d7S()}}
 C.d7S.prototype={
 u(){$.be().RG=null
@@ -39,7 +39,7 @@ if(x===!0)return new H.azN(B.Lm,w)
 x=v.a
 if(x==null)return new G.ayV(B.Lm,w)
 if(x.a5!=null)return new C.c6Z(x,w)
-return new I.aSy(x,!0,w,!0,B.ez,w)}return E.C_}}
+return new I.aSz(x,!0,w,!0,B.ez,w)}return E.C_}}
 C.c6Z.prototype={
 k(d){var x=null,w=$.aq.p(),v=$.aq.p(),u=y.e
 w=A.b([new A.dN("assets/animations/delete_user.json.zip",v*0.45,w*0.45,B.aI,x,x),B.d4,A.u(A.d(this.c.K?"thisMultiBookingCanceled":"thisBookingCanceled",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,30,x,x,!1,"")],u)
@@ -80,12 +80,12 @@ $S:26}
 C.fXt.prototype={
 $0(){return $.ie().a9v(this.a,!1)},
 $S:2};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.bdZ,A.V)
+x(C.be_,A.V)
 x(C.d7S,A.X)
 w(A.aH,[C.ijF,C.fXu])
 w(A.o,[C.c6Z,C.cHC])
 x(C.fXt,A.aG)})()
-A.au(b.typeUniverse,JSON.parse('{"bdZ":{"V":[],"e":[]},"d7S":{"X":["bdZ"]},"c6Z":{"o":[],"e":[]},"cHC":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"be_":{"V":[],"e":[]},"d7S":{"X":["be_"]},"c6Z":{"o":[],"e":[]},"cHC":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),d:A.t("w<B>")};(function constants(){D.c60=new A.D(16,12,16,30)
 D.edn=new C.cHC(null)})()};
-(a=>{a["67+ncd0abuKGOBqqKpzHTuyhCQI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["JzErDvY+3gtP6m3XDHnZza+4Ly8="]=a.current})($__dart_deferred_initializers__);

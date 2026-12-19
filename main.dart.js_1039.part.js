@@ -22,7 +22,7 @@ this.b=e},
 ePj:function ePj(d,e,f){this.a=d
 this.b=e
 this.c=f},
-bQ3:function bQ3(d,e){this.a=d
+bQ4:function bQ4(d,e){this.a=d
 this.b=e}},D
 J=c[1]
 A=c[0]
@@ -60,7 +60,7 @@ dlz(d,e){var x,w,v=null
 if(this.r){x=A.q(d).ax
 w=x.CW
 x=w==null?x.y:w}else x=A.q(d).ax.z
-return new A.n(20,20,A.fp(v,!1,x,new A.fX(new C.ePi(this,d),y.d),v,!1,v,v,new C.ePj(this,d,e),v,v,new A.eJ(0,B.ab),v,v,!1,e,v),v)},
+return new A.n(20,20,A.fp(v,!1,x,new A.fX(new C.ePi(this,d),y.d),v,!1,v,v,new C.ePj(this,d,e),v,v,new A.eK(0,B.ab),v,v,!1,e,v),v)},
 cmA(d,e){var x,w,v=null,u=!e
 if(u&&!this.gdlA()){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",v,v,!0),B.r,B.t,B.u,d,!1,v).v()
 return}if(u){x=$.nx()
@@ -75,10 +75,10 @@ if(w.dx!==B.cB)return!0
 x=A.ac(0,0,0,0,0,$.cG().b.RG.id)
 return new A.Y(Date.now(),0,!1).bo(w.c).a>=x.a},
 dut(){var x=null,w=this.c
-if(w.ax)return new C.bQ3(A.d("invoiceCanceled",x,x,!0),B.a1)
+if(w.ax)return new C.bQ4(A.d("invoiceCanceled",x,x,!0),B.a1)
 if(w.z&&w.dx===B.k_){w=A.d("refundInvoice",x,x,!0)
-return new C.bQ3(w,this.d?B.aX:B.a1)}return new C.bQ3(A.d("documentStatus_"+w.p1.b,x,x,!0),w.p1.geV(0))}}
-C.bQ3.prototype={}
+return new C.bQ4(w,this.d?B.aX:B.a1)}return new C.bQ4(A.d("documentStatus_"+w.p1.b,x,x,!0),w.p1.geV(0))}}
+C.bQ4.prototype={}
 var z=a.updateTypes([])
 C.ePl.prototype={
 $3(d,e,f){return new A.w($.nx().c,new C.ePk(this.a,e),null,null,y.e)},
@@ -154,7 +154,7 @@ $S:21};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(C.cjo,A.o)
 w(A.aH,[C.ePl,C.ePk,C.ePg,C.ePi,C.ePj])
 x(C.ePh,A.aG)
-x(C.bQ3,A.ap)})()
+x(C.bQ4,A.ap)})()
 A.au(b.typeUniverse,JSON.parse('{"cjo":{"o":[],"e":[]}}'))
 var y={A:A.t("z<e8>"),u:A.t("z<e>"),x:A.t("l5"),e:A.t("w<b4<m>>"),m:A.t("w<B>"),d:A.t("fX<C?>"),v:A.t("~")}};
-(a=>{a["k0MyzsVMR+qjvbO70lK8KBHifds="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Or1SX9Npq2f2fein+v9A+MydC50="]=a.current})($__dart_deferred_initializers__);

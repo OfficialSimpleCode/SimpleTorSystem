@@ -1,5 +1,5 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,C={beK:function beK(d,e,f){this.c=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,C={beL:function beL(d,e,f){this.c=d
 this.f=e
 this.a=f},ede:function ede(d,e,f){this.a=d
 this.b=e
@@ -17,7 +17,7 @@ B=c[2]
 E=c[813]
 C=a.updateHolder(c[520],C)
 D=c[1372]
-C.beK.prototype={
+C.beL.prototype={
 k(d){var x,w,v,u,t,s,r,q,p=this,o=null
 A.bK(d,!0,y.m)
 x=y.e
@@ -43,7 +43,7 @@ eAZ(d,e){var x=null,w=y.e,v=A.b([],w)
 B.c.B($.m4P,new C.edf(this,v,e))
 return A.aV(A.G(A.b([A.a3(!0,B.q,x,x,B.G,x,new A.F(new A.D(0,13,0,13),new A.ado(x,!1,x),x),x,0,"",!1,x,x,x,B.d,!1,x,x,!1,!1,x,x,x,x,!1,x,x,x,x,x),new A.n(x,20,x,x),new A.aX(B.az,x,x,A.G(A.b([A.u(A.d("forExample",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),new A.n(x,4,x,x),A.e0(B.ai,v,B.b6,B.a9,B.ai,0,0,x)],w),B.V,x,B.d,B.j,x,B.f),x)],w),B.e,x,B.d,B.j,x,B.f),x,x)},
 ck3(d,e,f){var x=f?e:A.d(e,null,null,!1),w=f?new C.edg(this,d,e):null
-return new E.bxp(x,w,!0,new A.aL("keyword-tag-"+e,y.a))},
+return new E.bxq(x,w,!0,new A.aL("keyword-tag-"+e,y.a))},
 aYx(d,e){return this.fa9(d,e)},
 fa9(d,e){var x=0,w=A.k(y.f),v=this,u
 var $async$aYx=A.f(function(f,g){if(f===1)return A.h(g,w)
@@ -73,10 +73,10 @@ C.edg.prototype={
 $0(){return this.a.aYx(this.b,this.c)},
 $S:0};(function installTearOffs(){var x=a._static_1
 x(C,"lau","kAg",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.beK,A.o)
+x(C.beL,A.o)
 w(A.aH,[C.ede,C.edf])
 x(C.edg,A.aG)})()
-A.au(b.typeUniverse,JSON.parse('{"beK":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"beL":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),m:A.t("a9g"),g:A.t("m"),a:A.t("aL<m>"),f:A.t("~")};(function constants(){D.ciP=new A.af(58728,"MaterialIcons",null,!1)
 D.ckZ=new A.af(62283,"MaterialIcons",null,!1)})();(function staticFields(){$.m4P=A.b(["trains","haircut","anatomicBuilding","pilatisMachines","yoga","hairMaster","nailsMaster","coach"],A.t("z<m>"))})()};
-(a=>{a["/V2atTBpe6ADCx5tNOdkUffwzeI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WUFh0YEG2MzJaMsAZk3HK1k9H0E="]=a.current})($__dart_deferred_initializers__);

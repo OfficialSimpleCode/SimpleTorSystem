@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,F,C={boK:function boK(d,e,f){this.c=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,F,C={boL:function boL(d,e,f){this.c=d
 this.d=e
 this.a=f},fi_:function fi_(d,e){this.a=d
 this.b=e},
 jHV(d,e,f){var x=0,w=A.k(y.f),v,u
 var $async$jHV=A.f(function(g,h){if(g===1)return A.h(h,w)
-for(;;)switch(x){case 0:if(e.dx===B.cB){if(!F.bVE(e)){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",null,null,!0),B.r,B.t,B.u,d,!1,null).v()
+for(;;)switch(x){case 0:if(e.dx===B.cB){if(!F.bVF(e)){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",null,null,!0),B.r,B.t,B.u,d,!1,null).v()
 x=1
 break}}else if(!E.kA3(e)){new A.S(A.d("originalTakeFewMinutes",null,null,!0),B.r,B.t,B.u,d,!1,null).v()
 x=1
@@ -22,7 +22,7 @@ F=c[729]
 C=a.updateHolder(c[488],C)
 D=c[878]
 E=c[630]
-C.boK.prototype={
+C.boL.prototype={
 k(d){var x=null
 return A.cT(!0,A.b([new A.n(x,28+$.bf.p()*0.05,x,x),new A.bh(this.dXw(d),!0,!0,x,B.d,x),new A.n(x,$.bf.p()*0.1,x,x),this.dXv(d)],y.e),!0,B.aB,x,x,!1,x,!1)},
 dXw(d){var x,w,v,u,t,s,r,q,p,o=this,n=null
@@ -67,10 +67,10 @@ $S:2}
 C.jHW.prototype={
 $1(d){return!0},
 $S:102};(function inheritance(){var x=a.inherit
-x(C.boK,A.o)
+x(C.boL,A.o)
 x(C.fi_,A.aG)
 x(C.jHW,A.aH)})()
-A.au(b.typeUniverse,JSON.parse('{"boK":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"boL":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),l:A.t("e"),m:A.t("B"),f:A.t("~")};(function constants(){D.ay_=new A.af(57961,"MaterialIcons",null,!1)
 D.clM=new A.af(63199,"MaterialIcons",null,!1)})()};
-(a=>{a["lhBGgGbJdg/awevVPoYLlTUk/B4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["yCr6tTydiew46x66hdenWyMQLFg="]=a.current})($__dart_deferred_initializers__);

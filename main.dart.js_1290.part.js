@@ -1,12 +1,12 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,G,H,I,B={
-lIz(d,e,f){return new B.bAW(d,f,e,null)},
-bAW:function bAW(d,e,f,g){var _=this
+lIz(d,e,f){return new B.bAX(d,f,e,null)},
+bAX:function bAX(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-bPy:function bPy(d){this.d=d
+bPz:function bPz(d){this.d=d
 this.c=this.a=null},
 cQN:function cQN(d){this.a=d},
 cR0:function cR0(d,e){this.c=d
@@ -26,7 +26,7 @@ hsv:function hsv(d){this.a=d},
 hst:function hst(d,e){this.a=d
 this.b=e},
 lIs(){},
-bAS:function bAS(d,e,f,g,h){var _=this
+bAT:function bAT(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -44,7 +44,7 @@ return A.a1(u,"TO",x)},
 mKm(d){var x,w=null,v=d.ax
 if(v==null)return w
 x=A.d("simpleSwitchCreatedAt",w,w,!1)
-v=v.kh()
+v=v.ki()
 v=A.L("dd/M H:mm",w).E(v)
 return A.a1(x,"DATE",v)},
 k92(d){var x=0,w=A.k(y.v),v,u,t
@@ -85,9 +85,9 @@ O=c[1245]
 P=c[626]
 Q=c[838]
 F=c[1044]
-B.bAW.prototype={
-R(){return new B.bPy(new A.d3(0,!0,null,null,null,A.b([],y.l),$.a_()))}}
-B.bPy.prototype={
+B.bAX.prototype={
+R(){return new B.bPz(new A.d3(0,!0,null,null,null,A.b([],y.l),$.a_()))}}
+B.bPz.prototype={
 a6(){var x,w,v,u=this
 u.a9()
 x=$.ap0()
@@ -145,11 +145,11 @@ k(d){var x,w,v,u,t,s=null,r=A.b([],y.u)
 for(x=y.t,w=0;w<4;++w){v=A.a0(2026,1,1,10,0,0,0,0)
 u=A.d("bookingForExample",s,s,!1)
 t=A.b([new A.aeC("",A.d("serviceToExample",s,s,!1))],x)
-r.push(new B.bAS(A.kUW("",s,s,s,s,!1,s,v,"",s,s,s,0,new A.cRm("",u,"","",s,v,s,"",0,t),s,0,0,C.nG,s,s,s,v,s,""),w===0,B.mKF(),!0,s))}return A.G(r,C.e,s,C.d,C.j,s,C.f)}}
+r.push(new B.bAT(A.kUW("",s,s,s,s,!1,s,v,"",s,s,s,0,new A.cRm("",u,"","",s,v,s,"",0,t),s,0,0,C.nG,s,s,s,v,s,""),w===0,B.mKF(),!0,s))}return A.G(r,C.e,s,C.d,C.j,s,C.f)}}
 B.cR7.prototype={
 k(d){var x=null,w=$.ap0()
 return new A.bh(A.nH(x,x,0,x,x,x,w.d,x,x,new B.hsu(d),C.jO,!1,w.c,!0,!0,A.b([new A.w(w.b,new B.hsv(this),x,x,y.d)],y.u)),!0,!0,x,C.d,x)}}
-B.bAS.prototype={
+B.bAT.prototype={
 k(d){var x,w,v,u,t=this,s=null,r=t.d?0:16,q=t.f,p=q?s:t.e,o=A.aB(t.e3F(0),1),n=t.c
 A.es()
 x=new B.cR0(n.aRV(A.dQ()),s)
@@ -160,7 +160,7 @@ v=B.mKm(n)
 if(v==null)o=C.b_
 else{o=A.u(v,s,!1,!1,s,!1,s,!1,1,!1,!1,!0,!1,0.5,C.E,!1,!1,!1,12,s,s,!1,"")
 if(q)o=new A.lU(o,6,0.65,s)}u=A.d("simpleSwitchExpiresAt",s,s,!1)
-n=n.ay.kh()
+n=n.ay.ki()
 n=A.L("dd/M H:mm",s).E(n)
 n=A.u(A.a1(u,"TIME",n),s,!1,!1,s,!1,s,!1,1,!1,!1,!0,!1,0.5,C.E,!1,!1,!1,12,s,s,!1,"")
 if(q)n=new A.lU(n,6,0.65,s)
@@ -220,7 +220,7 @@ B.hso.prototype={
 $2(d,e){var x,w=this.b,v=J.a2(w)
 if(e===v.gI(w))return this.a.dIA()
 x=v.h(w,e)
-return new B.bAS(x,e===0,new B.hsm(d,x),!1,new A.aL(x.a,y.q))},
+return new B.bAT(x,e===0,new B.hsm(d,x),!1,new A.aL(x.a,y.q))},
 $S:20}
 B.hsm.prototype={
 $0(){return P.bYe(this.a,this.b,null)},
@@ -239,15 +239,15 @@ $S:0}
 B.hsc.prototype={
 $1(d){return d.length!==0},
 $S:14};(function installTearOffs(){var x=a._instance_0u,w=a._static_0
-x(B.bPy.prototype,"gc1y","e3K",0)
+x(B.bPz.prototype,"gc1y","e3K",0)
 w(B,"mKF","lIs",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.bAW,A.V)
-x(B.bPy,A.X)
-w(A.o,[B.cQN,B.cR0,B.cR5,B.cR6,B.cR7,B.bAS])
+x(B.bAX,A.V)
+x(B.bPz,A.X)
+w(A.o,[B.cQN,B.cR0,B.cR5,B.cR6,B.cR7,B.bAT])
 w(A.bj,[B.hsp,B.hso])
 w(A.aG,[B.hsn,B.hsm,B.hsu,B.hst])
 w(A.aH,[B.hsv,B.hsc])})()
-A.au(b.typeUniverse,JSON.parse('{"bAW":{"V":[],"e":[]},"bPy":{"X":["bAW"]},"cQN":{"o":[],"e":[]},"cR0":{"o":[],"e":[]},"cR5":{"o":[],"e":[]},"cR6":{"o":[],"e":[]},"cR7":{"o":[],"e":[]},"bAS":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bAX":{"V":[],"e":[]},"bPz":{"X":["bAX"]},"cQN":{"o":[],"e":[]},"cR0":{"o":[],"e":[]},"cR5":{"o":[],"e":[]},"cR6":{"o":[],"e":[]},"cR7":{"o":[],"e":[]},"bAT":{"o":[],"e":[]}}'))
 var y={l:A.t("z<fl>"),t:A.t("z<aeC>"),x:A.t("z<m>"),u:A.t("z<e>"),m:A.t("z<bE?>"),q:A.t("aL<m>"),d:A.t("w<aik>"),n:A.t("aA<m>"),v:A.t("~")};(function constants(){D.c0B=new A.ak(C.j3,16,!0,0.6,!1,!1,!1,null,null)
 D.e6Y=new A.F(C.fV,D.c0B,null)
 D.elA=new B.cQN(null)
@@ -259,4 +259,4 @@ D.eo3=new A.dw(D.elU,null)
 D.ekv=new A.aih(1,null,null,null,null,null,10,null,D.b9j,null,null)
 D.e78=new A.F(F.Ie,D.ekv,null)
 D.eo6=new A.dw(D.e78,null)})()};
-(a=>{a["CW0QSdf/93HLjQwEsZ/Jn+nkI/E="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["qs7MtOODQI78RozTpBOobzdMDYA="]=a.current})($__dart_deferred_initializers__);

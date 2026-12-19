@@ -1,10 +1,10 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-lHd(d,e){return new B.bzG(d,e,null)},
-bzG:function bzG(d,e,f){this.c=d
+lHd(d,e){return new B.bzH(d,e,null)},
+bzH:function bzH(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bPf:function bPf(){var _=this
+bPg:function bPg(){var _=this
 _.e=_.d=!1
 _.c=_.a=null},
 j7j:function j7j(d){this.a=d},
@@ -16,9 +16,9 @@ C=c[2]
 B=a.updateHolder(c[291],B)
 D=c[852]
 E=c[851]
-B.bzG.prototype={
-R(){return new B.bPf()}}
-B.bPf.prototype={
+B.bzH.prototype={
+R(){return new B.bPg()}}
+B.bPg.prototype={
 k(d){var x,w,v,u,t=this,s=null,r=$.aa?$.dg.p():s,q=A.u(t.e?A.d("shaamTokenConnectedSuccess",s,s,!0):A.d("shaamTokenRequiredTitle",s,s,!0),s,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,1,s,!1,!1,!1,18,s,s,!1,""),p=t.d9u()
 if(t.e)x=A.d(t.a.d?"shaamTokenConnectedForDonationDescription":"shaamTokenConnectedSuccessDescription",s,s,!1)
 else if(t.a.d)x=A.d("shaamTokenRequiredForDonationDescription",s,s,!1)
@@ -87,11 +87,11 @@ x.d=!1
 x.e=this.b},
 $S:0};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=B.bPf.prototype,"gdMV","dMW",0)
+x(w=B.bPg.prototype,"gdMV","dMW",0)
 x(w,"gdJd","dJe",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.bzG,A.V)
-x(B.bPf,A.X)
+x(B.bzH,A.V)
+x(B.bPg,A.X)
 w(A.aG,[B.j7j,B.j7k,B.j7l])})()
-A.au(b.typeUniverse,JSON.parse('{"bzG":{"V":[],"e":[]},"bPf":{"X":["bzG"]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bzH":{"V":[],"e":[]},"bPg":{"X":["bzH"]}}'))
 var y={e:A.t("z<e>"),f:A.t("~")}};
-(a=>{a["RXtB9kAQvu8wle5lW5OI4PVSPbs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["YLNImmj7gw/zboEZnEC43sExymc="]=a.current})($__dart_deferred_initializers__);

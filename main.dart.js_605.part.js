@@ -1,20 +1,20 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,L,H,F,I,M,G,N,B={
-bVu(d){var w=0,v=A.k(x.y),u,t,s,r,q,p
-var $async$bVu=A.f(function(e,f){if(e===1)return A.h(f,v)
+bVv(d){var w=0,v=A.k(x.y),u,t,s,r,q,p
+var $async$bVv=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:q=$.vd()
 p=q.f
 p===$&&A.a()
 p=p.a
 t=q.e
 t===$&&A.a()
-if(A.aDG(p.a)===A.aDG(t.a)&&p.b===t.b&&p.c==t.c&&p.d==t.d){u=!0
+if(A.aDH(p.a)===A.aDH(t.a)&&p.b===t.b&&p.c==t.c&&p.d==t.d){u=!0
 w=1
 break}p=A.d(q.z?"simpleSwitchStaffPageTitle":"simpleSwitchSheetTitle",null,null,!1)
 t=A.u(A.d("unsavedChangesWhatToDo",null,null,!1),C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,14,null,null,!1,"")
 s=A.d("simpleSwitchSendOffer",null,null,!1)
 w=3
-return A.c(A.d0(!0,C.aJ,!1,!0,null,A.d("discardChanges",null,null,!0),null,t,d,C.an,null,!0,!0,C.Q,new B.jQK(),new B.jQL(),!1,s,p),$async$bVu)
+return A.c(A.d0(!0,C.aJ,!1,!0,null,A.d("discardChanges",null,null,!0),null,t,d,C.an,null,!0,!0,C.Q,new B.jQK(),new B.jQL(),!1,s,p),$async$bVv)
 case 3:r=f
 if(r==null){u=!1
 w=1
@@ -25,16 +25,16 @@ w=1
 break}w=q.z?4:6
 break
 case 4:w=7
-return A.c(B.aRj(d),$async$bVu)
+return A.c(B.aRk(d),$async$bVv)
 case 7:w=5
 break
 case 6:w=8
-return A.c(B.dQ_(d),$async$bVu)
+return A.c(B.dQ_(d),$async$bVv)
 case 8:case 5:u=!1
 w=1
 break
 case 1:return A.i(u,v)}})
-return A.j($async$bVu,v)},
+return A.j($async$bVv,v)},
 jQK:function jQK(){},
 jQL:function jQL(){},
 k73(d){var w=0,v=A.k(x.H),u,t,s,r,q,p,o
@@ -89,7 +89,7 @@ t=n.a
 n=t.c
 if(n!=null&&t.d!=null){s=t.d
 s.toString
-r=new A.aPb(n,s)}else r=K.l9p(o.bwQ(t.a))
+r=new A.aPc(n,s)}else r=K.l9p(o.bwQ(t.a))
 w=3
 return A.c(K.bYd(d,null,r.a,new B.k75(),r.b),$async$k74)
 case 3:q=f
@@ -118,7 +118,7 @@ if(t!=null){new A.S(A.d(t,null,null,!1),C.r,C.t,C.u,d,!0,B.job(d)).v()
 w=1
 break}s=l.f
 s===$&&A.a()
-r=A.b([A.aMv(s.a)],x.P)
+r=A.b([A.aMw(s.a)],x.P)
 s=l.a
 s===$&&A.a()
 q=l.b
@@ -126,7 +126,7 @@ p=s.gl(s)
 m.a=null
 k=J
 w=3
-return A.c(E.aRk(d,"simpleSwitchReturnTicketOnOffer",new B.kbT(m,d,p,l,r)),$async$dQ_)
+return A.c(E.aRl(d,"simpleSwitchReturnTicketOnOffer",new B.kbT(m,d,p,l,r)),$async$dQ_)
 case 3:if(!k.H(f,!0)||m.a==null){switch($.dn().f){case"simple_switch_no_candidates":l.cy.A(0,B.hrF(C.c.gaq(r)))
 l.bbt()
 break
@@ -136,7 +136,7 @@ break}o=m.a
 o.toString
 n=B.mKt(o,r)
 E.kBe(s,n)
-if(q!=null)E.kBe(q,A.b1R(n))
+if(q!=null)E.kBe(q,A.b1S(n))
 if(d.e!=null)A.R(d,!1).H(!0)
 case 1:return A.i(u,v)}})
 return A.j($async$dQ_,v)},
@@ -164,9 +164,9 @@ _.e=h},
 kbS:function kbS(){},
 kbR:function kbR(d){this.a=d},
 ken:function ken(){},
-aRj(d){return B.mJi(d)},
+aRk(d){return B.mJi(d)},
 mJi(d){var w=0,v=A.k(x.H),u,t,s,r,q,p,o,n,m,l,k,j
-var $async$aRj=A.f(function(e,f){if(e===1)return A.h(f,v)
+var $async$aRk=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:l={}
 k=$.vd()
 if(B.l9T(d)){w=1
@@ -176,21 +176,21 @@ break
 case 3:s=k.as
 l=s.f
 w=5
-return A.c(B.bZg(d,s.d+s.e,l),$async$aRj)
+return A.c(B.bZg(d,s.d+s.e,l),$async$aRk)
 case 5:w=1
 break
 case 4:if(t!=null){new A.S(t,C.r,C.t,C.u,d,!0,B.job(d)).v()
 w=1
 break}r=k.f
 r===$&&A.a()
-q=A.aMv(r.a)
+q=A.aMw(r.a)
 r=k.a
 r===$&&A.a()
 p=k.Q
 l.a=null
 j=J
 w=8
-return A.c(E.aRk(d,"simpleSwitchReturnTicketOnStaffOffer",new B.kbW(l,d,k,r,q)),$async$aRj)
+return A.c(E.aRl(d,"simpleSwitchReturnTicketOnStaffOffer",new B.kbW(l,d,k,r,q)),$async$aRk)
 case 8:w=!j.H(f,!0)||l.a==null?6:7
 break
 case 6:o=$.dn().f
@@ -201,7 +201,7 @@ k.a9r()
 w=D.agu.n(0,o)&&d.e!=null?12:13
 break
 case 12:w=14
-return A.c(B.bZg(d,n.a,n.b),$async$aRj)
+return A.c(B.bZg(d,n.a,n.b),$async$aRk)
 case 14:case 13:w=10
 break
 case 11:if(o==="simple_switch_rate_limited")k.cl_()
@@ -214,10 +214,10 @@ w=d.e!=null?15:16
 break
 case 15:l=l.a
 w=17
-return A.c(B.kdO(d,l.cx,l.dx),$async$aRj)
+return A.c(B.kdO(d,l.cx,l.dx),$async$aRk)
 case 17:case 16:if(d.e!=null)A.R(d,!1).H(!0)
 case 1:return A.i(u,v)}})
-return A.j($async$aRj,v)},
+return A.j($async$aRk,v)},
 mKD(d){var w,v=new B.kez()
 if(d.gapv())return v.$1("simpleSwitchTooManyAttempts")
 if(!d.gapx())return v.$1("simpleSwitchWindowOutOfRange")
@@ -248,7 +248,7 @@ kdO(d,e,f){var w=0,v=A.k(x.H),u
 var $async$kdO=A.f(function(g,h){if(g===1)return A.h(h,v)
 for(;;)switch(w){case 0:if(e.length===0&&f.length===0){w=1
 break}w=3
-return A.c(B.b9Y(d,e,f,A.d("simpleSwitchStaffSheetSentTitle",null,null,!1)),$async$kdO)
+return A.c(B.b9Z(d,e,f,A.d("simpleSwitchStaffSheetSentTitle",null,null,!1)),$async$kdO)
 case 3:case 1:return A.i(u,v)}})
 return A.j($async$kdO,v)},
 bZg(d,e,f){var w=0,v=A.k(x.H),u,t,s,r
@@ -263,7 +263,7 @@ r=A.a1(t,"COUNT",r)}w=3
 return A.c(A.d0(!0,C.aJ,!1,!0,null,null,null,A.u(r,C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,14,null,null,!1,""),d,C.an,null,!0,!0,C.Q,null,new B.kdN(),!1,A.d("gotIt",null,null,!0),s),$async$bZg)
 case 3:if(f.length===0||d.e==null){w=1
 break}w=4
-return A.c(B.b9Y(d,G.aMR,f,A.d("simpleSwitchStaffSheetNotAllowedTitle",null,null,!1)),$async$bZg)
+return A.c(B.b9Z(d,G.aMR,f,A.d("simpleSwitchStaffSheetNotAllowedTitle",null,null,!1)),$async$bZg)
 case 4:case 1:return A.i(u,v)}})
 return A.j($async$bZg,v)},
 mKu(){var w,v,u=$.dn().d,t=u==null?null:u.b
@@ -274,7 +274,7 @@ v=A.ktZ(w.h(t,"skipped_customers"))
 return new A.dre(u.$1(w.h(t,"skipped_opted_out"))+u.$1(w.h(t,"skipped_unreachable")),v)},
 kdN:function kdN(){},
 kep:function kep(){},
-hrF(d){var w,v=A.aDG(d.a),u=d.c
+hrF(d){var w,v=A.aDH(d.a),u=d.c
 u=A.T(u==null?"":u)
 w=d.d
 return v+"|"+d.b.b+"|"+u+"-"+A.T(w==null?"":w)},
@@ -295,8 +295,8 @@ _.cx=null
 _.cy=f
 _.dx=_.db=null},
 hrE:function hrE(d){this.a=d},
-kUU(d,e,f,g){return new B.bAI(d,e,f,g,null)},
-bAI:function bAI(d,e,f,g,h){var _=this
+kUU(d,e,f,g){return new B.bAJ(d,e,f,g,null)},
+bAJ:function bAJ(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.f=f
@@ -342,22 +342,22 @@ if(g!=null)w=e<g.b||f>g.a
 else w=!1
 if(w)return D.elD
 return null},
-bAK:function bAK(d,e){this.a=d
+bAL:function bAL(d,e){this.a=d
 this.b=e},
-b9Y(d,e,f,g){var w=0,v=A.k(x.H),u
-var $async$b9Y=A.f(function(h,i){if(h===1)return A.h(i,v)
+b9Z(d,e,f,g){var w=0,v=A.k(x.H),u
+var $async$b9Z=A.f(function(h,i){if(h===1)return A.h(i,v)
 for(;;)switch(w){case 0:w=3
-return A.c(A.aP(d,A.aO("simpleSwitchStaffCustomersSheet","")),$async$b9Y)
+return A.c(A.aP(d,A.aO("simpleSwitchStaffCustomersSheet","")),$async$b9Z)
 case 3:if(i!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 w=1
 break}A.az("simpleSwitchStaffCustomersSheet")
 w=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,M.lIC(e,f,g),1,!0).b5(),$async$b9Y)
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,M.lIC(e,f,g),1,!0).b5(),$async$b9Z)
 case 4:u=i
 w=1
 break
 case 1:return A.i(u,v)}})
-return A.j($async$b9Y,v)},
+return A.j($async$b9Z,v)},
 dOy(d,e,f,g){var w=0,v=A.k(x.V),u,t
 var $async$dOy=A.f(function(h,i){if(h===1)return A.h(i,v)
 for(;;)switch(w){case 0:w=3
@@ -538,7 +538,7 @@ k=A.uo(k.gl(k))
 j=r.f
 j===$&&A.a()
 w=7
-return A.c(m.a_0$.aza(l,h,k,A.aMv(j.a)),$async$a9r)
+return A.c(m.a_0$.aza(l,h,k,A.aMw(j.a)),$async$a9r)
 case 7:o=e
 if(r.y||!J.H(q,r.CW)){w=1
 break}r.as=o
@@ -587,7 +587,7 @@ v.toString
 u.a=v
 u.y=u.at=null
 return u}}
-B.bAI.prototype={
+B.bAJ.prototype={
 R(){return new B.dvY()}}
 B.dvY.prototype={
 a6(){var w,v,u,t,s,r,q,p,o,n,m=null,l="dd-MM-yyyy"
@@ -620,7 +620,7 @@ if(o.aw(w.c))n=w.c
 else n=o.az(w.d)?w.d:o
 v=new A.u2(A.a0(n.gX(),n.ga_(),n.gak(),0,0,0,0,0),C.hu,m,m)
 w.e=v
-v=A.aMv(v)
+v=A.aMw(v)
 u=$.a_()
 v=new A.I(v,u,x.o)
 w.f=v
@@ -696,7 +696,7 @@ B.cRE.prototype={
 k(d){var w=$.vd().f
 w===$&&A.a()
 return new A.w(w,new B.htv(),null,null,x.X)}}
-B.bAK.prototype={
+B.bAL.prototype={
 O(){return"SimpleSwitchExactTimesRefusal."+this.b}}
 var z=a.updateTypes(["~()","ad<~>()"])
 B.jQK.prototype={
@@ -727,7 +727,7 @@ $1(d){this.a.a=d
 return d.a.length!==0},
 $S:1128}
 B.ken.prototype={
-$1(d){return A.aMv(d)},
+$1(d){return A.aMw(d)},
 $S:485}
 B.kbW.prototype={
 $1(d){var w=this,v=null,u=A.d("simpleSwitchStaffOfferCreated",v,v,!1),t=$.uj(),s=w.c,r=s.gcZ(),q=w.d
@@ -747,7 +747,7 @@ B.kez.prototype={
 $1(d){return A.d(d,null,null,!1)},
 $S:22}
 B.kem.prototype={
-$1(d){return A.aMv(d)},
+$1(d){return A.aMw(d)},
 $S:485}
 B.kdN.prototype={
 $1(d){A.R(d,!1).H(null)
@@ -762,11 +762,11 @@ w.dx=null
 w.bbt()},
 $S:0}
 B.j9y.prototype={
-$0(){return B.bVu(this.a)},
+$0(){return B.bVv(this.a)},
 $S:11}
 B.j9z.prototype={
 $2(d,e){var w=d.h2(x.j)!=null?0:A.ky(),v=$.vd()
-v=A.b([new E.bAG(v.gaPR(),v.z,null),D.em4,D.ema],x.p)
+v=A.b([new E.bAH(v.gaPR(),v.z,null),D.em4,D.ema],x.p)
 if(this.a.a.f)v.push(D.em3)
 v.push(L.f8)
 return A.cT(!1,v,!0,C.aB,null,new A.D(0,w,0,30+e),!1,null,!1)},
@@ -788,7 +788,7 @@ for(;;)switch(w){case 0:s=t.b
 w=$.vd().z?3:5
 break
 case 3:w=6
-return A.c(B.aRj(s),$async$$0)
+return A.c(B.aRk(s),$async$$0)
 case 6:w=4
 break
 case 5:w=7
@@ -816,7 +816,7 @@ B.ht3.prototype={
 $0(){var w=0,v=A.k(x.H),u,t=this
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:w=3
-return A.c(B.b9Y(t.a,G.aMR,t.b.f,A.d("simpleSwitchStaffSheetNotAllowedTitle",null,null,!1)),$async$$0)
+return A.c(B.b9Z(t.a,G.aMR,t.b.f,A.d("simpleSwitchStaffSheetNotAllowedTitle",null,null,!1)),$async$$0)
 case 3:u=e
 w=1
 break
@@ -873,11 +873,11 @@ w(A.aH,[B.jQK,B.jQL,B.k77,B.kbT,B.kbR,B.ken,B.kbW,B.kbU,B.kez,B.kem,B.kdN,B.kep,
 w(A.bj,[B.k75,B.j9z,B.hsT])
 w(A.aG,[B.kbS,B.kbV,B.hrE,B.j9y,B.hsS,B.ht3,B.kev,B.htr,B.htq,B.htu,B.htt])
 v(B.cQM,A.ap)
-v(B.bAI,A.V)
+v(B.bAJ,A.V)
 v(B.dvY,A.X)
 w(A.o,[B.cRi,B.cRj,B.cRp,B.cRb,B.cRc,B.cRd,B.cRt,B.cRC,B.cRD,B.cRE])
-v(B.bAK,A.ho)})()
-A.au(b.typeUniverse,JSON.parse('{"bAI":{"V":[],"e":[]},"dvY":{"X":["bAI"]},"cRi":{"o":[],"e":[]},"cRj":{"o":[],"e":[]},"cRp":{"o":[],"e":[]},"cRb":{"o":[],"e":[]},"cRc":{"o":[],"e":[]},"cRd":{"o":[],"e":[]},"cRt":{"o":[],"e":[]},"cRC":{"o":[],"e":[]},"cRD":{"o":[],"e":[]},"cRE":{"o":[],"e":[]}}'))
+v(B.bAL,A.ho)})()
+A.au(b.typeUniverse,JSON.parse('{"bAJ":{"V":[],"e":[]},"dvY":{"X":["bAJ"]},"cRi":{"o":[],"e":[]},"cRj":{"o":[],"e":[]},"cRp":{"o":[],"e":[]},"cRb":{"o":[],"e":[]},"cRc":{"o":[],"e":[]},"cRd":{"o":[],"e":[]},"cRt":{"o":[],"e":[]},"cRC":{"o":[],"e":[]},"cRD":{"o":[],"e":[]},"cRE":{"o":[],"e":[]}}'))
 var y={c:"assets/animations/success_animation.json.zip"}
 var x=(function rtii(){var w=A.t
 return{M:w("fD<m>"),j:w("mT"),D:w("z<cA>"),P:w("z<u2>"),s:w("z<m>"),p:w("z<e>"),U:w("z<bE?>"),w:w("l5"),O:w("aL<m>"),X:w("w<u2>"),J:w("w<y>"),o:w("I<u2>"),e:w("I<y>"),y:w("B"),V:w("nu?"),H:w("~")}})();(function constants(){var w=a.makeConstList
@@ -894,9 +894,9 @@ D.e1h={simple_switch_candidates_opted_out:0,simple_switch_candidates_unreachable
 D.agu=new A.fD(D.e1h,2,x.M)
 D.dZL={simple_switch_no_candidates:0,simple_switch_candidates_opted_out:1,simple_switch_candidates_unreachable:2}
 D.ejm=new A.fD(D.dZL,3,x.M)
-D.elB=new B.bAK(0,"startNotBeforeEnd")
-D.elC=new B.bAK(1,"tooShort")
-D.elD=new B.bAK(2,"outsideWorkHours")
+D.elB=new B.bAL(0,"startNotBeforeEnd")
+D.elC=new B.bAL(1,"tooShort")
+D.elD=new B.bAL(2,"outsideWorkHours")
 D.elW=new B.cRd(null)
 D.em0=new B.cRi(null)
 D.em1=new B.cRj(null)
@@ -908,4 +908,4 @@ D.eyi=new A.aL("simpleSwitchStaffRecipientsShimmer",x.O)
 D.ezH=new A.aL("simpleSwitchStaffRecipientsEmpty",x.O)
 D.eAJ=new A.aL("SimpleSwitchCreatePageDismissKey",x.O)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"mZq","vd",()=>new B.cQM(A.a8p(null,A.t("X<V>")),A.aZ(0,A.t("y")),A.al(A.t("m"))))})()};
-(a=>{a["YLyyWrihn5qzB6y1ExTc0pc8yGs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pcWjHlpQebRQvrLZntF2j8IdJ68="]=a.current})($__dart_deferred_initializers__);

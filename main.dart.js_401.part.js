@@ -4,10 +4,10 @@ kHv(d){},
 knM(d,e){var x
 if(y.C.b(d))x="AudioPlayers Error: "+d.m(0)+"\n"+A.T(d.gW4())
 else x=y.L.b(d)?"AudioPlayers Exception: "+d.m(0):"AudioPlayers throw: "+A.T(d)
-A.aRb("\x1b[31m"+(e!=null&&e.m(0).length!==0?x+("\n"+e.m(0)):x)+"\x1b[0m")},
-bdc:function bdc(d,e){this.a=d
+A.aRc("\x1b[31m"+(e!=null&&e.m(0).length!==0?x+("\n"+e.m(0)):x)+"\x1b[0m")},
+bdd:function bdd(d,e){this.a=d
 this.b=e},
-lmn(){var x=null,w=$.kC6(),v=$.lb9(),u=$.c_,t=D.ef.k_()
+lmn(){var x=null,w=$.kC6(),v=$.lb9(),u=$.c_,t=D.eg.k_()
 w=new B.c2G(w,v,t,D.Lu,C.Li,C.Li,new A.cF(new A.bF(u,y.D),y.h),new A.lF(x,x,y.r),new A.lF(x,x,y.i))
 w.d1q(x)
 return w},
@@ -61,7 +61,7 @@ eK4:function eK4(d,e){this.a=d
 this.b=e},
 azw:function azw(d,e){this.a=d
 this.b=e},
-b_m:function b_m(d,e){this.a=d
+b_n:function b_n(d,e){this.a=d
 this.b=e},
 e_1:function e_1(d,e,f,g,h,i){var _=this
 _.c=_.b=_.a=null
@@ -92,7 +92,7 @@ D=c[2]
 B=a.updateHolder(c[824],B)
 C=c[1429]
 B.dZI.prototype={}
-B.bdc.prototype={
+B.bdd.prototype={
 m(d){return"AudioPlayerException(\n\t"+A.T(this.b.d)+", \n\t"+A.T(this.a)},
 $ieI:1}
 B.c2G.prototype={
@@ -131,7 +131,7 @@ p=t.c
 x=7
 return A.c(q.D1(0,p),$async$aep)
 case 7:o=t.ay
-o=q.bxE(p).kR(o.gvH(o),o.gFc())
+o=q.bxE(p).kR(o.gvH(o),o.gFd())
 t.ch!==$&&A.bL()
 t.ch=o
 t.as.j0(0)
@@ -361,7 +361,7 @@ B.eK4.prototype={
 m(d){return"DeviceFileSource(path: "+this.a+", mimeType: "+A.T(this.b)+")"}}
 B.azw.prototype={
 O(){return"PlayerState."+this.b}}
-B.b_m.prototype={}
+B.b_n.prototype={}
 B.e_1.prototype={
 a8N(){var x=0,w=A.k(y.y),v,u=2,t=[],s=this,r,q,p,o
 var $async$a8N=A.f(function(d,e){if(d===1){t.push(e)
@@ -485,7 +485,7 @@ return A.c(A.jP7(),$async$Ht)
 case 10:q=i
 p=Date.now()
 o=J.lkG(q)+"/temp_audio_"+A.T(p)+"."+e
-n=A.blV(o)
+n=A.blW(o)
 x=11
 return A.c(n.flM(d),$async$Ht)
 case 11:l=s.as
@@ -660,7 +660,7 @@ B.dZQ.prototype={
 $1(d){return B.kHv(d+"\nSource: "+A.T(this.a.d))},
 $S:13}
 B.dZR.prototype={
-$2(d,e){return B.knM(new B.bdc(d,this.a),e)},
+$2(d,e){return B.knM(new B.bdd(d,this.a),e)},
 $1(d){return this.$2(d,null)},
 $C:"$2",
 $R:1,
@@ -708,17 +708,17 @@ $S:2824}
 B.e_2.prototype={
 $1(d){var x=this.a
 x.ay=d
-x.ax.A(0,new B.b_m(d,x.ch))},
+x.ax.A(0,new B.b_n(d,x.ch))},
 $S:10}
 B.e_3.prototype={
 $1(d){var x=this.a
 x.ch=d
-x.ax.A(0,new B.b_m(x.ay,d))},
+x.ax.A(0,new B.b_n(x.ay,d))},
 $S:10}
 B.e_4.prototype={
 $1(d){var x=this.a
 x.ay=D.aS
-x.ax.A(0,new B.b_m(D.aS,x.ch))},
+x.ax.A(0,new B.b_n(D.aS,x.ch))},
 $S:59}
 B.e_6.prototype={
 $1(d){this.a.$0()},
@@ -732,16 +732,16 @@ A.aqM(this.b.pK(0),y.q)},
 $S:59};(function installTearOffs(){var x=a._static_1,w=a.installStaticTearOff,v=a._instance_0i,u=a._instance_1u
 x(B,"m_C","kHv",3)
 w(B,"m_B",1,function(){return[null]},["$2","$1"],["knM",function(d){return B.knM(d,null)}],4,0)
-v(B.bdc.prototype,"gi3","m",0)
+v(B.bdd.prototype,"gi3","m",0)
 v(B.c2G.prototype,"gcFl","abD",1)
 u(B.coH.prototype,"gdUa","bXy",2)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.ap,[B.dZI,B.bdc,B.c2G,B.f7d,B.fWJ,B.hvK,B.b_m,B.e_1])
+x(A.ap,[B.dZI,B.bdd,B.c2G,B.f7d,B.fWJ,B.hvK,B.b_n,B.e_1])
 x(A.aH,[B.dZV,B.dZU,B.dZY,B.dZZ,B.dZP,B.dZO,B.dZX,B.dZW,B.dZQ,B.dZR,B.dZS,B.dZT,B.dZN,B.f7f,B.f7e,B.e_2,B.e_3,B.e_4,B.e_6,B.e_7,B.e_5])
 x(A.aG,[B.e_0,B.e__])
 w(B.coH,B.fWJ)
 x(B.hvK,[B.hNr,B.eK4])
 w(B.azw,A.ho)})()
-A.au(b.typeUniverse,JSON.parse('{"bdc":{"eI":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bdd":{"eI":[]}}'))
 var y=(function rtii(){var x=A.t
 return{C:x("mF"),L:x("eI"),q:x("a2a"),x:x("ad<~>"),M:x("z<ad<~>>"),r:x("lF<ul>"),N:x("lF<bm>"),i:x("lF<azw>"),h:x("cF<~>"),D:x("bF<~>"),y:x("B"),O:x("bm?"),H:x("~")}})();(function constants(){C.bnY=new A.atS(A.t("atS<bm>"))
 C.Li=new B.azw(0,"stopped")
@@ -749,13 +749,13 @@ C.a0a=new B.azw(1,"playing")
 C.a0b=new B.azw(2,"paused")
 C.ec1=new B.azw(3,"completed")
 C.ec2=new B.azw(4,"disposed")
-C.eg3=new A.bxf(2,"stop")})();(function staticFields(){$.l19=null})();(function lazyInitializers(){var x=a.lazy,w=a.lazyFinal
-x($,"mQM","lb9",()=>{D.ef.k_()
+C.eg3=new A.bxg(2,"stop")})();(function staticFields(){$.l19=null})();(function lazyInitializers(){var x=a.lazy,w=a.lazyFinal
+x($,"mQM","lb9",()=>{D.eg.k_()
 return new B.dZI(A.p(A.t("m"),A.t("atk")))})
 w($,"mQP","lba",()=>{var v=new B.f7d()
 v.b=$.kCA().bxP()
 v.gbrq().kR(B.m_C(),B.m_B())
 return v})
 w($,"mQQ","lbb",()=>{var v=null
-return new B.e_1(D.aS,A.aMK(v,v,!1,A.t("mYv")),A.aMK(v,v,!1,A.t("b_m")),D.aS,D.aS,A.ac(0,0,0,50,0,0))})})()};
-(a=>{a["sZ2jQ1R3Qdwn/Uz+6T77morC9hA="]=a.current})($__dart_deferred_initializers__);
+return new B.e_1(D.aS,A.aML(v,v,!1,A.t("mYv")),A.aML(v,v,!1,A.t("b_n")),D.aS,D.aS,A.ac(0,0,0,50,0,0))})})()};
+(a=>{a["2UjIAPeHWey2pqKJ8yGD/P3ZinM="]=a.current})($__dart_deferred_initializers__);

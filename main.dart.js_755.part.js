@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-kIy(d){return new B.beM(d,null)},
-beM:function beM(d,e){this.c=d
+kIy(d){return new B.beN(d,null)},
+beN:function beN(d,e){this.c=d
 this.a=e},
 d9H:function d9H(){this.c=this.a=null},
 ikX:function ikX(d){this.a=d},
@@ -13,7 +13,7 @@ A=c[0]
 C=c[2]
 B=a.updateHolder(c[43],B)
 D=c[1303]
-B.beM.prototype={
+B.beN.prototype={
 R(){return new B.d9H()}}
 B.d9H.prototype={
 a6(){var x,w,v,u,t,s,r=null,q="dd-MM-yyyy"
@@ -80,7 +80,7 @@ B.jvm.prototype={
 $0(){var x=0,w=A.k(y.b),v
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:x=3
-return A.c(A.bWz($.kwN.p(),$.kwQ.p()),$async$$0)
+return A.c(A.bWA($.kwN.p(),$.kwQ.p()),$async$$0)
 case 3:v=e
 x=1
 break
@@ -90,14 +90,14 @@ $S:8}
 B.jvn.prototype={
 $0(){return $.x().gdJ().a!==0},
 $S:5};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.beM,A.V)
+x(B.beN,A.V)
 x(B.d9H,A.X)
 w(A.aG,[B.ikX,B.jDh,B.jDi,B.jvm,B.jvn])})()
-A.au(b.typeUniverse,JSON.parse('{"beM":{"V":[],"e":[]},"d9H":{"X":["beM"]}}'))
+A.au(b.typeUniverse,JSON.parse('{"beN":{"V":[],"e":[]},"d9H":{"X":["beN"]}}'))
 var y={e:A.t("z<e>"),j:A.t("ka"),b:A.t("@")};(function constants(){D.cnS=new A.af(62938,"FontAwesomeSolid","font_awesome_flutter",!1)})();(function staticFields(){$.kwN=A.bp()
 $.kwQ=A.bp()})();(function lazyInitializers(){var x=a.lazy
 x($,"n69","kEo",()=>{var w=null
 return A.b([A.ab(!1,w,!1,!1,!1,!1,C.C,w,!0,!1,C.J5,38,!0,w,!1,!1,w,w,w,"customersReport",!1,!1,!1,!0,!1,w,w,w,new B.jDh(),!1,!1,new B.jDi(),!0,!1,w,w,!0,w,w,w,w,w,!0,!0,w,w,w,w,!0,w,0.6,w)],A.t("z<cA>"))})
 x($,"n59","kE6",()=>{var w=null
 return A.b([A.ab(!1,w,!1,!1,!1,!1,C.C,w,!0,!1,D.cnS,27,!0,w,!1,!1,w,w,w,"bookingsReport",!1,!1,!1,!0,!1,w,w,w,new B.jvm(),!1,!1,new B.jvn(),!0,!1,w,w,!0,w,w,w,w,w,!0,!0,w,w,w,w,!0,w,0.6,w)],A.t("z<cA>"))})})()};
-(a=>{a["ApyQFCpMSp7x7ZRWOq2/ffqaR10="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9P29w0fMl05CL5kNqPi6746Jivg="]=a.current})($__dart_deferred_initializers__);

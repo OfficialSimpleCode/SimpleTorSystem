@@ -40,17 +40,17 @@ kkg:function kkg(){},
 kkk:function kkk(){},
 kkj:function kkj(){},
 kjW:function kjW(){},
-bak(d,e){var x=0,w=B.k(y.f)
-var $async$bak=B.f(function(f,g){if(f===1)return B.h(g,w)
+bal(d,e){var x=0,w=B.k(y.f)
+var $async$bal=B.f(function(f,g){if(f===1)return B.h(g,w)
 for(;;)switch(x){case 0:x=2
-return B.c(B.aN("assets/animations/success_animation.json.zip",d,!1,D.N,e,"",null,null,!0,null,!0,!0,null,!1,D.P,!1).ag(),$async$bak)
+return B.c(B.aN("assets/animations/success_animation.json.zip",d,!1,D.N,e,"",null,null,!0,null,!0,!0,null,!1,D.P,!1).ag(),$async$bal)
 case 2:return B.i(null,w)}})
-return B.j($async$bak,w)},
+return B.j($async$bal,w)},
 bZo(d,e,f){var x=0,w=B.k(y.f)
 var $async$bZo=B.f(function(g,h){if(g===1)return B.h(h,w)
 for(;;)switch(x){case 0:B.cf()
 x=2
-return B.c(A.bak(d,e.$1(f)),$async$bZo)
+return B.c(A.bal(d,e.$1(f)),$async$bZo)
 case 2:return B.i(null,w)}})
 return B.j($async$bZo,w)}},C
 B=c[0]
@@ -154,4 +154,4 @@ C.abu=x(["allow_view_bookings"],y.h)
 C.dm1=x(["allow_booking","allow_view_bookings"],y.h)
 C.dAV=new B.ah(C.e0X,[C.abu,C.abu,C.abu,C.dm1],B.t("ah<m,Z<m>>"))})();(function staticFields(){$.lWE=B.al(B.t("m"))})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"naB","dRT",()=>B.r(["allow_view_bookings",new B.a47(new A.kk4(),new A.kk5()),"allow_booking",new B.a47(new A.kk6(),new A.kkh()),"allow_cancel",new B.a47(new A.kkl(),new A.kkm()),"allow_reschedule",new B.a47(new A.kkn(),new A.kko()),"allow_waiting_list",new B.a47(new A.kkp(),new A.kkq()),"allow_confirm_arrival",new B.a47(new A.kkr(),new A.kk7()),"allow_payment_link",new B.a47(new A.kk8(),new A.kk9()),"allow_tickets",new B.a47(new A.kka(),new A.kkb()),"allow_product_orders",new B.a47(new A.kkc(),new A.kkd()),"allow_repeat_booking",new B.a47(new A.kke(),new A.kkf()),"allow_address",new B.a47(new A.kkg(),new A.kki()),"allow_policy_prices",new B.a47(new A.kkj(),new A.kkk())],B.t("m"),B.t("+save,value(ad<B>(B),B())")))})()};
-(a=>{a["epAHFH9Ls4HfZzKHdvBl1k0Vsfk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["1xFqzR97+4NPMiRtU1RL+ZAizxo="]=a.current})($__dart_deferred_initializers__);

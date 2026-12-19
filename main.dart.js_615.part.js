@@ -2,8 +2,8 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,H,I,K,L,M,E,N,O,P,Q,B={cEd:function cEd(d,e,f){this.a=d
 this.b=e
 this.c=f},
-lBv(d,e,f,g,h,i){return new B.aJQ(h,i,g,d,f,e,null)},
-aJQ:function aJQ(d,e,f,g,h,i,j){var _=this
+lBv(d,e,f,g,h,i){return new B.aJR(h,i,g,d,f,e,null)},
+aJR:function aJR(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -54,7 +54,7 @@ l=s.a.xr.p4
 m=l.b
 l=l.d
 w=6
-return A.c(A.aDi(B.l_G(d,o,n,f,g,null),o,null,null,new B.jZw(n),d,k,null,new B.jZx(),new B.jZy(f,g),null,!0,new B.jZz(o,n,f),m+l,n,null,new B.jZA(d,n,f,e),null,!0,!0,!1,!0,new B.jZB(),q,p,new B.jZC(n),new D.bFm(null),r),$async$dL4)
+return A.c(A.aDj(B.l_G(d,o,n,f,g,null),o,null,null,new B.jZw(n),d,k,null,new B.jZx(),new B.jZy(f,g),null,!0,new B.jZz(o,n,f),m+l,n,null,new B.jZA(d,n,f,e),null,!0,!0,!1,!0,new B.jZB(),q,p,new B.jZC(n),new D.bFn(null),r),$async$dL4)
 case 6:case 1:return A.i(u,v)}})
 return A.j($async$dL4,v)},
 lZm(d){var w,v={}
@@ -196,7 +196,7 @@ _.a=d
 _.b=e
 _.c=f
 _.d=g},
-btR:function btR(d,e,f,g){var _=this
+btS:function btS(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -230,7 +230,7 @@ _.a=g},
 fLu:function fLu(d){this.a=d},
 fLt:function fLt(d){this.a=d},
 fLs:function fLs(){},
-aZs:function aZs(d,e,f,g,h,i,j,k,l,m,n){var _=this
+aZt:function aZt(d,e,f,g,h,i,j,k,l,m,n){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -277,7 +277,7 @@ fKQ:function fKQ(d,e){this.a=d
 this.b=e},
 fKO:function fKO(d,e){this.a=d
 this.b=e},
-aZt:function aZt(d,e,f,g,h,i,j,k,l){var _=this
+aZu:function aZu(d,e,f,g,h,i,j,k,l){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -325,7 +325,7 @@ F=c[631]
 R=c[825]
 G=c[836]
 B.cEd.prototype={}
-B.aJQ.prototype={
+B.aJR.prototype={
 R(){return new B.dns(new A.I("",$.a_(),x.q))}}
 B.dns.prototype={
 u(){var w=this.d
@@ -342,7 +342,7 @@ u=this.a.c.a.cy
 v=A.K(u).j("a7<2>")
 w=new A.aA(new A.a7(u,v),new B.iTu(),v.j("aA<U.E>")).gI(0)
 return t>=2&&w>=1}}
-B.btR.prototype={
+B.btS.prototype={
 k(d){return new A.w($.avl().b,new B.fLi(this),null,null,x.A)}}
 B.cg2.prototype={
 k(d){var w=null,v=A.q(d).ax,u=v.CW
@@ -437,7 +437,7 @@ k(d){var w,v=null
 if(this.e){w=$.avl()
 w=A.b([new G.a3t(w,v),G.a8N(0,w,C.bs,v,v,new B.fLt(this),x.N)],x.p)}else w=v
 return new A.bh(A.nH(v,v,0,v,v,v,v,v,v,new B.fLu(d),C.rN,!1,this.c,!1,!0,w),!0,!0,v,C.d,v)}}
-B.aZs.prototype={
+B.aZt.prototype={
 k(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h="casualCustomer",g=j.d,f=g==null?i:g.dR.h(0,j.c.d)
 g=f==null
 w=g?i:f.c
@@ -482,7 +482,7 @@ if(!t)g.push(new B.cEb(p,j.x,j.f,i))
 return A.G(A.b([A.a6(i,i,0.3,s,i,A.ba(A.G(A.b([n,new A.F(C.oa,m,i),new A.F(C.tT,A.W(g,C.e,i,C.bq,C.j,0,i,i,C.f),i),new A.n(i,4,i,i)],l),C.e,i,C.d,C.j,i,C.f),i,i,!1,!1,!1,i,i,i,i,r,i,!1,i),C.o,u.ax.k2,i,0,!1,i,i,i,i,new A.D(0,0,0,10),!1,i,i,i,i,i,!1,!1,!1,w*0.94)],l),C.e,i,C.d,C.j,i,C.f)},
 das(d){var w,v=null
 if(!this.Q){w=A.q(d).ax.k3.L(0.1)
-return new A.F(C.qR,new A.n(24,24,A.ax(v,A.bZ(C.id,v,v,A.q(d).ax.k3.L(0.4),v,v,v,v,v,v,v,14,v,v),C.o,v,v,new A.bi(w,v,v,v,v,v,v,C.aN),v,v,v,v,v,v,v,v),v),v)}return new A.F(C.qR,new A.n(24,24,A.fp(v,!1,v,v,v,!1,v,v,new B.fKW(this),v,v,new A.eJ(0,C.ab),v,v,!1,this.z,v),v),v)},
+return new A.F(C.qR,new A.n(24,24,A.ax(v,A.bZ(C.id,v,v,A.q(d).ax.k3.L(0.4),v,v,v,v,v,v,v,14,v,v),C.o,v,v,new A.bi(w,v,v,v,v,v,v,C.aN),v,v,v,v,v,v,v,v),v),v)}return new A.F(C.qR,new A.n(24,24,A.fp(v,!1,v,v,v,!1,v,v,new B.fKW(this),v,v,new A.eK(0,C.ab),v,v,!1,this.z,v),v),v)},
 F(d){return this.f_0(d)},
 f_0(d){var w=0,v=A.k(x.H),u,t=this,s,r
 var $async$F=A.f(function(e,f){if(e===1)return A.h(f,v)
@@ -525,7 +525,7 @@ u=v.CW
 v=u==null?v.y:u
 u=A.al(x.J)
 if(w!=null&&t.gc6N())u.A(0,w)
-return new A.F(L.If,A.a3(!0,C.q,s,s,C.G,s,new N.aV1(r,u,s),v,0,"",!1,s,s,s,C.d,!1,s,s,!0,!0,s,s,s,s,!1,s,s,s,s,s),s)},
+return new A.F(L.If,A.a3(!0,C.q,s,s,C.G,s,new N.aV2(r,u,s),v,0,"",!1,s,s,s,C.d,!1,s,s,!0,!0,s,s,s,s,!1,s,s,s,s,s),s)},
 ge3f(){var w,v=this.e
 if(v==null)return!1
 w=$.x().a
@@ -536,11 +536,11 @@ if(v.x&&this.c.y.a>0)return!1
 return!0},
 gc6N(){var w=$.x().a,v=this.e
 v.toString
-return A.aQ4(w,this.d.a.b,v)},
+return A.aQ5(w,this.d.a.b,v)},
 ecr(d){var w,v,u,t=null,s=$.x().a,r=this.gc6N(),q=this.e
 q.toString
 w=A.bZB(s,C.iB,q)
-q=P.baM("collectPaymentFromCustomer",s,"workerPayForCustomer","sendPaymentToPosTerminal",q)
+q=P.baN("collectPaymentFromCustomer",s,"workerPayForCustomer","sendPaymentToPosTerminal",q)
 v=r?"posTerminalOnlyIls":t
 u=r?new B.fKP():t
 return A.ab(!1,t,!0,!0,!0,!1,C.C,t,!0,!1,w,0,!0,u,!1,!1,t,t,t,q,!1,!1,!1,!0,!1,t,t,t,new B.fKQ(this,d),!0,!1,t,!0,!1,t,t,!0,t,t,t,t,v,!1,!0,t,t,t,t,!0,t,0.3,t)},
@@ -564,7 +564,7 @@ q=n.a.b
 n=n.b
 p=j.d
 w=3
-return A.c(s.f4p(m,l,e,d,q,j.gbuE(),p,C.wo,!0,new F.bES(n,i),k,!1,r),$async$aE3)
+return A.c(s.f4p(m,l,e,d,q,j.gbuE(),p,C.wo,!0,new F.bET(n,i),k,!1,r),$async$aE3)
 case 3:o=g
 if(o==null||!o.gn8()){w=1
 break}if(o.p2!=null){n=t.f
@@ -578,9 +578,9 @@ i=o.Q.b
 j.i(0,i.b,i.c)
 n.t()}}case 1:return A.i(u,v)}})
 return A.j($async$aE3,v)}}
-B.aZt.prototype={
+B.aZu.prototype={
 k(d){return new A.w(this.d,new B.fLp(this),null,null,x.B)}}
-var z=a.updateTypes(["~(m,jP)","aZt(v,ag)","y(jP,jP,m)","ad<E<m,jP>>()","B(jP,m)","e(v,jP)","jP(cu)","dv(v,E<m,jP>,e?)","aZs(v,y)"])
+var z=a.updateTypes(["~(m,jP)","aZu(v,ag)","y(jP,jP,m)","ad<E<m,jP>>()","B(jP,m)","e(v,jP)","jP(cu)","dv(v,E<m,jP>,e?)","aZt(v,y)"])
 B.iTw.prototype={
 $3(d,e,f){var w,v,u,t,s,r,q=null,p=this.a,o=p.a.c.a,n=o==null?q:o.cy
 if(n==null)n=A.p(x.N,x.s)
@@ -591,18 +591,18 @@ o=x.p
 u=A.cD(q,q,M.cNx(new B.cEg(p.d,v,w,q),60,K.av1),q,110,!1,q,!0,A.W(A.b([A.u(A.d("signedClients",q,q,!1),q,!1,!1,q,!1,q,!1,q,!1,!1,!1,!1,1,q,!1,!1,!1,16,q,q,!1,"")],o),C.e,q,C.T,C.j,0,q,q,C.f),!0)
 if(w){t=p.a
 s=t.c
-o=new A.f3(new B.iTv(p),A.G(A.b([new B.cEf(s,t.r,v.length,q),new B.btR(s,t.d,t.f,q)],o),C.e,q,C.d,C.H,q,C.f),!0,C.e,q)
+o=new A.f3(new B.iTv(p),A.G(A.b([new B.cEf(s,t.r,v.length,q),new B.btS(s,t.d,t.f,q)],o),C.e,q,C.d,C.H,q,C.f),!0,C.e,q)
 p=o}else{t=$.bf.p()
 s=A.u(A.d("noClientsSigned",q,q,!0),q,!1,!1,q,!1,q,!1,q,!1,!1,!1,!1,1,q,!1,!1,!1,20,q,q,!1,"")
 r=$.aq.p()
 r=A.aB(A.aV(A.G(A.b([new A.n(q,t*0.05,q,q),s,A.agL(C.aI,16,$.aq.p()*0.8,"",r*0.8)],o),C.e,q,C.T,C.j,q,C.f),q,q),1)
 p=p.a
-o=A.G(A.b([r,new B.btR(p.c,p.d,p.f,q)],o),C.e,q,C.d,C.j,q,C.f)
+o=A.G(A.b([r,new B.btS(p.c,p.d,p.f,q)],o),C.e,q,C.d,C.j,q,C.f)
 p=o}return A.bX(u,q,p,q,!1,q,23,!1,!1,q,!0,!1,q,!0)},
 $S:1291}
 B.iTv.prototype={
 $2(d,e){var w=this.a,v=w.a
-return new B.aZt(v.c,w.d,v.d,v.r,v.w,v.e,w.gdul(),e,null)},
+return new B.aZu(v.c,w.d,v.d,v.r,v.w,v.e,w.gdul(),e,null)},
 $S:z+1}
 B.iTs.prototype={
 $1(d){return d.y.a===0},
@@ -909,21 +909,21 @@ return A.iU(0,w,w,w,C.M,w,w,w,w,!1,w,w,C.S,w,!1,A.b([C.nH,Q.M3,A.nc(new B.fLl(u,
 $S:440}
 B.fLl.prototype={
 $2(d,e){var w=this,v=w.b[e],u=w.c.n(0,v.x),t=v.y.a===0,s=w.a,r=w.d,q=t&&r?new B.fLk(s,v):null
-return new B.aZs(v,s.e,s.x,s.c,s.r,s.f,r,u,t,q,null)},
+return new B.aZt(v,s.e,s.x,s.c,s.r,s.f,r,u,t,q,null)},
 $S:z+8}
 B.fLk.prototype={
 $0(){return $.avl().my(this.b.x)},
 $S:0};(function inheritance(){var w=a.inherit,v=a.inheritMany
 w(B.cEd,A.lz)
-w(B.aJQ,A.V)
+w(B.aJR,A.V)
 w(B.dns,A.X)
 v(A.aH,[B.iTw,B.iTs,B.iTt,B.iTu,B.jZB,B.jZA,B.jod,B.jmL,B.jmM,B.jqW,B.jqX,B.jjD,B.jni,B.fLi,B.fLh,B.eGE,B.eGG,B.eGH,B.fLr,B.fLq,B.fLs,B.fKW,B.fKS,B.fKU,B.fKV,B.fLp,B.fLo,B.fLm])
 v(A.bj,[B.iTv,B.jZv,B.jZx,B.jZz,B.jrb,B.joc,B.fLn,B.fLl])
 v(A.aG,[B.jZC,B.jZw,B.jZy,B.joe,B.jne,B.jnf,B.jng,B.jnh,B.fLg,B.eGK,B.fLu,B.fLt,B.fKX,B.fKT,B.fKP,B.fKQ,B.fKO,B.fLk])
-v(A.o,[B.btR,B.cg2,B.cEf,B.cEg,B.aZs,B.cEb,B.cEa,B.aZt])})()
-A.au(b.typeUniverse,JSON.parse('{"cEd":{"lz":["m"],"lz.K":"m"},"aJQ":{"V":[],"e":[]},"dns":{"X":["aJQ"]},"btR":{"o":[],"e":[]},"cg2":{"o":[],"e":[]},"cEf":{"o":[],"e":[]},"cEg":{"o":[],"e":[]},"aZs":{"o":[],"e":[]},"cEb":{"o":[],"e":[]},"cEa":{"o":[],"e":[]},"aZt":{"o":[],"e":[]}}'))
+v(A.o,[B.btS,B.cg2,B.cEf,B.cEg,B.aZt,B.cEb,B.cEa,B.aZu])})()
+A.au(b.typeUniverse,JSON.parse('{"cEd":{"lz":["m"],"lz.K":"m"},"aJR":{"V":[],"e":[]},"dns":{"X":["aJR"]},"btS":{"o":[],"e":[]},"cg2":{"o":[],"e":[]},"cEf":{"o":[],"e":[]},"cEg":{"o":[],"e":[]},"aZt":{"o":[],"e":[]},"cEb":{"o":[],"e":[]},"cEa":{"o":[],"e":[]},"aZu":{"o":[],"e":[]}}'))
 var y={b:"assets/animations/delete_animation.json.zip"}
 var x=(function rtii(){var w=A.t
 return{e:w("z<te>"),U:w("z<cA>"),S:w("z<m>"),p:w("z<e>"),V:w("E<m,jP>"),P:w("b5"),d:w("iY"),s:w("te"),D:w("jP"),J:w("cA"),N:w("m"),C:w("w<E<m,jP>>"),z:w("w<b4<m>>"),B:w("w<m>"),A:w("w<B>"),b:w("w<iY?>"),n:w("I<E<m,jP>>"),q:w("I<m>"),y:w("B"),X:w("ap?"),x:w("anC?"),u:w("B?"),H:w("~")}})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"mXx","avl",()=>new B.cEd(null,A.aZ(!1,x.y),A.aZ(A.al(x.N),A.t("b4<m>"))))})()};
-(a=>{a["p2NbEMCwm+ZSdQQ6HVSgq+BZM5g="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WlgNtAUQK/uC/k6dnp8JyDPjFAY="]=a.current})($__dart_deferred_initializers__);

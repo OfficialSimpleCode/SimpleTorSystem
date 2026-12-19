@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={far:function far(){this.a=$},fas:function fas(){},
-lwa(d,e){return new B.bnu(d,e,null)},
-bnu:function bnu(d,e,f){this.c=d
+lwa(d,e){return new B.bnv(d,e,null)},
+bnv:function bnv(d,e,f){this.c=d
 this.d=e
 this.a=f},
 dhN:function dhN(){this.c=this.a=null},
@@ -55,7 +55,7 @@ B.far.prototype={
 bU1(d){var x=A.N(d,y.h)
 C.c.aP(x,new B.fas())
 return x}}
-B.bnu.prototype={
+B.bnv.prototype={
 R(){return new B.dhN()}}
 B.dhN.prototype={
 a6(){this.a9()
@@ -70,13 +70,13 @@ k(d){var x=null,w=A.cD(x,x,x,x,x,!1,x,!0,A.u(A.d("healthStatementSentLinks",x,x,
 v===$&&A.a()
 return A.bX(w,x,new A.w(v,new B.iIF(this),x,x,y.A),x,!1,x,23,!1,!1,x,!0,!1,x,!0)}}
 B.cqE.prototype={
-k(d){var x,w=this,v=null,u="dd-MM-yyyy",t=w.c,s=t.f.kh(),r=w.ge1D(),q=w.gdBo(),p=A.L(u,v).E(s),o=A.L("HH:mm",v).E(s),n=A.b([A.d(w.ge1E(),v,v,!0)],y.x),m=t.w,l=t.r
+k(d){var x,w=this,v=null,u="dd-MM-yyyy",t=w.c,s=t.f.ki(),r=w.ge1D(),q=w.gdBo(),p=A.L(u,v).E(s),o=A.L("HH:mm",v).E(s),n=A.b([A.d(w.ge1E(),v,v,!0)],y.x),m=t.w,l=t.r
 t=t.e
 if(t===C.a8k&&m!=null){t=A.d("healthStatementLinkFilledAt",v,v,!1)
-x=m.kh()
+x=m.ki()
 x=A.L(u,v).E(x)
 n.push(A.a1(t,"DATE",x))}else if(t===C.QW&&l!=null){t=A.d("healthStatementLinkExpiresAt",v,v,!1)
-x=l.kh()
+x=l.ki()
 x=A.L(u,v).E(x)
 n.push(A.a1(t,"DATE",x))}t=C.c.bq(n," \xb7 ")
 x=A.d(w.ge57(),v,v,!1)
@@ -145,12 +145,12 @@ $0(){},
 $S:7};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.far,A.ap)
 x(B.fas,A.bj)
-x(B.bnu,A.V)
+x(B.bnv,A.V)
 x(B.dhN,A.X)
 x(B.iIF,A.aH)
 w(A.aG,[B.iIE,B.f9O])
 w(A.o,[B.cqE,B.cqH])})()
-A.au(b.typeUniverse,JSON.parse('{"bnu":{"V":[],"e":[]},"dhN":{"X":["bnu"]},"cqE":{"o":[],"e":[]},"cqH":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bnv":{"V":[],"e":[]},"dhN":{"X":["bnv"]},"cqE":{"o":[],"e":[]},"cqH":{"o":[],"e":[]}}'))
 var y={h:A.t("r4"),x:A.t("z<m>"),u:A.t("z<e>"),A:A.t("w<Z<r4>>"),t:A.t("I<Z<r4>>"),v:A.t("~")};(function lazyInitializers(){var x=a.lazyFinal
 x($,"mUr","dRa",()=>new B.far())})()};
-(a=>{a["XZkGUAGP5TjFIxAW5/0RYFVEmiE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RCJJPNS/KN4sjyEvFbZx9xlxuPw="]=a.current})($__dart_deferred_initializers__);

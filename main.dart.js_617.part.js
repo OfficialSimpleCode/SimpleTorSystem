@@ -40,7 +40,7 @@ _.e=t
 _.f=u
 _.r=v
 _.w=null},
-bFm:function bFm(d){this.a=d},
+bFn:function bFn(d){this.a=d},
 hZ6:function hZ6(d){this.a=d},
 l95(d,e){var x=A.d("sendingProgress",null,null,!1)
 x=A.a1(x,"DONE",""+d)
@@ -54,7 +54,7 @@ C=c[2]
 D=c[815]
 B=a.updateHolder(c[491],B)
 B.jP.prototype={}
-B.bFm.prototype={
+B.bFn.prototype={
 k(d){var x=null
 return A.a6(x,x,0.3,x,x,A.ba(new A.F(new A.D(10,10,10,10),A.ej(!1,x,!0,!1,x,!1,x,x,!0,!1,0.7,C.b3,!1,15,A.d("notEnoughPaymentRequestsCounter",x,x,!0),x),x),x,x,!1,!1,!1,x,x,x,x,new B.hZ6(d),x,!1,x),C.o,x,x,0,!1,x,x,x,x,x,!1,x,x,x,x,x,!1,!1,!1,x)}}
 var z=a.updateTypes([])
@@ -75,9 +75,9 @@ w.c.sl(0,x)
 w=x}return w},
 $S:147};(function inheritance(){var x=a.inherit
 x(B.jP,A.cu)
-x(B.bFm,A.o)
+x(B.bFn,A.o)
 x(B.hZ6,A.aG)
 x(B.hi8,A.bj)})()
-A.au(b.typeUniverse,JSON.parse('{"jP":{"cu":[],"a0J":[]},"bFm":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"jP":{"cu":[],"a0J":[]},"bFn":{"o":[],"e":[]}}'))
 var y={a:A.t("z<ut>"),g:A.t("m"),f:A.t("~")}};
-(a=>{a["8Ob13hJx7U/LwBc0nbD7pOMkd8s="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2gtQV7w/l9mJmEasGLMjtQVnMUM="]=a.current})($__dart_deferred_initializers__);

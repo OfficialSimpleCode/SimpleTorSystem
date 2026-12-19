@@ -60,7 +60,7 @@ B.fCq.prototype={
 $0(){var x=0,w=A.k(y.f),v=this
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:x=2
-return A.c(A.aDf("assets/animations/notification.json.zip",v.a,A.d("buyMessagesExplain",null,null,!0),A.d("buyMessages",null,null,!0),C.n2),$async$$0)
+return A.c(A.aDg("assets/animations/notification.json.zip",v.a,A.d("buyMessagesExplain",null,null,!0),A.d("buyMessages",null,null,!0),C.n2),$async$$0)
 case 2:return A.i(null,w)}})
 return A.j($async$$0,w)},
 $S:2}
@@ -73,4 +73,4 @@ x(A.o,[B.cyF,B.cAB])
 w(B.fCq,A.aG)})()
 A.au(b.typeUniverse,JSON.parse('{"cyF":{"o":[],"e":[]},"cAB":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),a:A.t("w<qs>"),m:A.t("w<B>"),l:A.t("I<B>"),f:A.t("~")}};
-(a=>{a["83K6jNS/HaGYNTSxPxCtN1uTqbo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["AprnFCkgItQdUCL7+S46pEZce0A="]=a.current})($__dart_deferred_initializers__);

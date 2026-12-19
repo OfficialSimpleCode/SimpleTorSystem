@@ -1,20 +1,20 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-aDb(d,e,f,g,h,i,j){var x=0,w=A.k(y.f),v
-var $async$aDb=A.f(function(k,l){if(k===1)return A.h(l,w)
+aDc(d,e,f,g,h,i,j){var x=0,w=A.k(y.f),v
+var $async$aDc=A.f(function(k,l){if(k===1)return A.h(l,w)
 for(;;)switch(x){case 0:x=3
-return A.c(A.aP(d,A.aO("createBalanceItemSheet","")),$async$aDb)
+return A.c(A.aP(d,A.aO("createBalanceItemSheet","")),$async$aDc)
 case 3:if(l!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 v=null
 x=1
 break}A.az("createBalanceItemSheet")
 x=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,E.lmu(new B.k_G(),e,f,g,h,i,j),1,!0).b5(),$async$aDb)
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,E.lmu(new B.k_G(),e,f,g,h,i,j),1,!0).b5(),$async$aDc)
 case 4:v=l
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$aDb,w)},
+return A.j($async$aDc,w)},
 k_G:function k_G(){}},D,E
 A=c[0]
 C=c[2]
@@ -34,4 +34,4 @@ return A.j($async$$1,w)},
 $S:363};(function inheritance(){var x=a.inherit
 x(B.k_G,A.aH)})()
 var y={g:A.t("hT"),f:A.t("hT?")};(function constants(){D.azL=new A.af(62781,"FontAwesomeSolid","font_awesome_flutter",!1)})()};
-(a=>{a["O/YvZWDvoIeqvU5OcinSdOQWJ/o="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Ru2K9TptK5jhN83J+8TVs0oT/n8="]=a.current})($__dart_deferred_initializers__);

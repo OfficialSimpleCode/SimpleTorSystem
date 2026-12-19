@@ -9,8 +9,8 @@ _.c=g
 _.d=h
 _.e=i
 _.f=j},
-kOe(){return new B.bp3(null)},
-bp3:function bp3(d){this.a=d},
+kOe(){return new B.bp4(null)},
+bp4:function bp4(d){this.a=d},
 djA:function djA(){this.c=this.a=null},
 iLl:function iLl(){},
 cIL:function cIL(d){this.a=d},
@@ -59,7 +59,7 @@ F=c[667]
 L=c[1177]
 M=c[804]
 B.fjW.prototype={}
-B.bp3.prototype={
+B.bp4.prototype={
 R(){return new B.djA()}}
 B.djA.prototype={
 a6(){this.a9()
@@ -105,9 +105,9 @@ t.toString
 $.bc()
 v=new A.bn(t)
 v.by(q,t)
-return new F.b0z(A.b([new A.n(o,28,o,o),new A.bh(x,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(w,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(r,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(p.aeg(d,v.cp(0,!0),"profitAndLossProfit",m<0,"profitAndLossProfitExplain"),!0,!0,o,C.d,o)],u),new B.h0a(p,d),o)},
+return new F.b0A(A.b([new A.n(o,28,o,o),new A.bh(x,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(w,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(r,!0,!0,o,C.d,o),new A.n(o,28,o,o),new A.bh(p.aeg(d,v.cp(0,!0),"profitAndLossProfit",m<0,"profitAndLossProfitExplain"),!0,!0,o,C.d,o)],u),new B.h0a(p,d),o)},
 aeg(d,e,f,g,h){var x=null,w=A.d(f,x,x,!1),v=A.q(d).ax.y.L(0.15),u=h==null?x:A.d(h,x,x,!1),t=A.d(f,x,x,!1),s=g?A.fy(100,C.a1.gl(0)>>>16&255,C.a1.gl(0)>>>8&255,C.a1.gl(0)&255):A.q(d).ax.k2
-return G.bil(s,u,t,x,g?A.dB(A.q(d)):A.q(d).ax.k3,w,v,e)},
+return G.bim(s,u,t,x,g?A.dB(A.q(d)):A.q(d).ax.k3,w,v,e)},
 d6b(d,e,f,g){return this.aeg(d,e,f,g,null)}}
 B.cIM.prototype={
 k(d){var x=null
@@ -199,14 +199,14 @@ x.sl(0,y.h.a(d.a))
 x.t()}return!0},
 $S:52};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.fjW,A.aeu)
-x(B.bp3,A.V)
+x(B.bp4,A.V)
 x(B.djA,A.X)
 w(A.aH,[B.iLl,B.eWG,B.hqs])
 w(A.o,[B.cIL,B.cIM,B.clW,B.cQs])
 w(A.aG,[B.h0a,B.h0c,B.eWE,B.eWF,B.hqq,B.hqr])
 x(B.h0b,A.bj)})()
-A.au(b.typeUniverse,JSON.parse('{"bp3":{"V":[],"e":[]},"djA":{"X":["bp3"]},"cIL":{"o":[],"e":[]},"cIM":{"o":[],"e":[]},"clW":{"o":[],"e":[]},"cQs":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bp4":{"V":[],"e":[]},"djA":{"X":["bp4"]},"cIL":{"o":[],"e":[]},"cIM":{"o":[],"e":[]},"clW":{"o":[],"e":[]},"cQs":{"o":[],"e":[]}}'))
 var y=(function rtii(){var x=A.t
 return{c:x("mT"),j:x("z<cA>"),u:x("z<e>"),h:x("as2"),w:x("m"),B:x("w<tk>"),z:x("w<as2?>"),e:x("B"),f:x("tk?"),v:x("~")}})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"mUX","aoW",()=>new B.fjW(A.a0i(null),A.aZ(null,A.t("as2?")),A.aZ(C.c.em(C.iE),A.t("b4<ec>")),A.aZ(A.al(y.w),A.t("b4<m>")),A.aZ(C.hL,A.t("na")),A.aZ(C.im,A.t("rL")),A.aZ(C.pX,A.t("tk"))))})()};
-(a=>{a["5aV02tVV5fj6uRcC2SJ1XqBnYyM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["qEr5NwwhbHs7qAnmVwpf1W6WYpA="]=a.current})($__dart_deferred_initializers__);

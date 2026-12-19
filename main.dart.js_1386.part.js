@@ -4,7 +4,7 @@ lNC(){return new C.d02(null)},
 d02:function d02(d){this.a=d},
 c28:function c28(d){this.a=d},
 cT7:function cT7(d){this.a=d},
-bQa:function bQa(d,e,f,g){var _=this
+bQb:function bQb(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -24,8 +24,8 @@ k(d){var x=null
 return A.G(A.b([D.elY,B.oP,A.u(A.d("webLoginLinkPageTitle",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,22,x,x,!1,""),B.d4,A.u(A.d("webLoginLinkPageBody",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,15,x,x,!1,"")],y.e),B.e,x,B.d,B.H,x,B.f)}}
 C.cT7.prototype={
 k(d){var x=null,w=y.e
-return A.G(A.b([A.u(A.d("webLoginLinkPageNoApp",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.6,x,!1,!1,!1,14,x,x,!1,""),B.iM,A.e0(B.hO,A.b([new C.bQa(B.RC,"App Store","https://apps.apple.com/il/app/simple-tor/id6444347892",D.eAR),new C.bQa(D.cnA,"Google Play","https://play.google.com/store/apps/details?id=com.simpletor.management_system_app",D.eAS)],w),B.b6,B.a9,B.ai,12,12,x)],w),B.e,x,B.d,B.H,x,B.f)}}
-C.bQa.prototype={
+return A.G(A.b([A.u(A.d("webLoginLinkPageNoApp",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.6,x,!1,!1,!1,14,x,x,!1,""),B.iM,A.e0(B.hO,A.b([new C.bQb(B.RC,"App Store","https://apps.apple.com/il/app/simple-tor/id6444347892",D.eAR),new C.bQb(D.cnA,"Google Play","https://play.google.com/store/apps/details?id=com.simpletor.management_system_app",D.eAS)],w),B.b6,B.a9,B.ai,12,12,x)],w),B.e,x,B.d,B.H,x,B.f)}}
+C.bQb.prototype={
 k(d){var x,w=null,v=A.q(d).ax,u=v.CW
 if(u==null)u=v.y
 x=v.cx
@@ -42,9 +42,9 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:2};(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.o,[C.d02,C.c28,C.cT7,C.bQa])
+x(A.o,[C.d02,C.c28,C.cT7,C.bQb])
 w(C.jb_,A.aG)})()
-A.au(b.typeUniverse,JSON.parse('{"d02":{"o":[],"e":[]},"c28":{"o":[],"e":[]},"cT7":{"o":[],"e":[]},"bQa":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"d02":{"o":[],"e":[]},"c28":{"o":[],"e":[]},"cT7":{"o":[],"e":[]},"bQb":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),a:A.t("aL<m>"),f:A.t("~")};(function constants(){var x=a.makeConstList
 D.bhv=new A.b1(0,460,0,1/0)
 D.bfI=new C.c28(null)
@@ -57,4 +57,4 @@ D.cnA=new A.af(62379,"FontAwesomeBrands","font_awesome_flutter",!1)
 D.elY=new F.aAQ(136,E.azu,null)
 D.eAR=new A.aL("webLoginLinkAppStore",y.a)
 D.eAS=new A.aL("webLoginLinkGooglePlay",y.a)})()};
-(a=>{a["5/pnsn9lR+8ABajFyrxRVCRn44A="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["rba+ECktORMTDzGCzEIGSPodL14="]=a.current})($__dart_deferred_initializers__);

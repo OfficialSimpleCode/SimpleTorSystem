@@ -7,12 +7,12 @@ this.a=f},
 eAm:function eAm(){},
 eAl:function eAl(d){this.a=d},
 eAk:function eAk(d){this.a=d},
-bCH:function bCH(d,e){this.c=d
+bCI:function bCI(d,e){this.c=d
 this.a=e},
-bQy:function bQy(){this.c=this.a=null},
+bQz:function bQz(){this.c=this.a=null},
 jdw:function jdw(d){this.a=d},
 jdv:function jdv(){},
-l37(d){var x=d.kh(),w=Date.now()
+l37(d){var x=d.ki(),w=Date.now()
 return A.fK(x,A.cP(new A.Y(w,0,!1))===x.gX()?"dd.MM":"dd.MM.yy",null)+" \xb7 "+A.L("HH:mm",null).E(x)}},D,E,F
 A=c[0]
 C=c[2]
@@ -32,14 +32,14 @@ v=A.b([u.bRx(C.r3,24,!w,"customerTermsApprovedAt",v)],y.j)
 if(q===F.asV)v.push(u.bRx(D.cmY,4,!0,"customerTermsLastChange",B.l37(s.ax)))
 r=A.b([C.d4,r,A.a3(!0,C.q,t,t,v,t,t,x,0,"",!1,t,t,t,C.d,!1,t,t,!0,!0,t,t,t,t,!1,t,t,t,t,t)],y.e)
 x=u.d
-if(x!=null)r.push(new B.bCH(x,t))
+if(x!=null)r.push(new B.bCI(x,t))
 r.push(C.ck)
 return A.G(r,C.e,t,C.d,C.H,t,C.f)},
 bRx(d,e,f,g,h){var x=null,w=f?C.Z:x
 return A.ab(!1,x,!0,!0,!0,!1,C.C,x,!0,!1,d,e,!0,x,!1,!1,x,x,x,g,!1,!1,!1,!0,!1,x,x,x,x,!1,!1,x,!0,!1,x,x,!0,x,x,x,x,x,!0,!0,x,x,x,x,!0,A.bd(x,x,x,C.E,x,!1,new B.eAk(h),w,x,!0),0.5,x)}}
-B.bCH.prototype={
-R(){return new B.bQy()}}
-B.bQy.prototype={
+B.bCI.prototype={
+R(){return new B.bQz()}}
+B.bQz.prototype={
 k(d){var x=null,w=A.q(d).ax,v=w.CW
 w=v==null?w.y:v
 return A.a3(!0,C.q,x,x,A.b([A.ab(!1,x,!0,!0,!0,!1,C.C,x,!0,!1,C.uh,1,!0,x,!1,!1,x,x,x,"showTermsTagOnBookings",!1,!1,!1,!0,!1,x,x,x,this.ge6P(),!1,!1,x,!0,!1,x,x,!0,x,x,x,x,x,!0,!0,x,new A.cQ(this.a.c.c6.ay,new B.jdw(this),x),x,x,!0,x,0.5,x)],y.j),x,x,w,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x)},
@@ -76,12 +76,12 @@ $S:15}
 B.jdv.prototype={
 $0(){},
 $S:0};(function installTearOffs(){var x=a._instance_0u
-x(B.bQy.prototype,"ge6P","c33",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.bQz.prototype,"ge6P","c33",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.ces,A.o)
 w(A.aG,[B.eAm,B.eAl,B.eAk,B.jdv])
-x(B.bCH,A.V)
-x(B.bQy,A.X)
+x(B.bCI,A.V)
+x(B.bQz,A.X)
 x(B.jdw,A.bj)})()
-A.au(b.typeUniverse,JSON.parse('{"ces":{"o":[],"e":[]},"bCH":{"V":[],"e":[]},"bQy":{"X":["bCH"]}}'))
+A.au(b.typeUniverse,JSON.parse('{"ces":{"o":[],"e":[]},"bCI":{"V":[],"e":[]},"bQz":{"X":["bCI"]}}'))
 var y={j:A.t("z<cA>"),e:A.t("z<e>"),f:A.t("~")};(function constants(){D.cmY=new A.af(983823,"MaterialIcons",null,!1)})()};
-(a=>{a["Onpi+2pUvZ/AZvD2MyNe5QNzSZ0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WxzuHuduwJn2lmDt6GiFI7lIn/M="]=a.current})($__dart_deferred_initializers__);

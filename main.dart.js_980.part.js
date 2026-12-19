@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-lOe(d){return new B.bG1(d,null)},
-bG1:function bG1(d,e){this.c=d
+lOe(d){return new B.bG2(d,null)},
+bG2:function bG2(d,e){this.c=d
 this.a=e},
 dCB:function dCB(){this.c=this.a=null},
 jim:function jim(){},
@@ -16,7 +16,7 @@ B=a.updateHolder(c[348],B)
 D=c[1070]
 E=c[1066]
 F=c[1071]
-B.bG1.prototype={
+B.bG2.prototype={
 R(){return new B.dCB()}}
 B.dCB.prototype={
 k(d){var x,w=null,v=$.aa?$.fb.p():w,u=A.dz(!1,w,w,w,w,new B.jil(d),new B.jim(),!0,!0,!0,!1,w,w),t=$.aq.p(),s=A.u(A.d("whatsappAiBotTone",w,w,!1),C.A,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,16,w,w,!1,""),r=A.q(d).ax,q=r.CW
@@ -50,13 +50,13 @@ x.toString
 A.R(x,!1).H(this.b)
 return null},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.bG1,A.V)
+x(B.bG2,A.V)
 x(B.dCB,A.X)
 w(A.aG,[B.jim,B.jil,B.jik,B.jij])})()
-A.au(b.typeUniverse,JSON.parse('{"bG1":{"V":[],"e":[]},"dCB":{"X":["bG1"]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bG2":{"V":[],"e":[]},"dCB":{"X":["bG2"]}}'))
 var y={b:A.t("z<cA>"),e:A.t("z<e>")};(function constants(){var x=a.makeConstList
 D.dnF=x([C.nN,C.Bl,C.Gj],A.t("z<af9>"))
 D.dUa=new A.A([C.nN,7,C.Bl,10,C.Gj,14],A.t("A<af9,y>"))
 D.ciR=new A.af(58747,"MaterialIcons",null,!1)
 D.dUb=new A.A([C.nN,D.ciR,C.Bl,F.a9_,C.Gj,C.ayt],A.t("A<af9,af>"))})()};
-(a=>{a["Skpnp1lz/1wEwGKiB7nxyIFEfX8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["JNjF/iN4pfF/FBFqiXl3MaJ0ocw="]=a.current})($__dart_deferred_initializers__);

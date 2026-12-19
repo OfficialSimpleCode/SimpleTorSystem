@@ -11,7 +11,7 @@ m1h(d,e){if(e===C.ia||d===C.I7||d===C.Px)return D.a4j
 if(C.c.n(C.pA,e)||C.c.n(C.kb,e)||I.acw.G(0,e))return D.amz
 if(C.c.n(F.E4,e)&&d===C.Pw)return D.boC
 return D.a4j},
-bfm:function bfm(d,e){this.a=d
+bfn:function bfn(d,e){this.a=d
 this.b=e},
 ls6(d,e,f){return new B.cih(d,e,f,null)},
 cih:function cih(d,e,f,g){var _=this
@@ -75,7 +75,7 @@ break}else i=l
 w=5
 break
 case 4:w=6
-return A.c(G.aCW(e),$async$aof)
+return A.c(G.aCX(e),$async$aof)
 case 6:i=!i
 case 5:if(i){w=1
 break}m.a=null
@@ -92,7 +92,7 @@ break
 case 9:if(s===C.k_&&t.Q>0.009){r=C.m.m8((t.a.a-t.Q)*100)/100
 t=f.a.Q
 s=r<0?0:r
-m.a=new A.aGp(t,s,r<=0.01)}case 8:w=11
+m.a=new A.aGq(t,s,r<=0.01)}case 8:w=11
 return A.c(B.jyc(e,m.a,f),$async$aof)
 case 11:if(i!==!0){w=1
 break}q=new A.iL().k_()
@@ -121,7 +121,7 @@ break}else i=l
 w=20
 break
 case 19:w=21
-return A.c(G.aCW(e),$async$aof)
+return A.c(G.aCX(e),$async$aof)
 case 21:case 20:w=i?17:18
 break
 case 17:w=22
@@ -193,9 +193,9 @@ jyd:function jyd(){},
 jye:function jye(){},
 jkQ:function jkQ(){},
 jkR:function jkR(){},
-bV0(d,e,f){return B.m1G(d,e,f)},
+bV1(d,e,f){return B.m1G(d,e,f)},
 m1G(a4,a5,a6){var w=0,v=A.k(x.H),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3
-var $async$bV0=A.f(function(a7,a8){if(a7===1)return A.h(a8,v)
+var $async$bV1=A.f(function(a7,a8){if(a7===1)return A.h(a8,v)
 for(;;)switch(w){case 0:f={}
 e=a5.a
 d=e.dy
@@ -210,7 +210,7 @@ s=A.b([t.a_h()],x.M)
 if(a0)s.push($.ds().akN(e).Z(new B.jzp(f),x.c))
 a3=J
 w=3
-return A.c(A.aN(y.c,a4,!1,C.N,A.dd(s,!1,x.H).Z(new B.jzq(),x.y),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$bV0)
+return A.c(A.aN(y.c,a4,!1,C.N,A.dd(s,!1,x.H).Z(new B.jzq(),x.y),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$bV1)
 case 3:if(!a3.H(a8,!0)||a4.e==null){w=1
 break}r=t.ax
 if(r!=null)s=a0&&f.a==null
@@ -227,7 +227,7 @@ case 4:a8=C.c.ga3(q)
 w=5
 break
 case 6:w=7
-return A.c(A.bWV(q,a4,null,A.d("closeDocumentWith_"+d.b,null,null,!1)),$async$bV0)
+return A.c(A.bWW(q,a4,null,A.d("closeDocumentWith_"+d.b,null,null,!1)),$async$bV1)
 case 7:case 5:p=a8
 if(p==null||a4.e==null){w=1
 break}s=e.e
@@ -250,9 +250,9 @@ h=A.a1(f,"DOCUMENT_NUMBER",k)
 f=e.d
 g=j?l:null
 w=8
-return A.c(A.afD(null,n,a4,f,h,A.iV(e.a.b.a),null,p,null,null,null,null,i,new A.a3n(a1,s,d,o,!0),g,null,C.mg,null,null,new B.jzs(a6,e,a5),a2),$async$bV0)
+return A.c(A.afD(null,n,a4,f,h,A.iV(e.a.b.a),null,p,null,null,null,null,i,new A.a3n(a1,s,d,o,!0),g,null,C.mg,null,null,new B.jzs(a6,e,a5),a2),$async$bV1)
 case 8:case 1:return A.i(u,v)}})
-return A.j($async$bV0,v)},
+return A.j($async$bV1,v)},
 jzp:function jzp(d){this.a=d},
 jzq:function jzq(){},
 jzr:function jzr(d){this.a=d},
@@ -426,12 +426,12 @@ if(d.dx!==C.cB)return A.d("document",w,w,!0)
 return A.d(A.a_t(d.dy),w,w,!1)+" "+A.T(d.e)},
 kjq(d,e,f,g){var w=0,v=A.k(x.H),u
 var $async$kjq=A.f(function(h,i){if(h===1)return A.h(i,v)
-for(;;)switch(w){case 0:if(e.dx===C.cB){if(!K.bVE(e)){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
+for(;;)switch(w){case 0:if(e.dx===C.cB){if(!K.bVF(e)){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 w=1
 break}}else if(!E.kA3(e)){new A.S(A.d("originalTakeFewMinutes",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 w=1
 break}w=3
-return A.c(H.aDp(d,new B.kjr(B.mOf(),e,g,f),!0,B.mOe(e)),$async$kjq)
+return A.c(H.aDq(d,new B.kjr(B.mOf(),e,g,f),!0,B.mOe(e)),$async$kjq)
 case 3:case 1:return A.i(u,v)}})
 return A.j($async$kjq,v)},
 lWy(d,e,f){return $.ds().aUa(d,C.yI,e,f)},
@@ -474,7 +474,7 @@ L=c[294]
 M=c[854]
 N=c[875]
 E=c[630]
-B.bfm.prototype={
+B.bfn.prototype={
 O(){return"CancelDocumentAction."+this.b}}
 B.cih.prototype={
 k(d){return new A.w(this.c,new B.eN4(this),null,null,x._)}}
@@ -593,7 +593,7 @@ $0(){var w=0,v=A.k(x.H),u,t=this,s
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:s=t.a
 w=3
-return A.c(B.bV0(t.b,s.c,s.e),$async$$0)
+return A.c(B.bV1(t.b,s.c,s.e),$async$$0)
 case 3:u=e
 w=1
 break
@@ -760,7 +760,7 @@ return A.j($async$$0,v)},
 $S:2};(function installTearOffs(){var w=a.installStaticTearOff
 w(B,"mOf",0,null,["$3$document$fromUser$variant"],["lWy"],0,0)})();(function inheritance(){var w=a.inheritMany,v=a.inherit
 w(A.aH,[B.jzy,B.eN4,B.jpd,B.jpe,B.jpg,B.jyd,B.jye,B.jkQ,B.jkR,B.jzp,B.jzq,B.jzs,B.jzw,B.jzx,B.jCI,B.jCJ,B.jzo,B.jlg,B.jlh,B.jWm,B.jWn,B.k9M,B.jlj,B.jlk])
-v(B.bfm,A.ho)
+v(B.bfn,A.ho)
 w(A.o,[B.cih,B.c6I])
 w(A.aG,[B.eMW,B.eMX,B.eMY,B.eMZ,B.eN_,B.eN0,B.eN1,B.eN2,B.eN3,B.jpf,B.kjr,B.ekK])
 v(B.jzr,A.bj)})()
@@ -768,9 +768,9 @@ A.au(b.typeUniverse,JSON.parse('{"cih":{"o":[],"e":[]},"c6I":{"o":[],"e":[]}}'))
 var y={c:"assets/animations/success_animation.json.zip"}
 var x=(function rtii(){var w=A.t
 return{d:w("ik"),s:w("ec"),X:w("A<ec,Z<ec>>"),Z:w("z<ec>"),M:w("z<ad<~>>"),D:w("z<cA>"),p:w("z<e>"),P:w("b5"),N:w("m"),_:w("w<e8>"),I:w("aA<ec>"),y:w("B"),S:w("y"),c:w("adl?"),u:w("B?"),H:w("~")}})();(function constants(){var w=a.makeConstList
-D.a4j=new B.bfm(0,"none")
-D.amz=new B.bfm(1,"cancel")
-D.boC=new B.bfm(2,"markHandled")
+D.a4j=new B.bfn(0,"none")
+D.amz=new B.bfn(1,"cancel")
+D.boC=new B.bfn(2,"markHandled")
 D.dnb=w([C.lv,C.qL],x.Z)
 D.db7=w([C.dB],x.Z)
 D.dsl=new A.A([C.k0,D.db7],x.X)
@@ -780,4 +780,4 @@ D.dcK=w([C.dr,C.fU,C.lv,C.k0,C.dB],x.Z)
 D.cY1=w([C.dr,C.fU,C.lv],x.Z)
 D.db6=w([C.ia],x.Z)
 D.dsy=new A.A([C.lv,D.do1,C.tJ,D.dnB,C.qK,D.dcK,C.k0,D.cY1,C.qM,D.db6,C.qL,M.UJ],x.X)})();(function staticFields(){$.jkz=A.p(x.N,A.t("ad<~>"))})()};
-(a=>{a["m0uy/zxiA09hK8Q2OWxV3ux42oA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["x8sRn+yBj9FEFz55AUPvKL4NZhg="]=a.current})($__dart_deferred_initializers__);

@@ -1,13 +1,13 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,D,E,G,B={
-aQF(d,e,f){var w=0,v=A.k(x.z),u
-var $async$aQF=A.f(function(g,h){if(g===1)return A.h(h,v)
+aQG(d,e,f){var w=0,v=A.k(x.z),u
+var $async$aQG=A.f(function(g,h){if(g===1)return A.h(h,v)
 for(;;)switch(w){case 0:w=6
-return A.c(A.aP(d,A.aO("workerPermissionPage","")),$async$aQF)
+return A.c(A.aP(d,A.aO("workerPermissionPage","")),$async$aQG)
 case 6:w=h===!0?3:5
 break
 case 3:w=7
-return A.c(A.cq(new B.k0E(d,f,e),"settings/workers/crew/permissions",x.z),$async$aQF)
+return A.c(A.cq(new B.k0E(d,f,e),"settings/workers/crew/permissions",x.z),$async$aQG)
 case 7:u=h
 w=1
 break
@@ -15,12 +15,12 @@ w=4
 break
 case 5:new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 case 4:case 1:return A.i(u,v)}})
-return A.j($async$aQF,v)},
+return A.j($async$aQG,v)},
 k0E:function k0E(d,e,f){this.a=d
 this.b=e
 this.c=f},
-lpP(d,e){return new B.bh_(e,d,null)},
-bh_:function bh_(d,e,f){this.c=d
+lpP(d,e){return new B.bh0(e,d,null)},
+bh0:function bh0(d,e,f){this.c=d
 this.d=e
 this.a=f},
 evT:function evT(d,e){this.a=d
@@ -76,21 +76,21 @@ cPa:function cPa(d,e){this.c=d
 this.a=e},
 hl5:function hl5(d,e){this.a=d
 this.b=e},
-bWM(d,e,f,g){var w=0,v=A.k(x.G),u
-var $async$bWM=A.f(function(h,i){if(h===1)return A.h(i,v)
+bWN(d,e,f,g){var w=0,v=A.k(x.G),u
+var $async$bWN=A.f(function(h,i){if(h===1)return A.h(i,v)
 for(;;)switch(w){case 0:w=3
-return A.c(A.aP(d,A.aO("workerRolePickerSheet","")),$async$bWM)
+return A.c(A.aP(d,A.aO("workerRolePickerSheet","")),$async$bWN)
 case 3:if(i!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 u=null
 w=1
 break}A.az("workerRolePickerSheet")
 w=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,G.lpO(e,f,g),1,!0).b5(),$async$bWM)
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,G.lpO(e,f,g),1,!0).b5(),$async$bWN)
 case 4:u=i
 w=1
 break
 case 1:return A.i(u,v)}})
-return A.j($async$bWM,v)}},F
+return A.j($async$bWN,v)}},F
 J=c[1]
 A=c[0]
 C=c[2]
@@ -99,7 +99,7 @@ E=c[400]
 G=c[401]
 B=a.updateHolder(c[571],B)
 F=c[1381]
-B.bh_.prototype={
+B.bh0.prototype={
 k(d){var w=new A.I(this.d,$.a_(),x.d)
 return new A.w(w,new B.evT(this,w),null,null,x.i)}}
 B.caI.prototype={
@@ -271,7 +271,7 @@ B.caR.prototype={
 k(d){var w=null,v=this.c,u=A.q(d).ax,t=u.CW
 u=t==null?u.y:t
 t=v.id
-return new A.by(A.ab(!1,w,!1,!0,!1,!1,C.C,A.ax(w,A.nP(w,2,v.aK===C.c3?"assets/woman_profile.webp":"assets/man_profile.webp",17,!1,!1,t,!1),C.o,w,w,new A.bi(u,w,w,w,w,w,w,C.aN),w,w,w,w,w,w,w,w),!0,!1,w,13,!0,w,this.d,this.e,w,w,w,v.k2,!1,!1,!1,!0,!1,w,w,w,w,!0,!1,w,!0,!1,w,w,!0,w,w,w,w,w,!0,!0,w,new A.bBM(v,w),w,w,!1,w,0.3,w),w,!1,w)}}
+return new A.by(A.ab(!1,w,!1,!0,!1,!1,C.C,A.ax(w,A.nP(w,2,v.aK===C.c3?"assets/woman_profile.webp":"assets/man_profile.webp",17,!1,!1,t,!1),C.o,w,w,new A.bi(u,w,w,w,w,w,w,C.aN),w,w,w,w,w,w,w,w),!0,!1,w,13,!0,w,this.d,this.e,w,w,w,v.k2,!1,!1,!1,!0,!1,w,w,w,w,!0,!1,w,!0,!1,w,w,!0,w,w,w,w,w,!0,!0,w,new A.bBN(v,w),w,w,!1,w,0.3,w),w,!1,w)}}
 B.caS.prototype={
 k(d){var w=this,v=null,u=w.d,t=u.a.d,s=t.length
 if(s===0)return C.b_
@@ -393,7 +393,7 @@ m=n.d
 w=m!=null?3:5
 break
 case 3:w=6
-return A.c(B.aQF(t.b,n.c.a,m),$async$$0)
+return A.c(B.aQG(t.b,n.c.a,m),$async$$0)
 case 6:w=4
 break
 case 5:s=$.x()
@@ -409,7 +409,7 @@ w=m?7:9
 break
 case 7:n=n.a
 w=10
-return A.c(B.aQF(t.b,n,n.d[0]),$async$$0)
+return A.c(B.aQG(t.b,n,n.d[0]),$async$$0)
 case 10:w=8
 break
 case 9:m=s.b
@@ -420,7 +420,7 @@ case 11:n=n.a
 q=A.K(m).j("ay<1>")
 m=A.N(new A.ay(m,q),q.j("U.E"))
 w=14
-return A.c(B.aQF(r,n,m[0]),$async$$0)
+return A.c(B.aQG(r,n,m[0]),$async$$0)
 case 14:w=12
 break
 case 13:m=A.d("pickWorkersToSeeThePermissionOf",null,null,!0)
@@ -434,7 +434,7 @@ return A.c(A.b9K(r,m,q),$async$$0)
 case 15:o=e
 if(o==null){w=1
 break}w=16
-return A.c(B.aQF(r,n.a,o),$async$$0)
+return A.c(B.aQG(r,n.a,o),$async$$0)
 case 16:case 12:case 8:case 4:case 1:return A.i(u,v)}})
 return A.j($async$$0,v)},
 $S:6}
@@ -451,7 +451,7 @@ var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:t=u.a.c
 s=t.a.PP($.x().a.U)
 w=2
-return A.c(B.bWM(u.b,t.a,s,!1),$async$$0)
+return A.c(B.bWN(u.b,t.a,s,!1),$async$$0)
 case 2:t.t()
 return A.i(null,v)}})
 return A.j($async$$0,v)},
@@ -496,11 +496,11 @@ return A.i(null,v)}})
 return A.j($async$$0,v)},
 $S:6};(function inheritance(){var w=a.inheritMany,v=a.inherit
 w(A.aG,[B.k0E,B.evs,B.evt,B.evB,B.evA,B.evC,B.evQ,B.evS,B.evR,B.evx,B.evy,B.hl5])
-w(A.o,[B.bh_,B.caI,B.caK,B.caQ,B.caO,B.caP,B.caJ,B.caR,B.caS,B.cPa])
+w(A.o,[B.bh0,B.caI,B.caK,B.caQ,B.caO,B.caP,B.caJ,B.caR,B.caS,B.cPa])
 w(A.aH,[B.evT,B.evv,B.evu,B.evz,B.evU,B.evV])
 v(B.evw,A.bj)})()
-A.au(b.typeUniverse,JSON.parse('{"bh_":{"o":[],"e":[]},"caI":{"o":[],"e":[]},"caK":{"o":[],"e":[]},"caQ":{"o":[],"e":[]},"caO":{"o":[],"e":[]},"caP":{"o":[],"e":[]},"caJ":{"o":[],"e":[]},"caR":{"o":[],"e":[]},"caS":{"o":[],"e":[]},"cPa":{"o":[],"e":[]}}'))
+A.au(b.typeUniverse,JSON.parse('{"bh0":{"o":[],"e":[]},"caI":{"o":[],"e":[]},"caK":{"o":[],"e":[]},"caQ":{"o":[],"e":[]},"caO":{"o":[],"e":[]},"caP":{"o":[],"e":[]},"caJ":{"o":[],"e":[]},"caR":{"o":[],"e":[]},"caS":{"o":[],"e":[]},"cPa":{"o":[],"e":[]}}'))
 var y={b:"assets/animations/delete_animation.json.zip"}
 var x=(function rtii(){var w=A.t
 return{D:w("z<cA>"),p:w("z<e>"),h:w("z<dS>"),P:w("b5"),i:w("w<lL>"),d:w("I<lL>"),g:w("I<tp?>"),y:w("B"),z:w("@"),G:w("a1W?"),B:w("aw?"),u:w("B?"),H:w("~")}})();(function constants(){F.c5s=new A.D(10,14,10,15)})()};
-(a=>{a["8lX/+vLjZJCoZZZF+9zYw+4q1yE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["LGFY97tzOhlcUUvAjIvjaS88JbU="]=a.current})($__dart_deferred_initializers__);

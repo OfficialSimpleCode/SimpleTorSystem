@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-kWI(d,e,f,g,h,i,j,k,l){return new B.bEh(l,d,g,i,h,k,j,e,f,null)},
-bEh:function bEh(d,e,f,g,h,i,j,k,l,m){var _=this
+kWI(d,e,f,g,h,i,j,k,l){return new B.bEi(l,d,g,i,h,k,j,e,f,null)},
+bEi:function bEi(d,e,f,g,h,i,j,k,l,m){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -12,7 +12,7 @@ _.x=j
 _.y=k
 _.z=l
 _.a=m},
-bQX:function bQX(){var _=this
+bQY:function bQY(){var _=this
 _.e=_.d=$
 _.c=_.a=null},
 jfg:function jfg(d,e){this.a=d
@@ -26,7 +26,7 @@ _.d=e
 _.e=f
 _.a=g},
 f2j:function f2j(d){this.a=d},
-aGY:function aGY(d,e,f,g){var _=this
+aGZ:function aGZ(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -69,9 +69,9 @@ A=c[0]
 C=c[2]
 B=a.updateHolder(c[319],B)
 D=c[944]
-B.bEh.prototype={
-R(){return new B.bQX()}}
-B.bQX.prototype={
+B.bEi.prototype={
+R(){return new B.bQY()}}
+B.bQY.prototype={
 gaxy(){var x=this.d
 return x===$?this.d=new A.I(A.cw(this.a.d,y.w),$.a_(),y.f):x},
 garQ(){var x=this.e
@@ -105,7 +105,7 @@ w.toString
 A.R(w,!1).H(new A.b_(v.gaxy().a,v.garQ().a))},
 gclH(){var x=this.a.z
 return x==null?A.d("cantChooseAnyTreatmentInvalid",null,null,!1):x},
-DS(d){var x=this.c
+DT(d){var x=this.c
 x.toString
 A.R(x,!1).ea()}}
 B.cnt.prototype={
@@ -117,7 +117,7 @@ w=$.aa
 v=w?C.aP:C.aI
 w=w?$.bf.p()*0.45:$.aq.p()*0.9
 w=A.agL(v,20,w,"",$.aa?$.dg.p()*0.7:$.aq.p()*0.9)
-v=this.gQj()?new A.aGB(A.d("editTreatments",u,u,!0),u):new A.n(u,u,u,u)
+v=this.gQj()?new A.aGC(A.d("editTreatments",u,u,!0),u):new A.n(u,u,u,u)
 return A.aV(A.dL(A.G(A.b([t,x,w,v,new A.n(u,$.bf.p()*0.1,u,u)],y.u),C.e,u,C.T,C.j,u,C.f),C.J,u,C.M,u,u,u,u,!1,C.S),u,u)},
 gQj(){var x,w=$.aD().bU$.a
 w=w==null?null:w.c
@@ -131,7 +131,7 @@ k(d){var x=this.c.c,w=A.K(x).j("a7<2>")
 w=A.fr(new A.a7(x,w),new B.f2j(this),w.j("U.E"),y.q)
 x=A.N(w,A.K(w).j("U.E"))
 return A.e0(C.ai,x,C.b6,C.a9,C.ai,0,0,null)}}
-B.aGY.prototype={
+B.aGZ.prototype={
 k(d){return new A.w(this.d,new B.f2e(this),null,null,y.e)},
 cmD(){var x,w,v,u,t=this
 A.cf()
@@ -168,7 +168,7 @@ return x},
 uj(d,e){var x,w=this,v=null,u=A.q(d),t=A.q(d)
 if(!(e===D.a8_&&w.c.a))x=e===D.awW&&!w.c.a
 else x=!0
-return new A.aX(C.az,v,v,A.a6(v,v,0.3,v,v,A.ba(new A.F(new A.D(10,8,10,8),A.W(A.b([new A.n(20,20,A.fp(v,!1,v,v,v,!1,v,v,new B.f2o(w,e),v,v,new A.eJ(0,C.ab),new A.cW(t.ax.k3,1,C.aO,-1),v,!1,x,v),v),new A.n(9,v,v,v),new A.ci(1,C.as,A.u(A.d(e.b+"FilterTreatments",v,v,!0),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,13,v,v,!1,""),v),new A.n(10,v,v,v)],y.u),C.e,v,C.d,C.H,0,v,v,C.f),v),v,v,!1,!1,!1,v,v,v,v,new B.f2p(w,e),v,!1,v),C.o,u.ax.k2,v,0,!1,v,v,v,v,new A.D(0,10,0,0),!1,v,v,v,v,v,!1,!1,!1,v),v)},
+return new A.aX(C.az,v,v,A.a6(v,v,0.3,v,v,A.ba(new A.F(new A.D(10,8,10,8),A.W(A.b([new A.n(20,20,A.fp(v,!1,v,v,v,!1,v,v,new B.f2o(w,e),v,v,new A.eK(0,C.ab),new A.cW(t.ax.k3,1,C.aO,-1),v,!1,x,v),v),new A.n(9,v,v,v),new A.ci(1,C.as,A.u(A.d(e.b+"FilterTreatments",v,v,!0),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,13,v,v,!1,""),v),new A.n(10,v,v,v)],y.u),C.e,v,C.d,C.H,0,v,v,C.f),v),v,v,!1,!1,!1,v,v,v,v,new B.f2p(w,e),v,!1,v),C.o,u.ax.k2,v,0,!1,v,v,v,v,new A.D(0,10,0,0),!1,v,v,v,v,v,!1,!1,!1,v),v)},
 F(d){var x,w,v,u=this
 A.cf()
 x=u.c
@@ -179,7 +179,7 @@ v=u.d
 v.sl(0,w)
 v.t()
 x.t()}}
-var z=a.updateTypes(["~()","aGY(ew)","e(axr)"])
+var z=a.updateTypes(["~()","aGZ(ew)","e(axr)"])
 B.jfg.prototype={
 $0(){return this.a.it(this.b)},
 $S:0}
@@ -191,7 +191,7 @@ $2(d,e){this.a.A(0,e.c)},
 $S:17}
 B.f2j.prototype={
 $1(d){var x=this.a
-return new B.aGY(d,x.d,x.e,null)},
+return new B.aGZ(d,x.d,x.e,null)},
 $S:z+1}
 B.f2e.prototype={
 $3(d,e,f){var x,w,v,u,t,s=null,r=this.a,q=r.c
@@ -206,7 +206,7 @@ v=r.e.a
 u=q.c
 t=r.d.a
 v=v?J.em(t,u):!J.em(t,u)
-return A.a6(s,s,0.3,s,s,A.ba(new A.F(new A.D(10,8,10,8),A.W(A.b([new A.n(20,20,A.fp(s,!1,s,s,s,!1,s,s,new B.f2c(r),s,s,new A.eJ(0,C.ab),new A.cW(w,1,C.aO,-1),s,!1,v,s),s),new A.n(9,s,s,s),new A.ci(1,C.as,new A.dA(new A.b1(0,400,0,1/0),A.u(q.z,s,!1,!1,s,!1,s,!1,1,!1,!1,!1,!0,1,C.E,!1,!1,!1,13,s,s,!1,""),s),s),new A.n(10,s,s,s)],y.u),C.e,s,C.d,C.H,0,s,s,C.f),s),s,s,!1,!1,!1,s,s,s,s,new B.f2d(r),s,!1,s),C.o,x,s,0,!1,s,s,s,s,new A.cK(0,0,8,7),!1,s,s,s,s,s,!1,!1,!1,s)},
+return A.a6(s,s,0.3,s,s,A.ba(new A.F(new A.D(10,8,10,8),A.W(A.b([new A.n(20,20,A.fp(s,!1,s,s,s,!1,s,s,new B.f2c(r),s,s,new A.eK(0,C.ab),new A.cW(w,1,C.aO,-1),s,!1,v,s),s),new A.n(9,s,s,s),new A.ci(1,C.as,new A.dA(new A.b1(0,400,0,1/0),A.u(q.z,s,!1,!1,s,!1,s,!1,1,!1,!1,!1,!0,1,C.E,!1,!1,!1,13,s,s,!1,""),s),s),new A.n(10,s,s,s)],y.u),C.e,s,C.d,C.H,0,s,s,C.f),s),s,s,!1,!1,!1,s,s,s,s,new B.f2d(r),s,!1,s),C.o,x,s,0,!1,s,s,s,s,new A.cK(0,0,8,7),!1,s,s,s,s,s,!1,!1,!1,s)},
 $S:327}
 B.f2d.prototype={
 $0(){return this.a.cmD()},
@@ -256,17 +256,17 @@ $S:68}
 B.f2m.prototype={
 $2(d,e){if(!J.em(this.a.d.a,e.c))this.b.A(0,e.c)},
 $S:17};(function installTearOffs(){var x=a._instance_0i
-x(B.bQX.prototype,"gJE","DS",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.bEh,A.V)
-x(B.bQX,A.X)
+x(B.bQY.prototype,"gJE","DT",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.bEi,A.V)
+x(B.bQY,A.X)
 w(A.aG,[B.jfg,B.f2d,B.f2p])
 w(A.bj,[B.jfi,B.jfh,B.f2f,B.f2h,B.f2g,B.f2i,B.f2n,B.f2m])
-w(A.o,[B.cnt,B.cnv,B.aGY,B.cnu,B.cnw])
+w(A.o,[B.cnt,B.cnv,B.aGZ,B.cnu,B.cnw])
 w(A.aH,[B.f2j,B.f2e,B.f2c,B.f2k,B.f2l,B.f2o])
 x(B.axr,A.ho)})()
-A.au(b.typeUniverse,JSON.parse('{"bEh":{"V":[],"e":[]},"bQX":{"X":["bEh"]},"cnt":{"o":[],"e":[]},"cnv":{"o":[],"e":[]},"aGY":{"o":[],"e":[]},"cnu":{"o":[],"e":[]},"cnw":{"o":[],"e":[]}}'))
-var y={q:A.t("aGY"),u:A.t("z<e>"),j:A.t("a4<axr,e>"),w:A.t("m"),e:A.t("w<b4<m>>"),m:A.t("w<B>"),f:A.t("I<b4<m>>"),B:A.t("I<B>")};(function constants(){var x=a.makeConstList
+A.au(b.typeUniverse,JSON.parse('{"bEi":{"V":[],"e":[]},"bQY":{"X":["bEi"]},"cnt":{"o":[],"e":[]},"cnv":{"o":[],"e":[]},"aGZ":{"o":[],"e":[]},"cnu":{"o":[],"e":[]},"cnw":{"o":[],"e":[]}}'))
+var y={q:A.t("aGZ"),u:A.t("z<e>"),j:A.t("a4<axr,e>"),w:A.t("m"),e:A.t("w<b4<m>>"),m:A.t("w<B>"),f:A.t("I<b4<m>>"),B:A.t("I<B>")};(function constants(){var x=a.makeConstList
 D.awW=new B.axr(0,"addTheNewTreatments")
 D.a8_=new B.axr(1,"noNeedToAddTheNewTreatments")
 D.daa=x([D.awW,D.a8_],A.t("z<axr>"))})()};
-(a=>{a["L2imKignV7f5oksUNfk64mPfWYY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2h4gcqrLKQtALOv1kxZ2XhGPmgE="]=a.current})($__dart_deferred_initializers__);
