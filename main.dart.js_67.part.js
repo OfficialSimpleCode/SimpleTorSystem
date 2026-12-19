@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-luu(){return new C.cnD(null)},
+luv(){return new C.cnD(null)},
 cnD:function cnD(d){this.a=d},
 f2z:function f2z(d){this.a=d},
 f2A:function f2A(d){this.a=d}}
@@ -15,7 +15,7 @@ p=A.a3(!0,B.q,v,v,B.G,v,A.b3(!1,!0,!1,B.d,B.e,v,!0,!0,!0,!1,v,v,8,!1,!0,!0,!1,!0
 o=A.ej(!1,v,!1,!0,v,!1,v,v,!0,!1,0.7,B.b3,!1,14,A.d("youCanFindTheGuidesInSetting",v,v,!0),v)
 x=$.aq.p()
 w=A.q(d)
-return A.G(A.b([new A.n(v,10,v,v),new A.n(u*0.8,v,t,v),new A.n(v,3,v,v),new A.n(s*0.7,v,r,v),new A.n(v,15,v,v),new A.dO("assets/animations/finish_create_business.json.zip",q*0.55,v,B.aI,v,v),new A.n(v,10,v,v),p,new A.n(v,20,v,v),o,A.a6(B.q,v,0.3,v,v,A.u(A.d("ok",v,v,!0),v,!1,!1,v,!1,v,!1,v,!1,!0,!1,!1,1,v,!1,!1,!1,16,v,v,!1,""),B.o,w.ax.y,v,0,!1,v,v,v,v,v,!1,new C.f2A(d),v,new A.D(0,10,0,10),v,v,!1,!1,!1,x*0.4),new A.n(v,30,v,v)],y.e),B.e,v,B.d,B.j,v,B.f)}}
+return A.G(A.b([new A.n(v,10,v,v),new A.n(u*0.8,v,t,v),new A.n(v,3,v,v),new A.n(s*0.7,v,r,v),new A.n(v,15,v,v),new A.dN("assets/animations/finish_create_business.json.zip",q*0.55,v,B.aI,v,v),new A.n(v,10,v,v),p,new A.n(v,20,v,v),o,A.a6(B.q,v,0.3,v,v,A.u(A.d("ok",v,v,!0),v,!1,!1,v,!1,v,!1,v,!1,!0,!1,!1,1,v,!1,!1,!1,16,v,v,!1,""),B.o,w.ax.y,v,0,!1,v,v,v,v,v,!1,new C.f2A(d),v,new A.D(0,10,0,10),v,v,!1,!1,!1,x*0.4),new A.n(v,30,v,v)],y.e),B.e,v,B.d,B.j,v,B.f)}}
 var z=a.updateTypes([])
 C.f2z.prototype={
 $0(){var x=0,w=A.k(y.f),v,u=this
@@ -35,4 +35,4 @@ x(C.cnD,A.o)
 w(A.aG,[C.f2z,C.f2A])})()
 A.au(b.typeUniverse,JSON.parse('{"cnD":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),f:A.t("~")}};
-(a=>{a["IM1VmXRheRuIY8ybyTiiMyJ4i/c="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NhMAHLOIn/oMfZOHCMSkO9mqPIE="]=a.current})($__dart_deferred_initializers__);

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,D,E,F,B={
-llB(d){return new B.c0x(d,null)},
+llC(d){return new B.c0x(d,null)},
 c0x:function c0x(d,e){this.c=d
 this.a=e},
 dVj:function dVj(d,e){this.a=d
@@ -17,11 +17,11 @@ return D.c_p(w.ax.y,!1,E.wb,A.b([new D.ajY(C.dC,A.d("openGoogleCalendar",x,x,!1)
 var z=a.updateTypes([])
 B.dVj.prototype={
 $0(){A.R(this.b,!1).H(null)
-$.kW().arZ(C.awC,F.kM3(this.a.c))
+$.kW().arZ(C.awC,F.kM4(this.a.c))
 return null},
 $S:0};(function inheritance(){var x=a.inherit
 x(B.c0x,A.o)
 x(B.dVj,A.aG)})()
 A.au(b.typeUniverse,JSON.parse('{"c0x":{"o":[],"e":[]}}'))
 var y={a:A.t("z<e>")}};
-(a=>{a["nj31dqOfYZDW5P2oEjLw3Iw59/I="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ru+DbIBb9Q0Dact9gDobkY+5cp0="]=a.current})($__dart_deferred_initializers__);

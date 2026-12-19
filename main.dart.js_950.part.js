@@ -1,24 +1,24 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,G,H,B={
-dPJ(d,e){return B.mIz(d,e)},
-mIz(d,e){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o
+dPJ(d,e){return B.mIA(d,e)},
+mIA(d,e){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o
 var $async$dPJ=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:r={}
-q=new B.kav()
-p=E.kyL(e,q)
+q=new B.kaw()
+p=E.kyM(e,q)
 r.a=!1
 u=q.$1("connectionsSignOutTitle")
 t=q.$1("connectionsSignOutConfirm")
 t=A.u(A.a1(t,"DEVICE",p),C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,14,null,null,!1,"")
 s=q.$1("connectionsSignOut")
 x=3
-return A.c(A.ha(A.d("cancel",null,null,!0),t,d,s,new B.kas(),new B.kat(r),!0,u),$async$dPJ)
+return A.c(A.ha(A.d("cancel",null,null,!0),t,d,s,new B.kat(),new B.kau(r),!0,u),$async$dPJ)
 case 3:if(!r.a||d.e==null){v=!1
 x=1
 break}r.b=!0
 o=J
 x=4
-return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,$.kmb().bmO$.aZf(e.a).Z(new B.kau(r,e),y.e),"",null,null,!0,null,!1,!0,null,!1,C.P,!1).ag(),$async$dPJ)
+return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,$.kmc().bmO$.aZf(e.a).Z(new B.kav(r,e),y.e),"",null,null,!0,null,!1,!0,null,!1,C.P,!1).ag(),$async$dPJ)
 case 4:if(!o.H(g,!0)){v=!1
 x=1
 break}if(!r.b&&d.e!=null)new A.S(q.$1("connectionsSignOutOnNextOpen"),C.r,C.t,C.ay,d,!1,null).v()
@@ -27,12 +27,12 @@ x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$dPJ,w)},
-kav:function kav(){},
-kas:function kas(){},
-kat:function kat(d){this.a=d},
-kau:function kau(d,e){this.a=d
+kaw:function kaw(){},
+kat:function kat(){},
+kau:function kau(d){this.a=d},
+kav:function kav(d,e){this.a=d
 this.b=e},
-lpt(d,e){return new B.c9X(e,d,null)},
+lpu(d,e){return new B.c9X(e,d,null)},
 c9X:function c9X(d,e,f){this.c=d
 this.d=e
 this.a=f},
@@ -51,20 +51,20 @@ this.d=e
 this.a=f},
 ese:function ese(d,e){this.a=d
 this.b=e},
-m2e(d,e){var x=new A.aA(A.b([C.k.a2(d.r),C.k.a2(d.w)],y.x),new B.jBd(),y.l)
+m2f(d,e){var x=new A.aA(A.b([C.k.a2(d.r),C.k.a2(d.w)],y.x),new B.jBe(),y.l)
 return!x.gam(0).C()?e.$1("connectionsUnknown"):x.bq(0,", ")},
-m2b(d,e,f){var x,w,v
+m2c(d,e,f){var x,w,v
 if(d==null)return f.$1("connectionsUnknown")
 x=e==="he"||e==="ar"
 w=A.L("d MMM yyyy",e).E(d)
 v=x?"\u200f \xb7 \u200f":" \xb7 "
 return w+v+A.L("HH:mm",e).E(d)},
-m2d(d,e,f){var x
+m2e(d,e,f){var x
 if(d.z)return f.$1("connectionsActiveNow")
 x=d.y
 if(x==null)return f.$1("connectionsUnknown")
-return E.l44(x,e,f)},
-jBd:function jBd(){}},D,E,F,I
+return E.l45(x,e,f)},
+jBe:function jBe(){}},D,E,F,I
 J=c[1]
 A=c[0]
 C=c[2]
@@ -89,14 +89,14 @@ w=x?D.cm4:D.clt
 v=s.$1("connectionsDetailPlatform")
 w=A.b([u.QZ(52,w,v,s.$1(x?"connectionsPlatformWeb":"connectionsPlatformApp"))],y.j)
 if(!x&&C.k.a2(p.e).length!==0)w.push(u.QZ(4,D.cmE,s.$1("connectionsDetailSystem"),C.k.a2(p.e)))
-w.push(u.QZ(2,D.cn2,s.$1("connectionsDetailMethod"),E.l45(p.f,s)))
-w.push(u.QZ(9,D.cmu,s.$1("connectionsDetailLocation"),B.m2e(p,s)))
-w.push(u.QZ(14,H.azi,s.$1("connectionsDetailLoggedIn"),B.m2b(p.x,r,s)))
+w.push(u.QZ(2,D.cn2,s.$1("connectionsDetailMethod"),E.l46(p.f,s)))
+w.push(u.QZ(9,D.cmu,s.$1("connectionsDetailLocation"),B.m2f(p,s)))
+w.push(u.QZ(14,H.azi,s.$1("connectionsDetailLoggedIn"),B.m2c(p.x,r,s)))
 x=s.$1("connectionsDetailLastActive")
 A.es()
-w.push(u.QZ(0,C.Jg,x,B.m2d(p,A.dQ(),s)))
+w.push(u.QZ(0,C.Jg,x,B.m2e(p,A.dQ(),s)))
 x=C.k.a2(p.as)
-if(x.length!==0)w.push(u.QZ(12,G.Rz,s.$1("connectionsDetailAppVersion"),x))
+if(x.length!==0)w.push(u.QZ(12,G.RA,s.$1("connectionsDetailAppVersion"),x))
 p=C.k.a2(p.Q)
 if(p.length!==0)w.push(u.QZ(5,I.a9q,s.$1("connectionsDetailApprovedFrom"),p))
 return A.a3(!0,C.q,t,t,w,t,t,q,0,"",!1,t,t,t,C.d,!1,t,t,!0,!0,t,t,t,t,!1,t,t,t,t,t)},
@@ -106,7 +106,7 @@ B.c9W.prototype={
 k(d){var x=null
 return new A.F(C.dJ,A.dz(!1,A.d("close",x,x,!1),C.e,x,new A.F(C.cJ,A.u(A.d("connectionsDetailsTitle",x,x,!1),C.A,!1,!1,x,!1,x,!1,1,!1,!1,!0,!1,1,C.E,!1,!1,!1,16,x,x,!1,""),x),new B.esc(d),new B.esd(d),!0,!0,!0,!1,x,x),x)}}
 B.c9V.prototype={
-k(d){var x=null,w=A.q(d).ax,v=this.c,u=y.u,t=A.b([A.ax(x,A.bZ(F.aZ1.h(0,E.kyK(v)),x,x,w.z,x,x,x,x,x,x,x,36,x,x),C.o,x,x,new A.bi(w.y,x,x,x,x,x,x,C.aN),x,72,x,x,x,x,x,72),C.hp,A.u(E.kyL(v,new B.esb()),C.A,!1,!1,x,!1,x,!1,2,!1,!1,!0,!1,1,x,!1,!1,!1,20,x,C.nK,!1,"")],u)
+k(d){var x=null,w=A.q(d).ax,v=this.c,u=y.u,t=A.b([A.ax(x,A.bZ(F.aZ1.h(0,E.kyL(v)),x,x,w.z,x,x,x,x,x,x,x,36,x,x),C.o,x,x,new A.bi(w.y,x,x,x,x,x,x,C.aN),x,72,x,x,x,x,x,72),C.hp,A.u(E.kyM(v,new B.esb()),C.A,!1,!1,x,!1,x,!1,2,!1,!1,!0,!1,1,x,!1,!1,!1,20,x,C.nK,!1,"")],u)
 if(v.z)C.c.J(t,A.b([C.dK,F.aox],u))
 return new A.F(D.c6J,A.G(t,C.e,x,C.d,C.H,x,C.f),x)}}
 B.c9Y.prototype={
@@ -126,18 +126,18 @@ return A.c(y.w.b(t)?t:A.eX(t,y.v),$async$ajl)
 case 4:case 1:return A.i(v,w)}})
 return A.j($async$ajl,w)}}
 var z=a.updateTypes(["B(b3F)"])
-B.kav.prototype={
+B.kaw.prototype={
 $1(d){return A.d(d,null,null,!1)},
 $S:22}
-B.kas.prototype={
+B.kat.prototype={
 $1(d){A.R(d,!1).H(null)
 return null},
 $S:4}
-B.kat.prototype={
+B.kau.prototype={
 $1(d){this.a.a=!0
 A.R(d,!1).H(null)},
 $S:4}
-B.kau.prototype={
+B.kav.prototype={
 $1(d){var x
 this.a.b=d.b
 x=d.a
@@ -172,10 +172,10 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:2}
-B.jBd.prototype={
+B.jBe.prototype={
 $1(d){return d.length!==0},
 $S:14};(function inheritance(){var x=a.inheritMany
-x(A.aH,[B.kav,B.kas,B.kat,B.kau,B.esa,B.esb,B.jBd])
+x(A.aH,[B.kaw,B.kat,B.kau,B.kav,B.esa,B.esb,B.jBe])
 x(A.o,[B.c9X,B.c9U,B.c9W,B.c9V,B.c9Y])
 x(A.aG,[B.es9,B.esc,B.esd,B.ese])})()
 A.au(b.typeUniverse,JSON.parse('{"c9X":{"o":[],"e":[]},"c9U":{"o":[],"e":[]},"c9W":{"o":[],"e":[]},"c9V":{"o":[],"e":[]},"c9Y":{"o":[],"e":[]}}'))
@@ -187,4 +187,4 @@ D.cmu=new A.af(983198,"MaterialIcons",null,!1)
 D.cmE=new A.af(983397,"MaterialIcons",null,!1)
 D.cn2=new A.af(983875,"MaterialIcons",null,!1)
 D.eyM=new A.aL("connectionDetailsSignOut",A.t("aL<m>"))})()};
-(a=>{a["453BTpqobc0H8OQ+XGT+HVmv8Tg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["I+x5xbtz+JZHw6HTTnSSIRmKQjM="]=a.current})($__dart_deferred_initializers__);

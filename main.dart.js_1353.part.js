@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-lvw(d){return new C.cpt(d,null)},
+lvx(d){return new C.cpt(d,null)},
 cpt:function cpt(d,e){this.c=d
 this.a=e},
 f7o:function f7o(d){this.a=d},
@@ -10,10 +10,10 @@ A=c[0]
 B=c[2]
 C=a.updateHolder(c[472],C)
 C.cpt.prototype={
-k(d){var x=null,w=this.gb1z(),v=w.length>5?$.bg.p()*0.7:1/0,u=A.b([new A.n(x,10,x,x),A.u(A.d("attendeesAttachedToEvent",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,16,x,x,!1,"")],y.a)
+k(d){var x=null,w=this.gb1z(),v=w.length>5?$.bf.p()*0.7:1/0,u=A.b([new A.n(x,10,x,x),A.u(A.d("attendeesAttachedToEvent",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,16,x,x,!1,"")],y.a)
 B.c.J(u,w)
 u.push(new A.n(x,30,x,x))
-return new A.dA(new A.b1(0,1/0,0,v),A.dM(A.G(u,B.e,x,B.d,B.j,x,B.f),B.J,x,B.M,x,x,x,x,!1,B.S),x)},
+return new A.dA(new A.b1(0,1/0,0,v),A.dL(A.G(u,B.e,x,B.d,B.j,x,B.f),B.J,x,B.M,x,x,x,x,!1,B.S),x)},
 gb1z(){var x=A.b([],y.a)
 B.c.B(this.c.dy,new C.f7o(x))
 return x}}
@@ -36,4 +36,4 @@ x(A.o,[C.cpt,C.cpr])
 w(C.f7o,A.aH)})()
 A.au(b.typeUniverse,JSON.parse('{"cpt":{"o":[],"e":[]},"cpr":{"o":[],"e":[]}}'))
 var y={a:A.t("z<e>")}};
-(a=>{a["2loVY7yS0HPshuOFuILADpNeyhM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["XVY972kWNO57E1vtSmMw0U/npcY="]=a.current})($__dart_deferred_initializers__);

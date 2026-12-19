@@ -7,7 +7,7 @@ return A.c(A.aP(d,A.aO("workerPermissionPage","")),$async$aQF)
 case 6:w=h===!0?3:5
 break
 case 3:w=7
-return A.c(A.cq(new B.k0D(d,f,e),"settings/workers/crew/permissions",x.z),$async$aQF)
+return A.c(A.cq(new B.k0E(d,f,e),"settings/workers/crew/permissions",x.z),$async$aQF)
 case 7:u=h
 w=1
 break
@@ -16,10 +16,10 @@ break
 case 5:new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
 case 4:case 1:return A.i(u,v)}})
 return A.j($async$aQF,v)},
-k0D:function k0D(d,e,f){this.a=d
+k0E:function k0E(d,e,f){this.a=d
 this.b=e
 this.c=f},
-lpO(d,e){return new B.bh_(e,d,null)},
+lpP(d,e){return new B.bh_(e,d,null)},
 bh_:function bh_(d,e,f){this.c=d
 this.d=e
 this.a=f},
@@ -74,7 +74,7 @@ this.b=e
 this.c=f},
 cPa:function cPa(d,e){this.c=d
 this.a=e},
-hl4:function hl4(d,e){this.a=d
+hl5:function hl5(d,e){this.a=d
 this.b=e},
 bWM(d,e,f,g){var w=0,v=A.k(x.G),u
 var $async$bWM=A.f(function(h,i){if(h===1)return A.h(i,v)
@@ -85,7 +85,7 @@ u=null
 w=1
 break}A.az("workerRolePickerSheet")
 w=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,G.lpN(e,f,g),1,!0).b5(),$async$bWM)
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,G.lpO(e,f,g),1,!0).b5(),$async$bWM)
 case 4:u=i
 w=1
 break
@@ -143,7 +143,7 @@ A.cuY(s.a,$.cG().b.as,s.b)
 A.bs(C.aM)
 A.bs(C.b0)
 A.bs(C.c8)
-A.ck(d,null)
+A.cj(d,null)
 A.R(d,!1).H(null)
 case 1:return A.i(u,v)}})
 return A.j($async$amc,v)},
@@ -189,7 +189,7 @@ if(s!=null)C.c.N(s.d,n)
 if(p.c===$.as().a.a)o.c=p
 A.bs(C.aM)
 A.bs(C.b0)
-A.ck(d,null)
+A.cj(d,null)
 A.R(d,!1).H(null)
 case 1:return A.i(u,v)}})
 return A.j($async$amb,v)},
@@ -265,8 +265,8 @@ q=q.c
 u=$.x().a
 t=new A.iw()
 t.vt(u.x2.w,"SHOPICON")
-t=D.krQ(C.Qe,s,new A.c5C(u.rx,u.k3,t))
-r.push(D.kUl(A.hz(A.q(d)),v,s,t,new A.D(12,12,12,12),!0,26,w,q))}return new A.F(F.c5s,new A.aX(C.e0,s,s,A.e0(C.ai,r,C.b6,C.a9,C.t2,0,0,s),s),s)}}
+t=D.krR(C.Qf,s,new A.c5C(u.rx,u.k3,t))
+r.push(D.kUm(A.hz(A.q(d)),v,s,t,new A.D(12,12,12,12),!0,26,w,q))}return new A.F(F.c5s,new A.aX(C.e0,s,s,A.e0(C.ai,r,C.b6,C.a9,C.t2,0,0,s),s),s)}}
 B.caR.prototype={
 k(d){var w=null,v=this.c,u=A.q(d).ax,t=u.CW
 u=t==null?u.y:t
@@ -283,8 +283,8 @@ u=u.a
 if(u.d.length===0)u=v
 else{if(u.f===C.e1)u=w.c!=null?"morePendingWorkers":"linkedPendingWorkers"
 else u=w.c!=null?"moreWorkers":"linkedWorkers"
-u=A.d(u,v,v,!1)}return A.a3(!0,C.q,v,v,C.G,u,A.G(w.bwR(),C.e,v,C.d,C.j,v,C.f),t,0,"",!1,v,v,v,C.d,!1,v,v,!0,!0,v,v,v,v,!1,v,v,v,v,v)},
-bwR(){var w,v={}
+u=A.d(u,v,v,!1)}return A.a3(!0,C.q,v,v,C.G,u,A.G(w.bwS(),C.e,v,C.d,C.j,v,C.f),t,0,"",!1,v,v,v,C.d,!1,v,v,!0,!0,v,v,v,v,!1,v,v,v,v,v)},
+bwS(){var w,v={}
 v.a=A.b([],x.h)
 C.c.B(this.d.a.d,new B.evU(v,this))
 v.a=A.ace($.x().a,v.a)
@@ -294,9 +294,9 @@ return w}}
 B.cPa.prototype={
 k(d){var w=null,v=A.q(d).ax,u=v.CW
 v=u==null?v.y:u
-return A.a3(!0,C.q,w,w,A.b([A.ab(!1,w,!1,!0,!0,!1,C.C,w,!0,!1,C.lE,19,!0,w,!1,!1,w,w,w,"shareLink",!1,!0,!1,!0,!1,w,w,w,new B.hl4(this,d),!1,!1,w,!0,!0,w,w,!0,w,w,w,w,w,!0,!0,new A.rN("shareCrewMemberInviteLinkExplain",!0,!0,w,w,w),w,w,w,!0,w,0.3,w)],x.D),w,w,v,0,"",!1,w,w,w,C.d,!1,w,w,!0,!0,w,w,w,w,!1,w,w,w,w,w)}}
+return A.a3(!0,C.q,w,w,A.b([A.ab(!1,w,!1,!0,!0,!1,C.C,w,!0,!1,C.lE,19,!0,w,!1,!1,w,w,w,"shareLink",!1,!0,!1,!0,!1,w,w,w,new B.hl5(this,d),!1,!1,w,!0,!0,w,w,!0,w,w,w,w,w,!0,!0,new A.rN("shareCrewMemberInviteLinkExplain",!0,!0,w,w,w),w,w,w,!0,w,0.3,w)],x.D),w,w,v,0,"",!1,w,w,w,C.d,!1,w,w,!0,!0,w,w,w,w,!1,w,w,w,w,w)}}
 var z=a.updateTypes([])
-B.k0D.prototype={
+B.k0E.prototype={
 $0(){var w=0,v=A.k(x.z),u,t=this,s,r,q
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:s=t.a
@@ -306,13 +306,13 @@ w=$.aa?3:5
 break
 case 3:A.az("workerPermissionPage")
 w=6
-return A.c(A.e2(null,E.kJF(q,r),s,null),$async$$0)
+return A.c(A.e2(null,E.kJG(q,r),s,null),$async$$0)
 case 6:s=e
 w=4
 break
 case 5:A.az("workerPermissionPage")
 w=7
-return A.c(A.fM(s,null,E.kJF(q,r)),$async$$0)
+return A.c(A.fM(s,null,E.kJG(q,r)),$async$$0)
 case 7:s=e
 case 4:u=s
 w=1
@@ -472,7 +472,7 @@ B.evV.prototype={
 $1(d){var w=this.c,v=w.length
 w.push(new B.caR(d,v===0,v===this.a.a.length-1,this.b.d,null))},
 $S:95}
-B.hl4.prototype={
+B.hl5.prototype={
 $0(){var w=0,v=A.k(x.P),u=this,t,s,r,q,p,o,n,m
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:p=x.B.a(u.b.gb9())
@@ -495,7 +495,7 @@ o.oY(0,A.asC(null,new A.aj(q,s,q+r.a,s+r.b),null,n+"\n"+m))
 return A.i(null,v)}})
 return A.j($async$$0,v)},
 $S:6};(function inheritance(){var w=a.inheritMany,v=a.inherit
-w(A.aG,[B.k0D,B.evs,B.evt,B.evB,B.evA,B.evC,B.evQ,B.evS,B.evR,B.evx,B.evy,B.hl4])
+w(A.aG,[B.k0E,B.evs,B.evt,B.evB,B.evA,B.evC,B.evQ,B.evS,B.evR,B.evx,B.evy,B.hl5])
 w(A.o,[B.bh_,B.caI,B.caK,B.caQ,B.caO,B.caP,B.caJ,B.caR,B.caS,B.cPa])
 w(A.aH,[B.evT,B.evv,B.evu,B.evz,B.evU,B.evV])
 v(B.evw,A.bj)})()
@@ -503,4 +503,4 @@ A.au(b.typeUniverse,JSON.parse('{"bh_":{"o":[],"e":[]},"caI":{"o":[],"e":[]},"ca
 var y={b:"assets/animations/delete_animation.json.zip"}
 var x=(function rtii(){var w=A.t
 return{D:w("z<cA>"),p:w("z<e>"),h:w("z<dS>"),P:w("b5"),i:w("w<lL>"),d:w("I<lL>"),g:w("I<tp?>"),y:w("B"),z:w("@"),G:w("a1W?"),B:w("aw?"),u:w("B?"),H:w("~")}})();(function constants(){F.c5s=new A.D(10,14,10,15)})()};
-(a=>{a["y59ecVKPTATTzB6ply2mBw2aqnk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["8lX/+vLjZJCoZZZF+9zYw+4q1yE="]=a.current})($__dart_deferred_initializers__);

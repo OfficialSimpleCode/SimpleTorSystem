@@ -3,7 +3,7 @@ $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={esA:funct
 this.b=null},esB:function esB(d,e){this.a=d
 this.b=e},esP:function esP(d,e){this.a=d
 this.b=e},esQ:function esQ(d){this.a=d},
-lpy(d,e){var x=y.w,w=$.bc(),v=new A.bn(w)
+lpz(d,e){var x=y.w,w=$.bc(),v=new A.bn(w)
 v.by("0",w)
 v=new B.a_K(A.p(x,x),A.p(x,x),v,C.n2)
 v.d1I(d,e)
@@ -98,7 +98,7 @@ s=new A.Zl()
 r=s
 q=A
 x=3
-return A.c(u.b.bsW(d,t,f,g,h,i),$async$aXt)
+return A.c(u.b.bsX(d,t,f,g,h,i),$async$aXt)
 case 3:r.fN(q.bQ(k))
 v=s
 x=1
@@ -122,7 +122,7 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$aTX,w)}}
 B.a_K.prototype={
-D(){var x=this,w=A.r(["price",x.e.D(),"productsName",x.b,"description",x.c,"amount",x.d,"type",$.kEl().h(0,x.f)],y.w,y.b),v=x.r
+D(){var x=this,w=A.r(["price",x.e.D(),"productsName",x.b,"description",x.c,"amount",x.d,"type",$.kEm().h(0,x.f)],y.w,y.b),v=x.r
 if(v!=null)w.i(0,"discount",v.D())
 return w},
 Uw(d){var x,w,v=this.e.a,u=this.r
@@ -175,21 +175,21 @@ break}return Math.max(A.dU(C.m.aG(d,2)).cv(0),0)},
 gbp(d){return this.a}}
 B.esT.prototype={}
 B.esU.prototype={
-bsW(d,e,f,g,h,i){return this.f6R(d,e,f,g,h,i)},
+bsX(d,e,f,g,h,i){return this.f6R(d,e,f,g,h,i)},
 f6R(d,e,f,g,h,i){var x=0,w=A.k(y.v),v,u=this
-var $async$bsW=A.f(function(j,k){if(j===1)return A.h(k,w)
+var $async$bsX=A.f(function(j,k){if(j===1)return A.h(k,w)
 for(;;)switch(x){case 0:v=u.eER$.f6(e,"/consumables/purchase_product",A.r(["company_id",g,"product_id",i,"client_price_amount",f,"business_id",d,"lang",h],y.w,y.b))
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$bsW,w)}}
+return A.j($async$bsX,w)}}
 B.dbT.prototype={}
 var z=a.updateTypes(["~(a_K)"])
 B.esB.prototype={
 $1(d){if(this.a===d.f)this.b.push(d)},
 $S:z+0}
 B.esQ.prototype={
-$2(d,e){this.a.push(B.lpy(e,d))},
+$2(d,e){this.a.push(B.lpz(e,d))},
 $S:29}
 B.esC.prototype={
 $2(d,e){this.a.b.i(0,d,e)},
@@ -209,5 +209,5 @@ w(A.bj,[B.esQ,B.esC,B.esD,B.esy,B.esz])
 v(B.esT,B.dbT)
 x(B.dbT,B.esU)})()
 var y={k:A.t("z<a_K>"),s:A.t("Z<a_K>"),B:A.t("E<@,@>"),C:A.t("Zl"),v:A.t("a9b"),w:A.t("m"),b:A.t("@")};(function lazyInitializers(){var x=a.lazyFinal
-x($,"mRC","kCb",()=>new B.esA(new B.esP(A.cn(),new B.esT(A.eo()))))})()};
-(a=>{a["OqxnKqIGJUloMwr7aycBcU05qPw="]=a.current})($__dart_deferred_initializers__);
+x($,"mRD","kCc",()=>new B.esA(new B.esP(A.cn(),new B.esT(A.eo()))))})()};
+(a=>{a["fknQL7CilxczA63ykXthdE4/SnI="]=a.current})($__dart_deferred_initializers__);

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={
-jAl(d,e){var w,v,u,t,s,r,q,p,o=null
+jAm(d,e){var w,v,u,t,s,r,q,p,o=null
 switch(d.a){case 0:w=new A.mZ(45,120,2)
 break
 case 1:w=new A.mZ(10,30,1)
@@ -32,7 +32,7 @@ f1q:function f1q(){},
 f1r:function f1r(){},
 dZJ:function dZJ(){},
 fbb:function fbb(){},
-hWK:function hWK(){},
+hWL:function hWL(){},
 aVW:function aVW(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r){var _=this
 _.a=d
 _.b=e
@@ -52,13 +52,20 @@ _.ax=r},
 dgu:function dgu(){},
 dgv:function dgv(){},
 dgw:function dgw(){},
-kzA(d){var w=0,v=A.k(x.I),u
-var $async$kzA=A.f(function(e,f){if(e===1)return A.h(f,v)
+kzB(d){var w=0,v=A.k(x.I),u
+var $async$kzB=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:u=null
 w=1
 break
 case 1:return A.i(u,v)}})
-return A.j($async$kzA,v)},
+return A.j($async$kzB,v)},
+kB3(d){var w=0,v=A.k(x.K),u
+var $async$kB3=A.f(function(e,f){if(e===1)return A.h(f,v)
+for(;;)switch(w){case 0:u=null
+w=1
+break
+case 1:return A.i(u,v)}})
+return A.j($async$kB3,v)},
 kB2(d){var w=0,v=A.k(x.K),u
 var $async$kB2=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:u=null
@@ -66,13 +73,6 @@ w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$kB2,v)},
-kB1(d){var w=0,v=A.k(x.K),u
-var $async$kB1=A.f(function(e,f){if(e===1)return A.h(f,v)
-for(;;)switch(w){case 0:u=null
-w=1
-break
-case 1:return A.i(u,v)}})
-return A.j($async$kB1,v)},
 dIy(d,e){var w=0,v=A.k(x.R),u,t,s,r,q,p,o
 var $async$dIy=A.f(function(f,g){if(f===1)return A.h(g,v)
 for(;;)switch(w){case 0:w=3
@@ -97,8 +97,8 @@ w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$dIy,v)},
-dGM(d,e,f,g){return B.lSf(d,e,f,g)},
-lSf(d,e,f,a0){var w=0,v=A.k(x.s),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g
+dGM(d,e,f,g){return B.lSg(d,e,f,g)},
+lSg(d,e,f,a0){var w=0,v=A.k(x.s),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g
 var $async$dGM=A.f(function(a1,a2){if(a1===1)return A.h(a2,v)
 for(;;)switch(w){case 0:h={}
 g=d.length
@@ -119,15 +119,15 @@ p=new A.cF(t,x.B)
 o=A.b([],x.O)
 h.a=h.b=h.c=null
 h.d=3e5
-n=new B.jk1(r)
+n=new B.jk2(r)
 m=x.m
-A.kw(q,"error",new B.jk2(p,n),!1,m)
-h.b=A.dr(C.P,new B.jk3(p,n))
+A.kw(q,"error",new B.jk3(p,n),!1,m)
+h.b=A.dr(C.P,new B.jk4(p,n))
 h.e=null
-l=new B.jk7(h)
+l=new B.jk8(h)
 h.f=!1
-A.kw(q,"canplay",new B.jk4(h,p,q,f,e,a0,o,l,n),!1,m)
-A.kw(q,"ended",new B.jk5(h,l),!1,m)
+A.kw(q,"canplay",new B.jk5(h,p,q,f,e,a0,o,l,n),!1,m)
+A.kw(q,"ended",new B.jk6(h,l),!1,m)
 q.load()
 w=3
 return A.c(t,$async$dGM)
@@ -144,13 +144,13 @@ w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$dGM,v)},
-jk1:function jk1(d){this.a=d},
-jk2:function jk2(d,e){this.a=d
-this.b=e},
+jk2:function jk2(d){this.a=d},
 jk3:function jk3(d,e){this.a=d
 this.b=e},
-jk7:function jk7(d){this.a=d},
-jk4:function jk4(d,e,f,g,h,i,j,k,l){var _=this
+jk4:function jk4(d,e){this.a=d
+this.b=e},
+jk8:function jk8(d){this.a=d},
+jk5:function jk5(d,e,f,g,h,i,j,k,l){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -160,35 +160,35 @@ _.f=i
 _.r=j
 _.w=k
 _.x=l},
-jk6:function jk6(d,e,f,g,h,i){var _=this
+jk7:function jk7(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h
 _.f=i},
-jk0:function jk0(d){this.a=d},
+jk1:function jk1(d){this.a=d},
+jjY:function jjY(d){this.a=d},
+jjZ:function jjZ(d,e,f,g,h){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g
+_.e=h},
+jjW:function jjW(d,e,f){this.a=d
+this.b=e
+this.c=f},
 jjX:function jjX(d){this.a=d},
-jjY:function jjY(d,e,f,g,h){var _=this
+jk_:function jk_(d,e,f){this.a=d
+this.b=e
+this.c=f},
+jk0:function jk0(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-jjV:function jjV(d,e,f){this.a=d
-this.b=e
-this.c=f},
-jjW:function jjW(d){this.a=d},
-jjZ:function jjZ(d,e,f){this.a=d
-this.b=e
-this.c=f},
-jk_:function jk_(d,e,f,g,h){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h},
-jk5:function jk5(d,e){this.a=d
+jk6:function jk6(d,e){this.a=d
 this.b=e},
 aop(d){switch(d.toLowerCase()){case"jpg":case"jpeg":return"image/jpeg"
 case"png":return"image/png"
@@ -268,11 +268,11 @@ b1=a8?0:a7
 w=13
 return A.c(r.a66(b0,a4,b6,b5,a3,b1+l,a6,a5),$async$a0p)
 case 13:k=b9
-if(k!=null)J.cj(m,k)
+if(k!=null)J.ck(m,k)
 case 11:++l
 w=10
 break
-case 12:if(q)J.aDZ(m,new B.f1s())
+case 12:if(q)J.aE_(m,new B.f1s())
 a3=J.aF(m)===0?null:m
 u=a3
 w=1
@@ -282,7 +282,7 @@ a3=a3!=null&&a3>1
 b2=a3}else b2=!0
 j=b2
 w=14
-return A.c($.kMc.p().aWU(j,a8,a4,!0),$async$a0p)
+return A.c($.kMd.p().aWU(j,a8,a4,!0),$async$a0p)
 case 14:i=b9
 if(i==null||J.c8(i.a)){u=null
 w=1
@@ -304,15 +304,15 @@ case 17:a0=J.aF(g)
 w=20
 return A.c(r.afi(b5,f,d,b6,a0),$async$a0p)
 case 20:a1=b9
-if(a1!=null)J.cj(g,a1)
+if(a1!=null)J.ck(g,a1)
 w=18
 break
 case 19:b0=C.c.gad(f.b.split("."))
 if(C.c.n(C.K5,b0.toLowerCase())&&a7){b0=C.c.gad(f.b.split("."))
 a2=r.af4(d,B.aop(b0))
 b0=a8?0:a5
-J.cj(g,r.dTM(f,a2,a4,b0+J.aF(g)))}else{b0=a8?0:a5
-J.cj(g,r.bbb(r.bXl(f,d,a4,b0+J.aF(g)),b6))}case 18:w=15
+J.ck(g,r.dTM(f,a2,a4,b0+J.aF(g)))}else{b0=a8?0:a5
+J.ck(g,r.bbb(r.bXm(f,d,a4,b0+J.aF(g)),b6))}case 18:w=15
 break
 case 16:a3=J.aF(g)===0?null:g
 u=a3
@@ -354,7 +354,7 @@ var $async$af4=A.f(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:o=null
 t=4
 w=7
-return A.c(r.aNP(d).kG(0,B.jAl(D.bVP,d.length)),$async$af4)
+return A.c(r.aNP(d).kG(0,B.jAm(D.bVP,d.length)),$async$af4)
 case 7:o=g
 t=2
 w=6
@@ -413,7 +413,7 @@ case 3:w=2
 break
 case 6:if(r.aAE(f.length,g,d)){u=null
 w=1
-break}u=r.bbb(r.bXl(e,f,g.r,j),g)
+break}u=r.bbb(r.bXm(e,f,g.r,j),g)
 w=1
 break
 case 1:return A.i(u,v)
@@ -426,7 +426,7 @@ u=this.agQ(v,w.length!==0?w:"mp4",g)
 t=new Uint8Array(0)
 if(w.length!==0)s=B.aop(w)
 else{switch(0){case 0:break}s="video/mp4"}return new E.a5d(t,u,s,0,e,null)},
-bXl(d,e,f,g){var w,v,u,t=this,s=null,r=C.c.gad(d.b.split(".")),q=t.dDe(d),p=t.dDM(d)
+bXm(d,e,f,g){var w,v,u,t=this,s=null,r=C.c.gad(d.b.split(".")),q=t.dDe(d),p=t.dDM(d)
 if(q){w=A.d("image",s,s,!0)
 v=t.agQ(w,r.length!==0?r:"jpg",g)}else if(p){w=A.d("video",s,s,!0)
 v=t.agQ(w,r.length!==0?r:"mp4",g)}else v=t.dpq(d)
@@ -461,12 +461,12 @@ t=4
 i=$.aC()
 i.cF("[ImageCompression] \u25b6 start [path="+a5+", size="+C.m.aL(a6/1024)+"KB, mime="+a4+"]")
 w=7
-return A.c(B.kB2(a5),$async$QS)
+return A.c(B.kB3(a5),$async$QS)
 case 7:a0=a8
 if(a0==null||a0.length===0){i.aS(0,"[ImageCompression] \u2717 unreadable file \u2014 the item will be removed [path="+a5+"]")
 u=null
 w=1
-break}p=B.jAl(D.a4R,a6)
+break}p=B.jAm(D.a4R,a6)
 h=$.a2S()
 g=a0
 f=$.cG()
@@ -478,12 +478,12 @@ if(o!=null){i.cF("[ImageCompression] \u2713 done in "+q.gkO()+"ms: "+C.m.aL(a0.l
 u=new B.a0Q(o,"image/jpeg")
 w=1
 break}w=9
-return A.c(r.bv_(a5),$async$QS)
+return A.c(r.bv0(a5),$async$QS)
 case 9:n=a8
 w=n!=null?10:11
 break
 case 10:w=12
-return A.c(B.kB1(n),$async$QS)
+return A.c(B.kB2(n),$async$QS)
 case 12:m=a8
 w=m!=null&&!C.a0.gaj(m)?13:14
 break
@@ -491,7 +491,7 @@ case 13:l=m
 t=16
 i=f.b.to
 w=19
-return A.c(h.a7u(m,Math.min(i.a,i.e)).kG(0,B.jAl(D.a4R,m.length)),$async$QS)
+return A.c(h.a7u(m,Math.min(i.a,i.e)).kG(0,B.jAm(D.a4R,m.length)),$async$QS)
 case 19:k=a8
 if(k!=null&&k.length<J.aF(l))l=k
 t=4
@@ -543,7 +543,7 @@ n=$.aC()
 m=d.length
 l=""+C.m.aL(m/1024)
 n.cF("[ImageCompression] \u25b6 start (bytes) [size="+l+"KB, mime="+e+"]")
-q=B.jAl(D.a4R,m)
+q=B.jAm(D.a4R,m)
 m=$.a2S()
 k=$.cG().b.to
 w=7
@@ -617,7 +617,7 @@ break
 case 6:f=d.c
 f===$&&A.a()
 w=8
-return A.c(B.kzA(f),$async$a66)
+return A.c(B.kzB(f),$async$a66)
 case 8:k=a7
 if(k==null)k=0
 if(t.e2H(a0,q,k,"gallery")){f=new Uint8Array(0)
@@ -662,17 +662,17 @@ case 1:return A.i(u,v)}})
 return A.j($async$aKE,v)}}
 B.dZJ.prototype={}
 B.fbb.prototype={
-bv_(d){var w=1024
-return this.feN(d)},
-feN(d){var w=0,v=A.k(x.T),u,t
-var $async$bv_=A.f(function(e,f){if(e===1)return A.h(f,v)
+bv0(d){var w=1024
+return this.feO(d)},
+feO(d){var w=0,v=A.k(x.T),u,t
+var $async$bv0=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:t=1024
 u=null
 w=1
 break
 case 1:return A.i(u,v)}})
-return A.j($async$bv_,v)}}
-B.hWK.prototype={
+return A.j($async$bv0,v)}}
+B.hWL.prototype={
 aNP(d){return this.epB(d)},
 epB(d){var w=0,v=A.k(x.R),u,t=2,s=[],r,q,p,o,n
 var $async$aNP=A.f(function(e,f){if(e===1){s.push(f)
@@ -707,7 +707,7 @@ return A.j($async$aNP,v)}}
 B.aVW.prototype={
 esQ(d,e,f){var w=this
 return new B.aVW(w.a,w.b,w.c,w.d,w.e,w.f,w.r,w.w,w.x,w.y,w.z,!0,w.as,w.at,f)},
-cbm(d){return this.esQ(null,null,d)}}
+cbn(d){return this.esQ(null,null,d)}}
 B.dgu.prototype={}
 B.dgv.prototype={}
 B.dgw.prototype={}
@@ -721,27 +721,27 @@ $S:22}
 B.f1r.prototype={
 $1(d){return C.c.n(C.K5,d)},
 $S:14}
-B.jk1.prototype={
+B.jk2.prototype={
 $0(){b.G.URL.revokeObjectURL(this.a)},
 $S:0}
-B.jk2.prototype={
+B.jk3.prototype={
 $1(d){var w=this.a
 if((w.a.a&30)===0){this.b.$0()
 w.e2(0,null)}},
 $S:19}
-B.jk3.prototype={
+B.jk4.prototype={
 $0(){var w=this.a
 if((w.a.a&30)!==0)return
 $.aC().kt(0,"VideoCompress: metadata never arrived (10s) - keeping original")
 this.b.$0()
 w.e2(0,null)},
 $S:0}
-B.jk7.prototype={
+B.jk8.prototype={
 $0(){var w=this.a,v=w.e
 if(v!=null){b.G.window.cancelAnimationFrame(v)
 w.e=null}},
 $S:0}
-B.jk4.prototype={
+B.jk5.prototype={
 $1(d){return this.czO(d)},
 czO(a9){var w=0,v=A.k(x.H),u,t=this,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8
 var $async$$1=A.f(function(b1,b2){if(b1===1)return A.h(b2,v)
@@ -760,13 +760,13 @@ w=1
 break}a0=t.d
 q=s>a0?a0:s
 p=C.m.aL(r*q/s)
-a1=A.axG()
+a1=A.axH()
 a1.width=q
 a1.height=p
 o=a1
 a2=o.getContext("2d")
 n=a2==null?A.ju(a2):a2
-m=new B.jk6(e,a7,d,n,q,p)
+m=new B.jk7(e,a7,d,n,q,p)
 l=o.captureStream(24)
 k=3e5
 j=d.duration
@@ -781,37 +781,37 @@ a4={videoBitsPerSecond:k}
 h=new a2(l,a4)}e.c=h
 a2=t.r
 a4=x.m
-A.kw(h,"dataavailable",new B.jjX(a2),!1,a4)
+A.kw(h,"dataavailable",new B.jjY(a2),!1,a4)
 a5=t.w
 a6=t.x
-A.kw(h,"stop",new B.jjY(e,a7,a5,a6,a2),!1,a4)
-A.kw(h,"error",new B.jjZ(a7,a5,a6),!1,a4)
+A.kw(h,"stop",new B.jjZ(e,a7,a5,a6,a2),!1,a4)
+A.kw(h,"error",new B.jk_(a7,a5,a6),!1,a4)
 h.start(100)
 A.hq(d.play(),x.X)
 m.$0()
 g=d.duration
 f=isFinite(g)&&g>0?C.m.fa(g*1.5+10):90
-e.a=A.dr(A.ac(0,0,0,0,0,f),new B.jk_(e,a7,f,a5,a6))}catch(b0){t.w.$0()
+e.a=A.dr(A.ac(0,0,0,0,0,f),new B.jk0(e,a7,f,a5,a6))}catch(b0){t.w.$0()
 t.x.$0()
 if((a8.a&30)===0)a7.e2(0,null)}case 1:return A.i(u,v)}})
 return A.j($async$$1,v)},
 $S:1095}
-B.jk6.prototype={
+B.jk7.prototype={
 $0(){var w,v=this
 if((v.b.a.a&30)!==0)return
 if(v.c.ended||v.c.paused)return
 A.p9(v.d,"drawImage",[v.c,0,0,v.e,v.f])
-w=b.G.window.requestAnimationFrame(A.jK(new B.jk0(v)))
+w=b.G.window.requestAnimationFrame(A.jK(new B.jk1(v)))
 v.a.e=w},
 $S:0}
-B.jk0.prototype={
+B.jk1.prototype={
 $1(d){return this.a.$0()},
 $S:60}
-B.jjX.prototype={
+B.jjY.prototype={
 $1(d){var w=d.data
 if(w!=null&&w.size>0)this.a.push(w)},
 $S:19}
-B.jjY.prototype={
+B.jjZ.prototype={
 $1(d){var w,v,u,t,s,r,q=this,p=q.b
 if((p.a.a&30)!==0)return
 q.c.$0()
@@ -825,11 +825,11 @@ s=b.G
 v=new s.Blob(t)
 u=new s.FileReader()
 s=x.m
-A.kw(u,"loadend",new B.jjV(p,u,w),!1,s)
-A.kw(u,"error",new B.jjW(p),!1,s)
+A.kw(u,"loadend",new B.jjW(p,u,w),!1,s)
+A.kw(u,"error",new B.jjX(p),!1,s)
 u.readAsArrayBuffer(v)},
 $S:19}
-B.jjV.prototype={
+B.jjW.prototype={
 $1(d){var w,v,u,t,s=this.a
 if((s.a.a&30)!==0)return
 u=this.b
@@ -840,17 +840,17 @@ if(!A.rz(w,"ArrayBuffer")){u=A.bk("FileReader result is not an ArrayBuffer")
 throw A.P(u)}v=A.aYL(x.a.a(w),0,null)
 s.e2(0,new B.a0Q(v,this.c))}catch(t){s.e2(0,null)}else s.e2(0,null)},
 $S:19}
-B.jjW.prototype={
+B.jjX.prototype={
 $1(d){var w=this.a
 if((w.a.a&30)===0)w.e2(0,null)},
 $S:19}
-B.jjZ.prototype={
+B.jk_.prototype={
 $1(d){var w=this.a
 if((w.a.a&30)===0){this.b.$0()
 this.c.$0()
 w.e2(0,null)}},
 $S:19}
-B.jk_.prototype={
+B.jk0.prototype={
 $0(){var w,v,u,t=this,s=t.b
 if((s.a.a&30)!==0)return
 $.aC().kt(0,"VideoCompress: re-encode exceeded "+t.c+"s - keeping original")
@@ -860,7 +860,7 @@ v=w.c
 if(v!=null&&J.H(v.state,"recording"))w.c.stop()}catch(u){}t.e.$0()
 s.e2(0,null)},
 $S:0}
-B.jk5.prototype={
+B.jk6.prototype={
 $1(d){var w,v
 this.b.$0()
 w=this.a
@@ -868,13 +868,13 @@ v=w.c
 if(v!=null&&J.H(v.state,"recording"))w.c.stop()},
 $S:19};(function inheritance(){var w=a.mixin,v=a.inheritMany,u=a.inherit
 v(A.ho,[B.c9x,B.ern])
-v(A.ap,[B.a0Q,B.dgu,B.dZJ,B.fbb,B.hWK,B.aVW])
+v(A.ap,[B.a0Q,B.dgu,B.dZJ,B.fbb,B.hWL,B.aVW])
 u(B.dgv,B.dgu)
 u(B.dgw,B.dgv)
 u(B.f1o,B.dgw)
-v(A.aH,[B.f1s,B.f1q,B.f1r,B.jk2,B.jk4,B.jk0,B.jjX,B.jjY,B.jjV,B.jjW,B.jjZ,B.jk5])
-v(A.aG,[B.jk1,B.jk3,B.jk7,B.jk6,B.jk_])
-w(B.dgu,B.hWK)
+v(A.aH,[B.f1s,B.f1q,B.f1r,B.jk3,B.jk5,B.jk1,B.jjY,B.jjZ,B.jjW,B.jjX,B.jk_,B.jk6])
+v(A.aG,[B.jk2,B.jk4,B.jk8,B.jk7,B.jk0])
+w(B.dgu,B.hWL)
 w(B.dgv,B.dZJ)
 w(B.dgw,B.fbb)})()
 var y={c:"[ImageCompression] \u26a0 kept ORIGINAL after ",h:"[ImageCompression] \u2717 failed/timed out after "}
@@ -886,5 +886,5 @@ D.bVP=new B.c9x(3,"webVideoOuter")
 D.aMn=w(["jpg","jpeg","png","gif","webp","heic","heif","bmp","avif","tiff","tif"],A.t("z<m>"))
 D.b7a=new A.b_(null,0)
 D.efW=new A.mZ(120,360,0.5)})();(function lazyInitializers(){var w=a.lazyFinal
-w($,"mTB","dR7",()=>new B.f1o())})()};
-(a=>{a["OyvPhew8EaEr6JIK9wt6i6wfWQU="]=a.current})($__dart_deferred_initializers__);
+w($,"mTC","dR7",()=>new B.f1o())})()};
+(a=>{a["EvXCEDMNNoDsp8hGTWFIy/Oem+4="]=a.current})($__dart_deferred_initializers__);

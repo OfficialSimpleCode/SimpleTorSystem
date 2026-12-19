@@ -7,7 +7,7 @@ _.f=g
 _.r=h
 _.a=i},en6:function en6(d,e){this.a=d
 this.b=e},
-loq(d,e,f,g){return new B.c7v(g,e,d,f,null)},
+lor(d,e,f,g){return new B.c7v(g,e,d,f,null)},
 c7v:function c7v(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
@@ -40,7 +40,7 @@ return A.a6(s,s,0.3,s,s,A.cY(A.b3(!1,!0,!1,C.d,C.e,s,!0,!0,!0,!1,s,s,8,!1,!0,!0,
 B.c7v.prototype={
 k(d){var x=null,w=$.aa?$.dg.p():x
 return new A.n(w,x,new A.w(this.c,new B.en9(this),x,x,y.f),x)},
-gbv1(){var x=A.b([],y.e)
+gbv2(){var x=A.b([],y.e)
 J.ae(this.c.a,new B.ena(this,x))
 x.push(new A.n(null,50,null,null))
 return x}}
@@ -57,7 +57,7 @@ $S:6}
 B.en9.prototype={
 $3(d,e,f){var x=null,w=A.dz(!1,x,x,x,x,new B.en7(d),new B.en8(d),!0,!0,!0,!1,x,x),v=A.u(A.d("pickTreatment",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,18,x,x,!1,""),u=A.u(A.d("pickTreatmentForSpecificPriceChange",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),t=A.d("totalPriceOfBooking",x,x,!1),s=this.a,r=A.aQi(!0,!0,x,s.e,x,1,s.c.a).cp(0,!0)
 w=A.b([w,v,new A.n(x,7,x,x),u,new A.n(x,10,x,x),A.u(A.a1(t,"PRICE",r),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,15,x,x,!1,"")],y.e)
-C.c.J(w,s.gbv1())
+C.c.J(w,s.gbv2())
 return A.G(w,C.e,x,C.d,C.j,x,C.f)},
 $S:1309}
 B.en8.prototype={
@@ -78,4 +78,4 @@ w(B.en9,A.aH)
 w(B.ena,A.bj)})()
 A.au(b.typeUniverse,JSON.parse('{"c7u":{"o":[],"e":[]},"c7v":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),p:A.t("b5"),f:A.t("w<E<m,ew>>")}};
-(a=>{a["fuvx5nmTcUK+fOb5Q6SrOqJee2A="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NqZVbcYC1BQ20sP8ZgHXtGrotn8="]=a.current})($__dart_deferred_initializers__);

@@ -7,7 +7,7 @@ return A.c(A.aP(e,A.aO("companyInvoiceDataPage","")),$async$bWK)
 case 6:x=g===!0?3:5
 break
 case 3:x=7
-return A.c(A.cq(new B.k0v(e,d),"settings/payments/company/invoice-data",y.b),$async$bWK)
+return A.c(A.cq(new B.k0w(e,d),"settings/payments/company/invoice-data",y.b),$async$bWK)
 case 7:v=g
 x=1
 break
@@ -16,18 +16,18 @@ break
 case 5:new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,e,!1,null).v()
 case 4:case 1:return A.i(v,w)}})
 return A.j($async$bWK,w)},
-k0v:function k0v(d,e){this.a=d
+k0w:function k0w(d,e){this.a=d
 this.b=e}}
 A=c[0]
 C=c[2]
 D=c[435]
 B=a.updateHolder(c[743],B)
 var z=a.updateTypes([])
-B.k0v.prototype={
+B.k0w.prototype={
 $0(){var x=$.b2().ax
 A.az("companyInvoiceDataPage")
-return A.ei(D.lpj(this.b),this.a,x,null,null)},
+return A.ei(D.lpk(this.b),this.a,x,null,null)},
 $S:8};(function inheritance(){var x=a.inherit
-x(B.k0v,A.aG)})()
+x(B.k0w,A.aG)})()
 var y={b:A.t("@")}};
-(a=>{a["GA9UYVu1gHGxkJNxpDNPqpYDKYs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["8lQ0TpGWs15Ew4hIvPG0WS9LHsQ="]=a.current})($__dart_deferred_initializers__);

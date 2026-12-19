@@ -3,39 +3,39 @@ $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,D,C={
 dHR(d,e,f){var x=0,w=A.k(y.e),v,u,t
 var $async$dHR=A.f(function(g,h){if(g===1)return A.h(h,w)
 for(;;)switch(x){case 0:x=3
-return A.c(C.jVZ(d,f),$async$dHR)
+return A.c(C.jW_(d,f),$async$dHR)
 case 3:if(h!==!0){v=!1
 x=1
 break}u=A.d("ticketAssignSuccessfully",null,null,!0)
 t=J
 x=4
-return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,B.N,C.jtD(e,f),u,null,null,!0,null,!1,!0,null,!0,B.P,!1).ag(),$async$dHR)
+return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,B.N,C.jtE(e,f),u,null,null,!0,null,!1,!0,null,!0,B.P,!1).ag(),$async$dHR)
 case 4:v=t.H(h,!0)
 x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$dHR,w)},
-jVZ(d,e){var x=0,w=A.k(y.h),v,u,t,s
-var $async$jVZ=A.f(function(f,g){if(f===1)return A.h(g,w)
+jW_(d,e){var x=0,w=A.k(y.h),v,u,t,s
+var $async$jW_=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:u=A.d("freeTicket",null,null,!1)
 t=A.d("theTicketWillAssignToYou",null,null,!1)
 s=e.r
 t=A.bV(A.a1(t,"NAME",s),null,null,null,null,null,null,null,B.A,null,null,null)
 s=A.d("assign",null,null,!1)
 x=3
-return A.c(A.d0(!0,B.aJ,!1,!0,null,A.d("cancel",null,null,!0),null,t,d,B.an,null,!0,!0,B.Q,new C.jW_(),new C.jW0(),!1,s,u),$async$jVZ)
+return A.c(A.d0(!0,B.aJ,!1,!0,null,A.d("cancel",null,null,!0),null,t,d,B.an,null,!0,!0,B.Q,new C.jW0(),new C.jW1(),!1,s,u),$async$jW_)
 case 3:v=g
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$jVZ,w)},
-jtD(d,e){return C.m_p(d,e)},
-m_p(d,e){var x=0,w=A.k(y.e),v,u=2,t=[],s,r,q
-var $async$jtD=A.f(function(f,g){if(f===1){t.push(g)
+return A.j($async$jW_,w)},
+jtE(d,e){return C.m_q(d,e)},
+m_q(d,e){var x=0,w=A.k(y.e),v,u=2,t=[],s,r,q
+var $async$jtE=A.f(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:r=null
 u=4
 x=7
-return A.c($.rY().ayP($.x().a.rx,e),$async$jtD)
+return A.c($.rY().ayP($.x().a.rx,e),$async$jtE)
 case 7:r=g
 u=2
 x=6
@@ -55,10 +55,10 @@ x=1
 break
 case 1:return A.i(v,w)
 case 2:return A.h(t.at(-1),w)}})
-return A.j($async$jtD,w)},
-jW_:function jW_(){},
+return A.j($async$jtE,w)},
 jW0:function jW0(){},
-lnK(d,e,f,g){return new C.c5U(g,f,e,d,null)},
+jW1:function jW1(){},
+lnL(d,e,f,g){return new C.c5U(g,f,e,d,null)},
 c5U:function c5U(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
@@ -83,15 +83,15 @@ this.a=e},
 c5T:function c5T(d,e){this.c=d
 this.a=e},
 cAC:function cAC(d){this.a=d},
-fCq:function fCq(d){this.a=d},
+fCr:function fCr(d){this.a=d},
 c5V:function c5V(d,e){this.c=d
 this.a=e},
-k6f(d,e,f,g){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o,n
-var $async$k6f=A.f(function(h,i){if(h===1)return A.h(i,w)
+k6g(d,e,f,g){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o,n
+var $async$k6g=A.f(function(h,i){if(h===1)return A.h(i,w)
 for(;;)switch(x){case 0:if(!g.cl){new A.S(A.d("theCrewMemberWhoCreateTheTicketCantGetPayments",null,null,!0),B.r,B.t,B.u,d,!1,null).v()
 v=!1
 x=1
-break}u=A.hD9(f)
+break}u=A.hDa(f)
 t=$.cS()
 s=A.a9u(u,null).a
 r=$.x().a
@@ -100,7 +100,7 @@ p=f.e
 o=f.a
 o=o.length!==0?o:f.d
 x=3
-return A.c(t.f4A(s,r,d,A.a9u(u,null).b,B.ui,new D.aNM(new A.bEV(q,p,null,o,B.bcE),null),!1,D.hEv(u),g),$async$k6f)
+return A.c(t.f4A(s,r,d,A.a9u(u,null).b,B.ui,new D.aNM(new A.bEV(q,p,null,o,B.bcE),null),!1,D.hEw(u),g),$async$k6g)
 case 3:n=i
 if(n==null){v=!1
 x=1
@@ -110,7 +110,7 @@ v=n.gn8()
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$k6f,w)}}
+return A.j($async$k6g,w)}}
 J=c[1]
 A=c[0]
 B=c[2]
@@ -137,7 +137,7 @@ t.a=null
 x=3
 return A.c(C.dHR(d,new C.eh7(t,u),u.c),$async$aLX)
 case 3:if(!f){x=1
-break}u.c7G(d,t.a)
+break}u.c7H(d,t.a)
 case 1:return A.i(v,w)}})
 return A.j($async$aLX,w)},
 aXv(d){return this.f6V(d)},
@@ -151,12 +151,12 @@ s=q.b.h(0,t.e)
 if(s==null){x=1
 break}r.a=null
 x=3
-return A.c(C.k6f(d,new C.eh9(r,u),t,s),$async$aXv)
+return A.c(C.k6g(d,new C.eh9(r,u),t,s),$async$aXv)
 case 3:if(!f){x=1
-break}u.c7G(d,r.a)
+break}u.c7H(d,r.a)
 case 1:return A.i(v,w)}})
 return A.j($async$aXv,w)},
-c7G(d,e){var x,w=null,v=this.d
+c7H(d,e){var x,w=null,v=this.d
 v.sl(0,!0)
 v.t()
 A.cx(A.ac(0,0,0,0,0,4),w,y.b).Z(new C.eh6(this),y.F)
@@ -169,7 +169,7 @@ x.as=!1
 x.a94(B.ns)
 if($.aa)x.qw(B.ns)
 A.bs(B.cH)
-A.ck(w,w)
+A.cj(w,w)
 $.be().mN(B.i4)
 return}A.R(d,!1).H(w)}}
 C.c5S.prototype={
@@ -182,7 +182,7 @@ x=j.a1_(A.d("tokens",i,i,!0),w,!0)
 v=A.eg(i,i,20,i,i)
 if(g.ax==null)u=A.d("allBusinessTreatments",i,i,!0)
 else{t=$.x()
-u=A.kuE(g,t.a.rx===g.f.d?t.b:A.p(y.w,y.c))}s=j.aZi(A.d("treatments",i,i,!0),u)
+u=A.kuF(g,t.a.rx===g.f.d?t.b:A.p(y.w,y.c))}s=j.aZi(A.d("treatments",i,i,!0),u)
 r=A.eg(i,i,20,i,i)
 if(g.as==null)q=A.d("noLimit",i,i,!0)
 else{p=A.d("businessTicketPeriodExplain",i,i,!0)
@@ -228,17 +228,17 @@ if(u.a.xr.bH("online_payments",!1,y.e))return new A.n(v,v,v,v)
 x=u.a.U
 w=$.aY().x1$.a.gaY()
 if(!x.b.n(0,w))return new A.n(v,v,v,v)
-return A.eO(v,v,!0,0.7,!0,v,v,new C.fCq(d),v,v,v,v,A.d("joinToInvoicesAndPaymentsNow",v,v,!0))}}
+return A.eO(v,v,!0,0.7,!0,v,v,new C.fCr(d),v,v,v,v,A.d("joinToInvoicesAndPaymentsNow",v,v,!0))}}
 C.c5V.prototype={
 k(d){var x,w=null,v=this.c,u=v.x
 u=u<0?B.a5:A.a_x(u)
 x=$.aq.p()
 return A.W(A.b([new A.dW(u,new A.n(15,15,w,w),w,w,!0,w),new A.n(10,w,w,w),A.ax(w,A.u(v.r,B.A,!0,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,16,w,w,!1,""),B.o,w,new A.b1(0,x*0.7,0,1/0),w,w,w,w,w,w,w,w,w)],y.u),B.e,w,B.T,B.j,0,w,w,B.f)}}
 var z=a.updateTypes([])
-C.jW_.prototype={
+C.jW0.prototype={
 $1(d){return A.R(d,!1).H(!1)},
 $S:4}
-C.jW0.prototype={
+C.jW1.prototype={
 $1(d){return A.R(d,!1).H(!0)},
 $S:4}
 C.eh8.prototype={
@@ -273,7 +273,7 @@ $1(d){var x=this.a.d
 x.sl(0,!1)
 x.t()},
 $S:32}
-C.fCq.prototype={
+C.fCr.prototype={
 $0(){var x=0,w=A.k(y.v),v,u=this
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:x=3
@@ -284,9 +284,9 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:2};(function inheritance(){var x=a.inheritMany
-x(A.aH,[C.jW_,C.jW0,C.eh7,C.eh9,C.eh6])
+x(A.aH,[C.jW0,C.jW1,C.eh7,C.eh9,C.eh6])
 x(A.o,[C.c5U,C.c67,C.c5S,C.c5T,C.cAC,C.c5V])
-x(A.aG,[C.eh8,C.fCq])})()
+x(A.aG,[C.eh8,C.fCr])})()
 A.au(b.typeUniverse,JSON.parse('{"c5U":{"o":[],"e":[]},"c67":{"o":[],"e":[]},"c5S":{"o":[],"e":[]},"c5T":{"o":[],"e":[]},"cAC":{"o":[],"e":[]},"c5V":{"o":[],"e":[]}}'))
 var y={u:A.t("z<e>"),F:A.t("b5"),w:A.t("m"),c:A.t("dS"),e:A.t("B"),b:A.t("@"),h:A.t("B?"),v:A.t("~")}};
-(a=>{a["KmGfD8wDxrhyY66Gp/ZpoGF/TMA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4mabEM+cWB2F0qaJwDrB3h1MxuY="]=a.current})($__dart_deferred_initializers__);

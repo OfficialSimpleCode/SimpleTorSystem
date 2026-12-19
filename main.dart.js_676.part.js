@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={
-mJe(d){var w
+mJf(d){var w
 A:{if(E.asT===d){w="OrderedNotFromApp"
 break A}if(E.asS===d){w="customerAppNotificationsOffNoMessage"
 break A}if(E.asR===d||E.HR===d){w=null
@@ -12,7 +12,7 @@ break
 case 3:r=B
 w=5
 return A.c(e.$0(),$async$bZ0)
-case 5:t=r.mJe(i)
+case 5:t=r.mJf(i)
 if(t!=null){g.$1(t)
 u=D.ehF
 w=1
@@ -31,7 +31,7 @@ w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$bZ0,v)},
-kUl(d,e,f,g,h,i,j,k,l){return new B.cOc(l,j,d,h,i,k,e,g,f,null)},
+kUm(d,e,f,g,h,i,j,k,l){return new B.cOc(l,j,d,h,i,k,e,g,f,null)},
 ast:function ast(d,e){this.a=d
 this.b=e},
 cOc:function cOc(d,e,f,g,h,i,j,k,l,m){var _=this
@@ -45,22 +45,22 @@ _.x=j
 _.y=k
 _.z=l
 _.a=m},
-hi0:function hi0(d,e){this.a=d
-this.b=e},
-hhX:function hhX(d,e){this.a=d
+hi1:function hi1(d,e){this.a=d
 this.b=e},
 hhY:function hhY(d,e){this.a=d
 this.b=e},
 hhZ:function hhZ(d,e){this.a=d
 this.b=e},
-hhW:function hhW(){},
-hi_:function hi_(d){this.a=d},
-hhV:function hhV(d){this.a=d},
-hi1:function hi1(d){this.a=d},
-hi2:function hi2(d,e){this.a=d
+hi_:function hi_(d,e){this.a=d
 this.b=e},
-krQ(d,e,f){return new A.cBi(d,f,e)},
-maf(d){var w=null,v=d.length
+hhX:function hhX(){},
+hi0:function hi0(d){this.a=d},
+hhW:function hhW(d){this.a=d},
+hi2:function hi2(d){this.a=d},
+hi3:function hi3(d,e){this.a=d
+this.b=e},
+krR(d,e,f){return new A.cBi(d,f,e)},
+mag(d){var w=null,v=d.length
 if(v<5)return A.d("shortMassage",w,w,!0)
 if(v>200)return A.d("toLong",w,w,!0)
 return w}},D
@@ -78,7 +78,7 @@ if(s==null)s=new A.D(10,10,10,10)
 w=u.r?A.d("message",t,t,!0):t
 v=u.e
 if(v==null)v=A.q(d).ax.k2
-return A.d7(!1,v,!1,t,0,!1,t,!1,C.a9z,!0,!1,!0,!1,t,t,t,t,!0,new B.hi0(u,d),!1,s,!1,t,t,t,t,u.d,w,!1,t,t)},
+return A.d7(!1,v,!1,t,0,!1,t,!1,C.a9z,!0,!1,!0,!1,t,t,t,t,!0,new B.hi1(u,d),!1,s,!1,t,t,t,t,u.d,w,!1,t,t)},
 aB8(d){return this.ddT(d)},
 ddT(d){var w=0,v=A.k(x.b),u,t=this,s,r,q,p,o
 var $async$aB8=A.f(function(e,f){if(e===1)return A.h(f,v)
@@ -90,7 +90,7 @@ q=$.x().a.rx
 p=t.z
 p.toString
 w=3
-return A.c(A.aN(y.c,d,!1,C.N,r.am0(q,t.c,p).Z(new B.hhV(o),x.e),"",null,s,!1,null,!1,!1,null,!1,C.P,!1).ag(),$async$aB8)
+return A.c(A.aN(y.c,d,!1,C.N,r.am0(q,t.c,p).Z(new B.hhW(o),x.e),"",null,s,!1,null,!1,!1,null,!1,C.P,!1).ag(),$async$aB8)
 case 3:u=o.a
 w=1
 break
@@ -106,26 +106,26 @@ for(;;)switch(w){case 0:q=new A.bI(C.b5,$.a_())
 p=new A.aS(null,x.o)
 o=t.w
 if(o==null)o=A.d("sendNotificationToClient",null,null,!1)
-s=A.ax(C.q,A.d_(!1,!0,null,null,!1,null,null,q,null,d,null,null,A.d("putMassage",null,null,!0),null,B.mNI(),null,null,null,!0,null,null,null,null,!1,null,null,null,null,!1,null,null,!1,null,!1,null,!0,!0,!0,!0,!0,!1,null,null,null,C.aD,null,null,null,C.dA),C.o,null,null,null,null,80,null,null,null,null,null,null)
+s=A.ax(C.q,A.d_(!1,!0,null,null,!1,null,null,q,null,d,null,null,A.d("putMassage",null,null,!0),null,B.mNJ(),null,null,null,!0,null,null,null,null,!1,null,null,null,null,!1,null,null,!1,null,!1,null,!0,!0,!0,!0,!0,!1,null,null,null,C.aD,null,null,null,C.dA),C.o,null,null,null,null,80,null,null,null,null,null,null)
 r=t.x
-s=A.dM(A.hc(null,A.G(A.b([new A.n(null,10,null,null),s,A.u(r==null?A.d("clientNotificationExplain",null,null,!0):r,C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,0.5,null,!1,!1,!1,12,null,null,!1,"")],x.u),C.e,null,C.T,C.j,null,C.f),p),C.J,null,C.M,null,null,null,null,!1,C.S)
+s=A.dL(A.hc(null,A.G(A.b([new A.n(null,10,null,null),s,A.u(r==null?A.d("clientNotificationExplain",null,null,!0):r,C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,0.5,null,!1,!1,!1,12,null,null,!1,"")],x.u),C.e,null,C.T,C.j,null,C.f),p),C.J,null,C.M,null,null,null,null,!1,C.S)
 r=A.d("send",null,null,!1)
 w=3
-return A.c(A.d0(!0,C.I4,!1,!0,null,A.d("cancel",null,null,!1),null,s,d,C.an,null,!0,!0,C.Q,new B.hi1(q),new B.hi2(p,q),!1,r,o),$async$axI)
+return A.c(A.d0(!0,C.I4,!1,!0,null,A.d("cancel",null,null,!1),null,s,d,C.an,null,!0,!0,C.Q,new B.hi2(q),new B.hi3(p,q),!1,r,o),$async$axI)
 case 3:u=f
 w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$axI,v)}}
 var z=a.updateTypes(["ad<ast>()","ad<a6h>()","B(a6h)","m?(m?)"])
-B.hi0.prototype={
-$0(){var w=this.a,v=w.z==null?null:new B.hhX(w,this.b),u=this.b
-return B.bZ0(new B.hhY(w,u),v,new B.hhZ(w,u),new B.hi_(u))},
+B.hi1.prototype={
+$0(){var w=this.a,v=w.z==null?null:new B.hhY(w,this.b),u=this.b
+return B.bZ0(new B.hhZ(w,u),v,new B.hi_(w,u),new B.hi0(u))},
 $S:z+0}
-B.hhX.prototype={
+B.hhY.prototype={
 $0(){return this.a.aB8(this.b)},
 $S:z+1}
-B.hhY.prototype={
+B.hhZ.prototype={
 $0(){var w=0,v=A.k(x.w),u,t=this,s
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
 for(;;)switch(w){case 0:s=t.b
@@ -142,7 +142,7 @@ break
 case 1:return A.i(u,v)}})
 return A.j($async$$0,v)},
 $S:366}
-B.hhZ.prototype={
+B.hi_.prototype={
 $1(d){return this.cwV(d)},
 cwV(d){var w=0,v=A.k(x.e),u,t=this,s,r,q
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,v)
@@ -150,28 +150,28 @@ for(;;)switch(w){case 0:s=t.b
 r=A.R(s,!1)
 q=J
 w=3
-return A.c(A.aN(y.c,s,!1,C.N,A.aqN(t.a.e1C(d),new B.hhW(),x.e,x.E),A.d("sendSuccess",null,null,!0),null,r,!1,null,!1,!0,null,!0,C.P,!1).ag(),$async$$1)
+return A.c(A.aN(y.c,s,!1,C.N,A.aqN(t.a.e1C(d),new B.hhX(),x.e,x.E),A.d("sendSuccess",null,null,!0),null,r,!1,null,!1,!0,null,!0,C.P,!1).ag(),$async$$1)
 case 3:u=q.H(f,!0)
 w=1
 break
 case 1:return A.i(u,v)}})
 return A.j($async$$1,v)},
 $S:23}
-B.hhW.prototype={
+B.hhX.prototype={
 $2(d,e){return!1},
 $S:3185}
-B.hi_.prototype={
+B.hi0.prototype={
 $1(d){return new A.S(A.d(d,null,null,!1),C.r,C.t,C.u,this.a,!1,null).v()},
 $S:13}
-B.hhV.prototype={
+B.hhW.prototype={
 $1(d){this.a.a=d
 return!0},
 $S:z+2}
-B.hi1.prototype={
+B.hi2.prototype={
 $1(d){this.a.sb4(0,"")
 A.R(d,!1).H(null)},
 $S:123}
-B.hi2.prototype={
+B.hi3.prototype={
 $1(d){var w,v=this.a
 if(v.gaf()==null||!v.gaf().eD())return
 v=this.b
@@ -179,16 +179,16 @@ w=v.a.a
 A.R(d,!1).H(w)
 v.sb4(0,"")},
 $S:123};(function installTearOffs(){var w=a._static_1
-w(B,"mNI","maf",3)})();(function inheritance(){var w=a.inherit,v=a.inheritMany
+w(B,"mNJ","mag",3)})();(function inheritance(){var w=a.inherit,v=a.inheritMany
 w(B.ast,A.ho)
 w(B.cOc,A.o)
-v(A.aG,[B.hi0,B.hhX,B.hhY])
-v(A.aH,[B.hhZ,B.hi_,B.hhV,B.hi1,B.hi2])
-w(B.hhW,A.bj)})()
+v(A.aG,[B.hi1,B.hhY,B.hhZ])
+v(A.aH,[B.hi_,B.hi0,B.hhW,B.hi2,B.hi3])
+w(B.hhX,A.bj)})()
 A.au(b.typeUniverse,JSON.parse('{"cOc":{"o":[],"e":[]}}'))
 var y={c:"assets/animations/success_animation.json.zip"}
 var x={b:A.t("a6h"),u:A.t("z<e>"),o:A.t("aS<iE>"),E:A.t("ap"),n:A.t("ast"),e:A.t("B"),w:A.t("m?")};(function constants(){D.ehF=new B.ast(0,"blocked")
 D.ehG=new B.ast(1,"canceled")
 D.ehH=new B.ast(2,"sent")
 D.ehI=new B.ast(3,"notSent")})()};
-(a=>{a["ebNgMMC+RwWAT06MLVOUK8gQ7d0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["o+MdQFzATamQT8pB0/+jzcr04e0="]=a.current})($__dart_deferred_initializers__);

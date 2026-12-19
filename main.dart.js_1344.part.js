@@ -9,7 +9,7 @@ case 3:if(f!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,nu
 v=null
 x=1
 break}x=4
-return A.c(A.cq(new B.k1S(d),"settings/work/health-statement/questions",u),$async$dNg)
+return A.c(A.cq(new B.k1T(d),"settings/work/health-statement/questions",u),$async$dNg)
 case 4:v=f
 x=1
 break
@@ -23,7 +23,7 @@ case 3:if(f!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,nu
 v=null
 x=1
 break}x=4
-return A.c(A.cq(new B.k1H(d),"settings/work/health-statement/confirmations",y.z),$async$dNc)
+return A.c(A.cq(new B.k1I(d),"settings/work/health-statement/confirmations",y.z),$async$dNc)
 case 4:v=f
 x=1
 break
@@ -37,7 +37,7 @@ case 3:if(f!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,nu
 v=null
 x=1
 break}x=4
-return A.c(A.cq(new B.k1I(d),"settings/work/health-statement/customer-details",y.z),$async$dNd)
+return A.c(A.cq(new B.k1J(d),"settings/work/health-statement/customer-details",y.z),$async$dNd)
 case 4:v=f
 x=1
 break
@@ -51,27 +51,27 @@ case 3:if(f!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,nu
 v=null
 x=1
 break}x=4
-return A.c(A.cq(new B.k1P(d),"settings/work/health-statement/more-settings",y.z),$async$dNf)
+return A.c(A.cq(new B.k1Q(d),"settings/work/health-statement/more-settings",y.z),$async$dNf)
 case 4:v=f
 x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$dNf,w)},
-k1S:function k1S(d){this.a=d},
-k1H:function k1H(d){this.a=d},
+k1T:function k1T(d){this.a=d},
 k1I:function k1I(d){this.a=d},
-k1P:function k1P(d){this.a=d},
-lw6(){return new B.bns(null)},
+k1J:function k1J(d){this.a=d},
+k1Q:function k1Q(d){this.a=d},
+lw7(){return new B.bns(null)},
 bns:function bns(d){this.a=d},
 dhL:function dhL(){this.c=this.a=null},
+iIy:function iIy(d,e){this.a=d
+this.b=e},
+iIA:function iIA(d){this.a=d},
+iIz:function iIz(){},
 iIx:function iIx(d,e){this.a=d
 this.b=e},
-iIz:function iIz(d){this.a=d},
-iIy:function iIy(){},
-iIw:function iIw(d,e){this.a=d
-this.b=e},
-k1J(d){var x=0,w=A.k(y.H),v,u,t,s,r
-var $async$k1J=A.f(function(e,f){if(e===1)return A.h(f,w)
+k1K(d){var x=0,w=A.k(y.H),v,u,t,s,r
+var $async$k1K=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:v=$.lH()
 u=A.d("healthStatementDeclarationTile",null,null,!1)
 t=A.d("healthStatementDeclarationExplain",null,null,!1)
@@ -79,12 +79,12 @@ s=A.d("healthStatementDefaultDeclaration",null,null,!1)
 r=v.r
 r===$&&A.a()
 x=2
-return A.c(A.jv(!0,!0,null,null,d,null,t,null,!0,s,r.a.a,null,null,1500,12,4,null,null,new B.k1K(v),null,!0,null,u,C.dA,!1,null),$async$k1J)
+return A.c(A.jv(!0,!0,null,null,d,null,t,null,!0,s,r.a.a,null,null,1500,12,4,null,null,new B.k1L(v),null,!0,null,u,C.dA,!1,null),$async$k1K)
 case 2:return A.i(null,w)}})
-return A.j($async$k1J,w)},
-k1K:function k1K(d){this.a=d},
-bah(d,e){return B.mIL(d,e)},
-mIL(d,e){var x=0,w=A.k(y.y),v,u,t,s,r,q,p,o,n,m,l
+return A.j($async$k1K,w)},
+k1L:function k1L(d){this.a=d},
+bah(d,e){return B.mIM(d,e)},
+mIM(d,e){var x=0,w=A.k(y.y),v,u,t,s,r,q,p,o,n,m,l
 var $async$bah=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:n={}
 m=$.lH()
@@ -100,7 +100,7 @@ r=$.bU()
 q=m.c
 q===$&&A.a()
 x=3
-return A.c(A.aN("assets/animations/success_animation.json.zip",t,!1,C.N,r.b_K(q,u,e).Z(new B.kaV(n),y.y),A.d("changesSaved",null,null,!0),null,s,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$bah)
+return A.c(A.aN("assets/animations/success_animation.json.zip",t,!1,C.N,r.b_K(q,u,e).Z(new B.kaW(n),y.y),A.d("changesSaved",null,null,!0),null,s,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$bah)
 case 3:p=g
 o=n.a
 x=J.H(p,!0)&&o!=null?4:5
@@ -108,13 +108,13 @@ break
 case 4:n=o.a
 m.b=A.faU(n)
 m.c=n.D()
-if(!m.akP().i7(n))m.bQV(n)
-m.bQU()
+if(!m.akP().i7(n))m.bQW(n)
+m.bQV()
 $.be().ay=null
 x=o.b&&t.e!=null?6:7
 break
 case 6:x=8
-return A.c(B.jo2(t),$async$bah)
+return A.c(B.jo3(t),$async$bah)
 case 8:case 7:v=!0
 x=1
 break
@@ -123,14 +123,14 @@ x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$bah,w)},
-jo2(d){var x=0,w=A.k(y.H)
-var $async$jo2=A.f(function(e,f){if(e===1)return A.h(f,w)
+jo3(d){var x=0,w=A.k(y.H)
+var $async$jo3=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:x=2
-return A.c(A.d0(!0,C.aJ,!1,!0,null,null,null,A.u(A.d("healthStatementMergedNotice",null,null,!1),C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,15,null,null,!1,""),d,C.an,null,!0,!0,C.Q,null,new B.jo3(),!1,A.d("ok",null,null,!1),null),$async$jo2)
+return A.c(A.d0(!0,C.aJ,!1,!0,null,null,null,A.u(A.d("healthStatementMergedNotice",null,null,!1),C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,15,null,null,!1,""),d,C.an,null,!0,!0,C.Q,null,new B.jo4(),!1,A.d("ok",null,null,!1),null),$async$jo3)
 case 2:return A.i(null,w)}})
-return A.j($async$jo2,w)},
-kaV:function kaV(d){this.a=d},
-jo3:function jo3(){},
+return A.j($async$jo3,w)},
+kaW:function kaW(d){this.a=d},
+jo4:function jo4(){},
 cqv:function cqv(d){this.a=d},
 f9u:function f9u(d){this.a=d},
 f9t:function f9t(d){this.a=d},
@@ -160,7 +160,7 @@ faj:function faj(d){this.a=d},
 faq:function faq(){},
 fai:function fai(d){this.a=d},
 fah:function fah(d){this.a=d},
-kNb(d,e,f,g,h,i,j){return new B.cr1(d,j,e,f,g,i,h,null)},
+kNc(d,e,f,g,h,i,j){return new B.cr1(d,j,e,f,g,i,h,null)},
 cr1:function cr1(d,e,f,g,h,i,j,k){var _=this
 _.c=d
 _.d=e
@@ -233,27 +233,27 @@ x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$bVp,w)},
-m9E(d,e){var x,w=$.x().a
+m9F(d,e){var x,w=$.x().a
 if(!e){x=C.dp.h(0,w.xr.gia())
 if(x==null)x=1
 x=x>=6}else x=!0
 if(x)return!0
 A.jz(d,null,!1,!1,w.xr.gia()===C.dx,C.hr,!0)
 return!1},
-k1R(d){var x=0,w=A.k(y.H),v,u,t,s,r,q
-var $async$k1R=A.f(function(e,f){if(e===1)return A.h(f,w)
+k1S(d){var x=0,w=A.k(y.H),v,u,t,s,r,q
+var $async$k1S=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:r=$.aI()
 q=$.x().b.h(0,r.b.a)
 if(q==null){x=1
 break}u=$.lH().akP()
-if(!B.mHn(d,u)){x=1
+if(!B.mHo(d,u)){x=1
 break}t=$.cy
 s=q.c
 x=3
-return A.c(A.b9u(t,d,$.aY().x1$.a.gaY(),"","","","",!0,!1,u,s),$async$k1R)
+return A.c(A.b9u(t,d,$.aY().x1$.a.gaY(),"","","","",!0,!1,u,s),$async$k1S)
 case 3:case 1:return A.i(v,w)}})
-return A.j($async$k1R,w)},
-mHn(d,e){if(!J.e7(e.f)&&e.d.length===0&&e.b.length===0){new A.S(A.d("healthStatementTitleRequired",null,null,!1),C.r,C.t,C.ay,d,!1,null).v()
+return A.j($async$k1S,w)},
+mHo(d,e){if(!J.e7(e.f)&&e.d.length===0&&e.b.length===0){new A.S(A.d("healthStatementTitleRequired",null,null,!1),C.r,C.t,C.ay,d,!1,null).v()
 return!1}return!0},
 dNi(d,e){var x=0,w=A.k(y.I),v,u
 var $async$dNi=A.f(function(f,g){if(f===1)return A.h(g,w)
@@ -264,7 +264,7 @@ v=null
 x=1
 break}A.az("healthStatementValiditySheet")
 x=4
-return A.c(A.bB(d,null,!0,0.85,!0,0.7,!1,null,!0,!0,null,!0,!0,I.lwc(e),1,!0).b5(),$async$dNi)
+return A.c(A.bB(d,null,!0,0.85,!0,0.7,!1,null,!0,!0,null,!0,!0,I.lwd(e),1,!0).b5(),$async$dNi)
 case 4:u=g
 v=A.e4(u)?u:null
 x=1
@@ -307,9 +307,9 @@ x=x.a
 if(x==null)x=""
 t=v.d
 t===$&&A.a()
-return A.hb(!0,new B.iIx(d,w),new A.aL("HealthStatementDismissKey",y.O),s,A.bX(u,s,A.tr(A.bJ(C.b4,A.hc(s,new A.f3(new B.iIy(),new B.cqL(s),!0,C.e,s),t),C.M,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new B.iIz(d),s,s,s,s,s,s,s,!1,C.a8),C.qC,x),s,!1,s,23,!1,!1,s,!0,!1,s,!0),!1)},
+return A.hb(!0,new B.iIy(d,w),new A.aL("HealthStatementDismissKey",y.O),s,A.bX(u,s,A.tr(A.bJ(C.b4,A.hc(s,new A.f3(new B.iIz(),new B.cqL(s),!0,C.e,s),t),C.M,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new B.iIA(d),s,s,s,s,s,s,s,!1,C.a8),C.qC,x),s,!1,s,23,!1,!1,s,!0,!1,s,!0),!1)},
 Y5(d,e){var x=null,w=A.b([new B.cqS(e,x)],y.p),v=A.d("healthStatementExplain",x,x,!1)
-return A.mr(x,x,x,$.x().gdJ().a>1,new B.iIw(d,e),x,d,w,x,x,v,!1,x,!1,!0,!0,x,27,A.d("healthStatement",x,x,!1),x,x,C.qC)}}
+return A.mr(x,x,x,$.x().gdJ().a>1,new B.iIx(d,e),x,d,w,x,x,v,!1,x,!1,!0,!0,x,27,A.d("healthStatement",x,x,!1),x,x,C.qC)}}
 B.cqv.prototype={
 k(d){var x=null,w=$.lH().r
 w===$&&A.a()
@@ -322,10 +322,10 @@ B.cqB.prototype={
 k(d){var x,w=null,v=$.lH().f
 v===$&&A.a()
 x=A.d("healthStatementDefaultIntro",w,w,!1)
-return B.kNb(v,A.d("healthStatementIntroHint",w,w,!1),x,600,6,2,"healthStatementIntro")}}
+return B.kNc(v,A.d("healthStatementIntroHint",w,w,!1),x,600,6,2,"healthStatementIntro")}}
 B.cqJ.prototype={
 k(d){var x=null
-return A.a3(!0,C.q,x,x,C.G,x,new A.by(A.ab(!1,x,!1,!1,!1,!1,C.C,x,!0,!1,M.Ri,3,!0,x,!0,!0,x,x,x,"healthStatementMoreSettings",!1,!1,!1,!0,!1,x,x,x,new B.f9V(d),!1,!1,x,!0,!1,x,x,!0,x,x,x,x,x,!0,!0,x,x,x,x,!0,x,0.3,x),x,!1,x),x,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x)}}
+return A.a3(!0,C.q,x,x,C.G,x,new A.by(A.ab(!1,x,!1,!1,!1,!1,C.C,x,!0,!1,M.Rj,3,!0,x,!0,!0,x,x,x,"healthStatementMoreSettings",!1,!1,!1,!0,!1,x,x,x,new B.f9V(d),!1,!1,x,!0,!1,x,x,!0,x,x,x,x,x,!0,!0,x,x,x,x,!0,x,0.3,x),x,!1,x),x,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x)}}
 B.cqL.prototype={
 k(d){return new A.kC(new B.cqK(null),A.q(d).ax.k2,null)}}
 B.cqK.prototype={
@@ -359,7 +359,7 @@ return new A.bh(A.ax(w,A.G(t,C.V,w,C.d,C.j,w,C.f),C.o,w,w,w,w,w,w,w,C.eY,w,w,v),
 B.cr2.prototype={
 k(d){var x=$.lH().e
 x===$&&A.a()
-return B.kNb(x,A.d("healthStatementTitleExplain",null,null,!1),null,80,1,1,"healthStatementTitle")}}
+return B.kNc(x,A.d("healthStatementTitleExplain",null,null,!1),null,80,1,1,"healthStatementTitle")}}
 B.cr4.prototype={
 k(d){var x=$.lH().ax
 x===$&&A.a()
@@ -378,40 +378,40 @@ break}t.ax.sl(0,u)
 case 1:return A.i(v,w)}})
 return A.j($async$aKn,w)}}
 var z=a.updateTypes([])
-B.k1S.prototype={
+B.k1T.prototype={
 $0(){A.az("healthStatementQuestionsPage")
-var x=G.lw8()
-return A.fM(this.a,$.b2().ax,x)},
-$S:8}
-B.k1H.prototype={
-$0(){A.az("healthStatementConfirmationsPage")
-var x=H.lvZ()
+var x=G.lw9()
 return A.fM(this.a,$.b2().ax,x)},
 $S:8}
 B.k1I.prototype={
+$0(){A.az("healthStatementConfirmationsPage")
+var x=H.lw_()
+return A.fM(this.a,$.b2().ax,x)},
+$S:8}
+B.k1J.prototype={
 $0(){A.az("healthStatementCustomerDetailsPage")
-var x=E.lw_()
+var x=E.lw0()
 return A.fM(this.a,$.b2().ax,x)},
 $S:8}
-B.k1P.prototype={
+B.k1Q.prototype={
 $0(){A.az("healthStatementMoreSettingsPage")
-var x=L.lw5()
+var x=L.lw6()
 return A.fM(this.a,$.b2().ax,x)},
 $S:8}
-B.iIx.prototype={
+B.iIy.prototype={
 $0(){return B.bVp(this.a,this.b)},
 $S:11}
-B.iIz.prototype={
+B.iIA.prototype={
 $0(){return A.cE(this.a)},
 $S:0}
-B.iIy.prototype={
+B.iIz.prototype={
 $2(d,e){var x=null
 return A.cT(!1,A.b([new B.cqx(x),new B.cr2(x),new B.cqB(x),new B.cqT(x),new B.cqv(x),A.a3(!0,C.q,x,x,C.G,x,new B.cr4(x),x,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x),new B.cqJ(x),new A.n(x,30+e,x,x)],y.p),!0,C.aB,x,x,!1,x,!1)},
 $S:56}
-B.iIw.prototype={
+B.iIx.prototype={
 $1(d){return B.dJY(this.a,d,this.b)},
 $S:23}
-B.k1K.prototype={
+B.k1L.prototype={
 $1(d){return this.cD8(d)},
 cD8(d){var x=0,w=A.k(y.y),v,u=this,t
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,w)
@@ -424,11 +424,11 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$1,w)},
 $S:23}
-B.kaV.prototype={
+B.kaW.prototype={
 $1(d){this.a.a=d
 return!0},
 $S:3480}
-B.jo3.prototype={
+B.jo4.prototype={
 $1(d){A.R(d,!1).H(null)
 return null},
 $S:4}
@@ -439,18 +439,18 @@ x=x.a.a
 return C.k.a2(x).length===0?A.d("without",null,null,!1):x},
 $S:3}
 B.f9t.prototype={
-$0(){return B.k1J(this.a)},
+$0(){return B.k1K(this.a)},
 $S:2}
 B.f9D.prototype={
 $1(d){var x=$.lH().b
 x===$&&A.a()
-return B.m9E(d,x.a)},
+return B.m9F(d,x.a)},
 $S:1263}
 B.f9V.prototype={
 $0(){return B.dNf(this.a)},
 $S:8}
 B.f9X.prototype={
-$0(){return B.k1R(this.a)},
+$0(){return B.k1S(this.a)},
 $S:2}
 B.fag.prototype={
 $3(d,e,f){var x=$.lH().glE()
@@ -514,7 +514,7 @@ $0(){return B.dNg(this.a)},
 $S:8}
 B.faq.prototype={
 $3(d,e,f){var x=null
-return new A.by(A.ab(!1,x,!1,!1,!1,!1,C.C,x,!0,!1,N.Rp,20,!0,x,!1,!0,x,x,x,"healthStatementConfirmations",!1,!1,!1,!0,!1,x,x,x,new B.fah(d),!1,!1,x,!0,!0,x,x,!0,x,x,x,x,x,!0,!0,x,x,x,x,!0,A.bd(x,x,x,C.E,x,!1,new B.fai(e),x,x,!0),0.3,x),x,!1,x)},
+return new A.by(A.ab(!1,x,!1,!1,!1,!1,C.C,x,!0,!1,N.Rq,20,!0,x,!1,!0,x,x,x,"healthStatementConfirmations",!1,!1,!1,!0,!1,x,x,x,new B.fah(d),!1,!1,x,!0,!0,x,x,!0,x,x,x,x,x,!0,!0,x,x,x,x,!0,A.bd(x,x,x,C.E,x,!1,new B.fai(e),x,x,!0),0.3,x),x,!1,x)},
 $S:3482}
 B.fai.prototype={
 $0(){return D.dQv(J.aF(this.a),"confirmationCount","confirmationsCount","twoConfirmationsCount")},
@@ -530,15 +530,15 @@ B.fb5.prototype={
 $0(){return this.a.aKn(this.b)},
 $S:2}
 B.fb6.prototype={
-$0(){return K.l6e(this.a)},
+$0(){return K.l6f(this.a)},
 $S:3};(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.aG,[B.k1S,B.k1H,B.k1I,B.k1P,B.iIx,B.iIz,B.f9u,B.f9t,B.f9V,B.f9X,B.faf,B.fae,B.fam,B.fal,B.fak,B.faj,B.fai,B.fah,B.fb5,B.fb6])
+x(A.aG,[B.k1T,B.k1I,B.k1J,B.k1Q,B.iIy,B.iIA,B.f9u,B.f9t,B.f9V,B.f9X,B.faf,B.fae,B.fam,B.fal,B.fak,B.faj,B.fai,B.fah,B.fb5,B.fb6])
 w(B.bns,A.V)
 w(B.dhL,A.X)
-x(A.bj,[B.iIy,B.fao])
-x(A.aH,[B.iIw,B.k1K,B.kaV,B.jo3,B.f9D,B.fag,B.fan,B.fap,B.faq,B.fb7])
+x(A.bj,[B.iIz,B.fao])
+x(A.aH,[B.iIx,B.k1L,B.kaW,B.jo4,B.f9D,B.fag,B.fan,B.fap,B.faq,B.fb7])
 x(A.o,[B.cqv,B.cqx,B.cqB,B.cqJ,B.cqL,B.cqK,B.cqS,B.cqT,B.cr1,B.cr2,B.cr4])})()
 A.au(b.typeUniverse,JSON.parse('{"bns":{"V":[],"e":[]},"dhL":{"X":["bns"]},"cqv":{"o":[],"e":[]},"cqx":{"o":[],"e":[]},"cqB":{"o":[],"e":[]},"cqJ":{"o":[],"e":[]},"cqL":{"o":[],"e":[]},"cqK":{"o":[],"e":[]},"cqS":{"o":[],"e":[]},"cqT":{"o":[],"e":[]},"cr1":{"o":[],"e":[]},"cr2":{"o":[],"e":[]},"cr4":{"o":[],"e":[]}}'))
 var y=(function rtii(){var x=A.t
-return{T:x("z<ad<@>>"),p:x("z<e>"),u:x("z<B>"),U:x("z<bE?>"),O:x("aL<m>"),C:x("w<E<m,r2>>"),x:x("w<E<m,iZ>>"),J:x("w<y>"),P:x("aA<B>"),K:x("ka"),y:x("B"),z:x("@"),I:x("y?"),H:x("~")}})()};
-(a=>{a["1xniM3K2VK2GX+xwI1gsj1crRVA="]=a.current})($__dart_deferred_initializers__);
+return{T:x("z<ad<@>>"),p:x("z<e>"),u:x("z<B>"),U:x("z<bE?>"),O:x("aL<m>"),C:x("w<E<m,r3>>"),x:x("w<E<m,iZ>>"),J:x("w<y>"),P:x("aA<B>"),K:x("ka"),y:x("B"),z:x("@"),I:x("y?"),H:x("~")}})()};
+(a=>{a["t9dTu+NebdpkFmDyPkZ3I1TK8dQ="]=a.current})($__dart_deferred_initializers__);

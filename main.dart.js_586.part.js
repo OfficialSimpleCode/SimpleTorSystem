@@ -15,5 +15,5 @@ gV(d){return B.cBt(this.a)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(C.aik,B.ap)})();(function constants(){var y=a.makeConstList
 D.zy=y([A.AX,A.FS,A.FT,A.FU],B.t("z<a0e>"))
-D.adw=new B.A([A.LT,"simpleSwitchStatusAll",A.AX,"simpleSwitchStatusOpen",A.FS,"simpleSwitchStatusCompleted",A.FT,"simpleSwitchStatusCancelled",A.FU,"simpleSwitchStatusExpired"],B.t("A<a0e,m>"))})()};
-(a=>{a["Rn8XlqvV3b/EPUZHmWR6FRknHws="]=a.current})($__dart_deferred_initializers__);
+D.adw=new B.A([A.LU,"simpleSwitchStatusAll",A.AX,"simpleSwitchStatusOpen",A.FS,"simpleSwitchStatusCompleted",A.FT,"simpleSwitchStatusCancelled",A.FU,"simpleSwitchStatusExpired"],B.t("A<a0e,m>"))})()};
+(a=>{a["qzuMVSO7BTxfMzKFPMNS8dtxQvo="]=a.current})($__dart_deferred_initializers__);

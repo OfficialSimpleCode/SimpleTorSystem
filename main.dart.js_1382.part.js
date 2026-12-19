@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-ltj(){return new C.cll(null)},
+ltk(){return new C.cll(null)},
 cll:function cll(d){this.a=d},
 eUc:function eUc(d){this.a=d}}
 A=c[0]
@@ -8,7 +8,7 @@ B=c[2]
 C=a.updateHolder(c[235],C)
 C.cll.prototype={
 k(d){var x=null,w=$.aa?$.dg.p():x,v=$.aq.p(),u=A.u(A.d("guideFinish",x,x,!0),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,19,x,x,!1,""),t=$.aq.p(),s=A.u(A.d("guideFinishExplain",x,x,!0),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),r=$.aq.p(),q=A.ej(!1,x,!1,!0,x,!1,x,x,!0,!1,0.7,B.b3,!1,14,A.d("youCanFindTheGuidesInSetting",x,x,!0),x),p=$.aq.p(),o=A.q(d)
-return new A.n(w,x,A.aV(A.G(A.b([new A.n(x,10,x,x),new A.n(v*0.8,x,u,x),new A.n(x,3,x,x),new A.n(t*0.7,x,s,x),new A.n(x,15,x,x),new A.dO("assets/animations/finish_create_business.json.zip",r*0.55,x,B.aI,x,x),new A.n(x,40,x,x),q,A.a6(B.q,x,0.3,x,x,A.u(A.d("ok",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!0,!1,!1,1,x,!1,!1,!1,16,x,x,!1,""),B.o,o.ax.y,x,0,!1,x,x,x,x,x,!1,new C.eUc(d),x,new A.D(0,10,0,10),x,x,!1,!1,!1,p*0.4),new A.n(x,30,x,x)],y.a),B.e,x,B.d,B.j,x,B.f),x,x),x)}}
+return new A.n(w,x,A.aV(A.G(A.b([new A.n(x,10,x,x),new A.n(v*0.8,x,u,x),new A.n(x,3,x,x),new A.n(t*0.7,x,s,x),new A.n(x,15,x,x),new A.dN("assets/animations/finish_create_business.json.zip",r*0.55,x,B.aI,x,x),new A.n(x,40,x,x),q,A.a6(B.q,x,0.3,x,x,A.u(A.d("ok",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!0,!1,!1,1,x,!1,!1,!1,16,x,x,!1,""),B.o,o.ax.y,x,0,!1,x,x,x,x,x,!1,new C.eUc(d),x,new A.D(0,10,0,10),x,x,!1,!1,!1,p*0.4),new A.n(x,30,x,x)],y.a),B.e,x,B.d,B.j,x,B.f),x,x),x)}}
 var z=a.updateTypes([])
 C.eUc.prototype={
 $0(){A.R(this.a,!1).H(null)},
@@ -17,4 +17,4 @@ x(C.cll,A.o)
 x(C.eUc,A.aG)})()
 A.au(b.typeUniverse,JSON.parse('{"cll":{"o":[],"e":[]}}'))
 var y={a:A.t("z<e>")}};
-(a=>{a["epsv+7JUDgB5Gdma/nrxrTTXjnA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RN8aHzV4n1B7Ndll01kjffziCds="]=a.current})($__dart_deferred_initializers__);

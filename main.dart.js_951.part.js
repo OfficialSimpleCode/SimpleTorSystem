@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,B,D,A={hRi:function hRi(){},hRj:function hRj(d){this.a=d},hRp:function hRp(){},hRq:function hRq(d){this.a=d},hRh:function hRh(d,e){this.bmO$=d
-this.fqz$=e},hRk:function hRk(){},dBp:function dBp(){},dBq:function dBq(){},
-l1E(d){var x
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,B,D,A={hRj:function hRj(){},hRk:function hRk(d){this.a=d},hRq:function hRq(){},hRr:function hRr(d){this.a=d},hRi:function hRi(d,e){this.bmO$=d
+this.fqA$=e},hRl:function hRl(){},dBp:function dBp(){},dBq:function dBq(){},
+l1F(d){var x
 if(typeof d!="string"||d.length===0)return null
 x=B.eM(d)
 return x==null?null:x.kh()},
@@ -27,7 +27,7 @@ _.Q=o
 _.as=p},
 b3F:function b3F(d,e){this.a=d
 this.b=e},
-lLi(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=B.b([],y.Q),h=y.g.a(J.O(d,"sessions"))
+lLj(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=B.b([],y.Q),h=y.g.a(J.O(d,"sessions"))
 h=J.b8(h==null?D.bW:h)
 x=y.f
 while(h.C()){w=h.gY(h)
@@ -47,19 +47,19 @@ o=v.h(w,"city")
 o=J.an(o==null?"":o)
 n=v.h(w,"country")
 n=J.an(n==null?"":n)
-m=A.l1E(v.h(w,"created_at"))
-l=A.l1E(v.h(w,"last_active_at"))
+m=A.l1F(v.h(w,"created_at"))
+l=A.l1F(v.h(w,"last_active_at"))
 k=J.H(v.h(w,"is_current"),!0)
 j=v.h(w,"approved_from_device")
 j=J.an(j==null?"":j)
 v=v.h(w,"app_version")
-i.push(new A.u7(u,t,s,r,q,p,o,n,m,l,k,j,J.an(v==null?"":v)))}}return new A.hRl(i)},
-hRl:function hRl(d){this.a=d},
-hRm:function hRm(){},
+i.push(new A.u7(u,t,s,r,q,p,o,n,m,l,k,j,J.an(v==null?"":v)))}}return new A.hRm(i)},
+hRm:function hRm(d){this.a=d},
 hRn:function hRn(){},
 hRo:function hRo(){},
+hRp:function hRp(){},
 cZ4:function cZ4(d,e){this.bmP$=d
-this.fqA$=e},
+this.fqB$=e},
 dBr:function dBr(){},
 dBs:function dBs(){},
 esf:function esf(){var _=this
@@ -71,30 +71,30 @@ esk:function esk(d){this.a=d},
 esg:function esg(){},
 esj:function esj(){},
 ca_:function ca_(d){this.a=d},
-kyK(d){var x,w=d.c,v=w===C.bcA||w===C.bcB
+kyL(d){var x,w=d.c,v=w===C.bcA||w===C.bcB
 if(d.b===C.a24||!v)return C.a4T
 x=d.d.toLowerCase()
 if(!D.k.n(x,"ipad")){w=B.b6("\\btab\\b|tablet|galaxy tab",!0,!1,!1,!1)
 w=w.b.test(x)}else w=!0
-if(w)return C.OW
+if(w)return C.OX
 return C.a4S},
-m2c(d,e,f){var x=new B.aA(B.b([D.k.a2(d),D.k.a2(e)],y.s),new A.jBc(),y.U)
+m2d(d,e,f){var x=new B.aA(B.b([D.k.a2(d),D.k.a2(e)],y.s),new A.jBd(),y.U)
 if(!x.gam(0).C())return f.$1("connectionsUnknownBrowser")
 return x.bq(0," \xb7 ")},
-kyL(d,e){var x
-if(d.b===C.a24)return A.m2c(d.d,d.e,e)
+kyM(d,e){var x
+if(d.b===C.a24)return A.m2d(d.d,d.e,e)
 x=D.k.a2(d.d)
 if(x.length!==0)return x
 x=D.k.a2(d.e)
 if(x.length!==0)return x
-return e.$1(A.kyK(d)===C.OW?"connectionsUnknownTablet":"connectionsUnknownPhone")},
-l45(d,e){switch(d.a){case 0:return e.$1("connectionsMethodPhone")
+return e.$1(A.kyL(d)===C.OX?"connectionsUnknownTablet":"connectionsUnknownPhone")},
+l46(d,e){switch(d.a){case 0:return e.$1("connectionsMethodPhone")
 case 1:return e.$1("connectionsMethodGoogle")
 case 2:return e.$1("connectionsMethodApple")
 case 3:return e.$1("connectionsMethodQr")
 case 4:return e.$1("connectionsMethodEmail")
 case 5:return e.$1("connectionsMethodOther")}},
-l44(d,e,f){var x,w=e.bo(d).a,v=D.i.a1(w,6e7)
+l45(d,e,f){var x,w=e.bo(d).a,v=D.i.a1(w,6e7)
 if(v<1)return f.$1("connectionsJustNow")
 x=D.i.a1(w,36e8)
 if(x<1){w=f.$1("connectionsMinutesAgo")
@@ -108,32 +108,32 @@ w=D.i.m(w)
 return B.a1(v,"DAYS",w)},
 aFv:function aFv(d,e){this.a=d
 this.b=e},
-jBc:function jBc(){}},C,E
+jBd:function jBd(){}},C,E
 J=c[1]
 B=c[0]
 D=c[2]
 A=a.updateHolder(c[594],A)
 C=c[1262]
 E=c[883]
-A.hRi.prototype={}
-A.hRj.prototype={
+A.hRj.prototype={}
+A.hRk.prototype={
 awY(){var x=0,w=B.k(y.C),v,u=this,t,s
 var $async$awY=B.f(function(d,e){if(d===1)return B.h(e,w)
 for(;;)switch(x){case 0:t=A
 s=B
 x=3
-return B.c(u.a.b2N(u.gbK4()),$async$awY)
-case 3:v=t.lLi(s.bQ(e)).a
+return B.c(u.a.b2N(u.gbK5()),$async$awY)
+case 3:v=t.lLj(s.bQ(e)).a
 x=1
 break
 case 1:return B.i(v,w)}})
 return B.j($async$awY,w)},
-aZf(d){return this.fcL(d)},
-fcL(d){var x=0,w=B.k(y.a),v,u=this,t,s,r
+aZf(d){return this.fcM(d)},
+fcM(d){var x=0,w=B.k(y.a),v,u=this,t,s,r
 var $async$aZf=B.f(function(e,f){if(e===1)return B.h(f,w)
 for(;;)switch(x){case 0:r=B
 x=3
-return B.c(u.a.bub(B.r(["session_id",d],y.N,y.z)),$async$aZf)
+return B.c(u.a.buc(B.r(["session_id",d],y.N,y.z)),$async$aZf)
 case 3:t=r.bQ(f)
 s=J.a2(t)
 v=new A.b3F(J.H(s.h(t,"revoked"),!0),J.H(s.h(t,"instant"),!0))
@@ -147,19 +147,19 @@ for(;;)switch(x){case 0:s=B
 r=J
 q=B
 x=3
-return B.c(u.a.bua(B.r(["current_device_id",u.gbK4()],y.N,y.z)),$async$aZe)
-case 3:t=s.dN(r.O(q.bQ(e),"revoked_count"))
+return B.c(u.a.bub(B.r(["current_device_id",u.gbK5()],y.N,y.z)),$async$aZe)
+case 3:t=s.dO(r.O(q.bQ(e),"revoked_count"))
 t=t==null?null:D.m.S(t)
 v=t==null?0:t
 x=1
 break
 case 1:return B.i(v,w)}})
 return B.j($async$aZe,w)}}
-A.hRp.prototype={}
 A.hRq.prototype={}
-A.hRh.prototype={}
-A.hRk.prototype={
-gbK4(){var x=$.id().a
+A.hRr.prototype={}
+A.hRi.prototype={}
+A.hRl.prototype={
+gbK5(){var x=$.id().a
 x=x==null?null:x.d
 return x==null?"":x}}
 A.dBp.prototype={}
@@ -178,11 +178,11 @@ x=x==null?null:x.be().cY()
 return B.r(["session_id",w.a,"client",w.b.b,"platform",w.c.b,"device_name",w.d,"os",w.e,"method",w.f.b,"city",w.r,"country",w.w,"created_at",v,"last_active_at",x,"is_current",w.z,"approved_from_device",w.Q,"app_version",w.as],y.N,y.z)}}
 A.b3F.prototype={
 D(){return B.r(["revoked",this.a,"instant",this.b],y.N,y.z)}}
-A.hRl.prototype={
+A.hRm.prototype={
 D(){var x=this.a,w=B.a9(x).j("a4<1,E<m,@>>")
-x=B.N(new B.a4(x,new A.hRm(),w),w.j("at.E"))
+x=B.N(new B.a4(x,new A.hRn(),w),w.j("at.E"))
 return B.r(["sessions",x],y.N,y.z)}}
-A.hRn.prototype={
+A.hRo.prototype={
 b2N(d){return this.cKd(d)},
 cKd(d){var x=0,w=B.k(y.q),v,u=this
 var $async$b2N=B.f(function(e,f){if(e===1)return B.h(f,w)
@@ -191,23 +191,23 @@ x=1
 break
 case 1:return B.i(v,w)}})
 return B.j($async$b2N,w)},
-bub(d){return this.fcK(d)},
-fcK(d){var x=0,w=B.k(y.q),v,u=this
-var $async$bub=B.f(function(e,f){if(e===1)return B.h(f,w)
+buc(d){return this.fcL(d)},
+fcL(d){var x=0,w=B.k(y.q),v,u=this
+var $async$buc=B.f(function(e,f){if(e===1)return B.h(f,w)
 for(;;)switch(x){case 0:v=u.bmP$.fn(d,"/user/sessions/revoke")
 x=1
 break
 case 1:return B.i(v,w)}})
-return B.j($async$bub,w)},
-bua(d){return this.fcH(d)},
-fcH(d){var x=0,w=B.k(y.q),v,u=this
-var $async$bua=B.f(function(e,f){if(e===1)return B.h(f,w)
+return B.j($async$buc,w)},
+bub(d){return this.fcI(d)},
+fcI(d){var x=0,w=B.k(y.q),v,u=this
+var $async$bub=B.f(function(e,f){if(e===1)return B.h(f,w)
 for(;;)switch(x){case 0:v=u.bmP$.fn(d,"/user/sessions/revoke_all_others")
 x=1
 break
 case 1:return B.i(v,w)}})
-return B.j($async$bua,w)}}
-A.hRo.prototype={}
+return B.j($async$bub,w)}}
+A.hRp.prototype={}
 A.cZ4.prototype={}
 A.dBr.prototype={}
 A.dBs.prototype={}
@@ -243,7 +243,7 @@ return B.kK(!1,B.q(d).ax.y,!0,x,x,13,C.eyN,w,1,!0,x,D.cx,8,x,!1,x,11.5,!0,0.15,!
 A.aFv.prototype={
 O(){return"ConnectionDeviceKind."+this.b}}
 var z=a.updateTypes(["B(u7)","E<m,@>(u7)","Y(u7)","y(u7,u7)"])
-A.hRm.prototype={
+A.hRn.prototype={
 $1(d){return d.D()},
 $S:z+1}
 A.esh.prototype={
@@ -266,28 +266,28 @@ $S:z+0}
 A.esj.prototype={
 $1(d){return!d.z},
 $S:z+0}
-A.jBc.prototype={
+A.jBd.prototype={
 $1(d){return d.length!==0},
 $S:14};(function inheritance(){var x=a.mixin,w=a.inheritMany,v=a.inherit
-w(B.ap,[A.hRi,A.hRk,A.hRp,A.dBp,A.u7,A.b3F,A.hRl,A.hRn,A.hRo,A.dBr,A.esf])
-w(A.hRk,[A.hRj,A.hRq])
+w(B.ap,[A.hRj,A.hRl,A.hRq,A.dBp,A.u7,A.b3F,A.hRm,A.hRo,A.hRp,A.dBr,A.esf])
+w(A.hRl,[A.hRk,A.hRr])
 v(A.dBq,A.dBp)
-v(A.hRh,A.dBq)
+v(A.hRi,A.dBq)
 w(B.ho,[A.ato,A.cZ3,A.atp,A.aFv])
-w(B.aH,[A.hRm,A.esh,A.esk,A.esg,A.esj,A.jBc])
+w(B.aH,[A.hRn,A.esh,A.esk,A.esg,A.esj,A.jBd])
 v(A.dBs,A.dBr)
 v(A.cZ4,A.dBs)
 v(A.esi,B.bj)
 v(A.ca_,B.o)
-x(A.dBp,A.hRp)
-x(A.dBq,A.hRi)
-x(A.dBr,A.hRo)
-x(A.dBs,A.hRn)})()
+x(A.dBp,A.hRq)
+x(A.dBq,A.hRj)
+x(A.dBr,A.hRp)
+x(A.dBs,A.hRo)})()
 B.au(b.typeUniverse,JSON.parse('{"ca_":{"o":[],"e":[]}}'))
 var y=(function rtii(){var x=B.t
 return{s:x("z<m>"),Q:x("z<u7>"),C:x("Z<u7>"),f:x("E<@,@>"),q:x("a9b"),N:x("m"),h:x("u7"),a:x("b3F"),U:x("aA<m>"),z:x("@"),S:x("y"),g:x("Z<@>?")}})();(function constants(){var x=a.makeConstList
 C.a4S=new A.aFv(0,"phone")
-C.OW=new A.aFv(1,"tablet")
+C.OX=new A.aFv(1,"tablet")
 C.a4T=new A.aFv(2,"computer")
 C.aox=new A.ca_(null)
 C.diU=x([],y.Q)
@@ -309,10 +309,10 @@ C.bcz=new A.ato(5,"other")
 C.dPS=new B.ah(C.e1v,[C.exN,C.exO,C.exP,C.exQ,C.exR,C.bcz],B.t("ah<m,ato>"))
 C.cmL=new B.af(983571,"MaterialIcons",null,!1)
 C.cm5=new B.af(63553,"MaterialIcons",null,!1)
-C.aZ1=new B.A([C.a4S,E.azo,C.OW,C.cmL,C.a4T,C.cm5],B.t("A<aFv,af>"))
+C.aZ1=new B.A([C.a4S,E.azo,C.OX,C.cmL,C.a4T,C.cm5],B.t("A<aFv,af>"))
 C.exM=new A.cZ3(0,"app")
 C.a24=new A.cZ3(1,"web")
 C.eyN=new B.aL("connectionThisDeviceMark",B.t("aL<m>"))})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"n_x","kmb",()=>new A.hRh(new A.hRj(new A.cZ4(B.eo(),B.eo())),new A.hRq(new A.cZ4(B.eo(),B.eo()))))
-x($,"mRA","aoQ",()=>new A.esf())})()};
-(a=>{a["0i/ny7WNfcA+1y3rz/6iw5Sh0oA="]=a.current})($__dart_deferred_initializers__);
+x($,"n_y","kmc",()=>new A.hRi(new A.hRk(new A.cZ4(B.eo(),B.eo())),new A.hRr(new A.cZ4(B.eo(),B.eo()))))
+x($,"mRB","aoQ",()=>new A.esf())})()};
+(a=>{a["Jrkbd/u4LZKk5bjWGMC/4kais7U="]=a.current})($__dart_deferred_initializers__);

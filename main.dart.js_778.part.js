@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,D,E,C={
-los(d,e,f,g,h,i){return new C.c7z(e,d,g,f,i,h,null)},
+lot(d,e,f,g,h,i){return new C.c7z(e,d,g,f,i,h,null)},
 c7z:function c7z(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
@@ -14,7 +14,7 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-hyg:function hyg(d){this.a=d},
+hyh:function hyh(d){this.a=d},
 cAK:function cAK(d,e){this.c=d
 this.a=e},
 c7A:function c7A(d,e,f,g){var _=this
@@ -49,7 +49,7 @@ s.toString
 t=A.cb(v,v,v,v,v,v,v,v,v,s.c5(A.dB(A.q(d)).L(0.7),13),t)
 s=A.d("paymentsPolicy",v,v,!0)
 x=A.kt(v,-1,v)
-x.a5=new C.hyg(d)
+x.a5=new C.hyh(d)
 w=A.q(d).ok.z
 w.toString
 return A.ax(v,A.mm(v,v,v,B.bV,v,v,!0,v,A.cb(A.b([t,A.cb(v,v,v,v,v,x,v,v,v,w.c5(A.q(d).ax.y,13.5),s)],y.a),v,v,v,v,v,v,v,v,u,v),B.A,v,v,B.c0,B.b1),B.o,v,v,v,v,v,v,v,new A.D(15,0,15,0),v,v,v)}}
@@ -67,7 +67,7 @@ w=v.c.cp(0,!0)
 x=A.u(A.a1(x,"PRICE",w),B.A,!1,!1,u,!1,u,!1,u,!1,!0,!1,!1,1,u,!1,!1,!1,19,u,u,!1,"")
 return A.dT(A.a3(!0,B.q,u,u,B.G,u,new A.aX(B.q,u,u,new A.F(new A.D(0,7,0,7),A.G(A.b([x,v.d?new E.alj(u):new A.n(u,u,u,u)],y.e),B.e,u,B.d,B.j,u,B.f),u),u),t.ax.y,0,"",!1,u,u,u,B.d,!1,u,new A.D(20,0,20,0),!0,!0,u,u,u,u,!1,u,u,u,u,u),B.Q,u,new C.enk(d),0.5)}}
 var z=a.updateTypes([])
-C.hyg.prototype={
+C.hyh.prototype={
 $0(){return A.a0x(this.a,"https://simpletor.app/terms-of-use#business-owners",!1)},
 $S:0}
 C.enk.prototype={
@@ -75,7 +75,7 @@ $0(){A.R(this.a,!1).H(!0)
 return null},
 $S:0};(function inheritance(){var x=a.inheritMany
 x(A.o,[C.c7z,C.cTr,C.cAK,C.c7A])
-x(A.aG,[C.hyg,C.enk])})()
+x(A.aG,[C.hyh,C.enk])})()
 A.au(b.typeUniverse,JSON.parse('{"c7z":{"o":[],"e":[]},"cTr":{"o":[],"e":[]},"cAK":{"o":[],"e":[]},"c7A":{"o":[],"e":[]}}'))
 var y={a:A.t("z<hu>"),e:A.t("z<e>")}};
-(a=>{a["ve5HRaLp7uruirKj2dkF77JVXBM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["nFhBaA3v9xGlU2AU+N9o9w8QLDU="]=a.current})($__dart_deferred_initializers__);

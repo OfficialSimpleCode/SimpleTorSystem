@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-bZv(d,e){return B.mMF(d,e)},
-mMF(d,e){var x=0,w=A.k(y.a),v,u=2,t=[],s,r,q,p,o
+bZv(d,e){return B.mMG(d,e)},
+mMG(d,e){var x=0,w=A.k(y.a),v,u=2,t=[],s,r,q,p,o
 var $async$bZv=A.f(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:if(d.e==null){v=!1
 x=1
@@ -49,19 +49,19 @@ case 4:u=g
 t=A.d("logoUploadedSuccessfully",null,null,!0)
 r=J
 x=5
-return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,$.ds().auI(C.yg,s).Z(new B.jD1(u),y.a),t,null,null,!0,null,!1,!0,null,!0,C.P,!1).ag(),$async$b87)
+return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,$.ds().auI(C.yg,s).Z(new B.jD2(u),y.a),t,null,null,!0,null,!1,!0,null,!0,C.P,!1).ag(),$async$b87)
 case 5:v=r.H(g,!0)
 x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$b87,w)},
-jD1:function jD1(d){this.a=d}}
+jD2:function jD2(d){this.a=d}}
 J=c[1]
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[539],B)
 var z=a.updateTypes([])
-B.jD1.prototype={
+B.jD2.prototype={
 $1(d){return this.cAt(d)},
 cAt(d){var x=0,w=A.k(y.a),v,u=this,t,s,r
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,w)
@@ -78,6 +78,6 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$1,w)},
 $S:23};(function inheritance(){var x=a.inherit
-x(B.jD1,A.aH)})()
+x(B.jD2,A.aH)})()
 var y={a:A.t("B")}};
-(a=>{a["R+aR86whp5WqaM2cfsqz0Vbn140="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["tAAKtFj3Y0ivyxsiywCIRZ2IOoE="]=a.current})($__dart_deferred_initializers__);

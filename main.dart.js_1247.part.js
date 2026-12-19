@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,E,C={ayb:function ayb(d,e){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,E,C={ayc:function ayc(d,e){this.a=d
 this.b=e},
-lxd(d,e,f,g,h,i,j){return new C.aIc(d,h,i,j,e,g,f,null)},
+lxe(d,e,f,g,h,i,j){return new C.aIc(d,h,i,j,e,g,f,null)},
 fhB(d,e){var x=null
 return new A.F(B.qT,A.u(d,e?B.eG:x,!1,!1,x,!1,x,e,3,!1,!1,!0,!1,1,B.E,!1,!1,!1,12,x,x,!1,""),x)},
 aIc:function aIc(d,e,f,g,h,i,j,k){var _=this
@@ -25,7 +25,7 @@ dK1(d,e){var x=null,w=D.dJ9.h(0,d)
 w.toString
 return A.aB(new A.F(B.dt,A.u(e,x,!1,!1,x,!1,x,!1,x,!1,!0,!1,!1,1,B.E,!1,!1,!1,12,x,x,!1,""),x),w)},
 cu2:function cu2(d){this.a=d},
-hIw(d,e,f,g,h,i){return new C.cWP(e,h,f,d,i,null)},
+hIx(d,e,f,g,h,i){return new C.cWP(e,h,f,d,i,null)},
 cWP:function cWP(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
@@ -42,7 +42,7 @@ v=null
 x=1
 break}A.az("changeCustomerSheet")
 x=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,E.lom(e),1,!0).b5(),$async$bWF)
+return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,E.lon(e),1,!0).b5(),$async$bWF)
 case 4:v=g
 x=1
 break
@@ -53,7 +53,7 @@ B=c[2]
 E=c[281]
 C=a.updateHolder(c[573],C)
 D=c[1383]
-C.ayb.prototype={
+C.ayc.prototype={
 O(){return"InvoiceItemProperty."+this.b}}
 C.aIc.prototype={
 k(d){var x=this,w=null,v=x.r,u=v?15:0,t=y.e
@@ -90,14 +90,14 @@ w=A.u(v.d,B.eG,!1,!1,u,!1,u,!0,u,!1,x,!x,!1,1,u,!1,!1,!1,12,u,u,!1,"")
 if(v.r)return A.ax(u,w,B.o,u,u,new A.bi(A.q(d).ax.y,u,u,A.c5(6),u,u,u,B.af),u,u,u,u,B.oa,u,u,u)
 return w}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.ayb,A.ho)
+x(C.ayc,A.ho)
 w(A.o,[C.aIc,C.ar3,C.aId,C.cu1,C.cu2,C.cWP])})()
 A.au(b.typeUniverse,JSON.parse('{"aIc":{"o":[],"e":[]},"ar3":{"o":[],"e":[]},"aId":{"o":[],"e":[]},"cu1":{"o":[],"e":[]},"cu2":{"o":[],"e":[]},"cWP":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),f:A.t("~")};(function constants(){D.ce8=new A.m8(15,B.eA,B.b_,null)
-D.aAq=new C.ayb(0,"actions")
-D.aAr=new C.ayb(1,"info")
-D.aAs=new C.ayb(2,"pricePerItem")
-D.aAt=new C.ayb(3,"quantity")
-D.aAu=new C.ayb(4,"totalPrice")
-D.dJ9=new A.A([D.aAq,15,D.aAr,40,D.aAs,40,D.aAt,15,D.aAu,40],A.t("A<ayb,y>"))})()};
-(a=>{a["B/AUJjuMq061ZVafSkAgGepttsk="]=a.current})($__dart_deferred_initializers__);
+D.aAq=new C.ayc(0,"actions")
+D.aAr=new C.ayc(1,"info")
+D.aAs=new C.ayc(2,"pricePerItem")
+D.aAt=new C.ayc(3,"quantity")
+D.aAu=new C.ayc(4,"totalPrice")
+D.dJ9=new A.A([D.aAq,15,D.aAr,40,D.aAs,40,D.aAt,15,D.aAu,40],A.t("A<ayc,y>"))})()};
+(a=>{a["VaUlwE116HAbccOUQwHIea999XQ="]=a.current})($__dart_deferred_initializers__);

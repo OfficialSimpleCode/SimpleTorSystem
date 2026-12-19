@@ -1,21 +1,21 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,B={aE5:function aE5(d,e){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,B={aE6:function aE6(d,e){this.a=d
 this.b=e},
-jMf(d,e){return B.m5Z(d,e)},
-m5Z(d,e){var x=0,w=A.k(y.C),v,u,t
-var $async$jMf=A.f(function(f,g){if(f===1)return A.h(g,w)
+jMg(d,e){return B.m6_(d,e)},
+m6_(d,e){var x=0,w=A.k(y.C),v,u,t
+var $async$jMg=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:u={}
 t=y.N
 u.a=A.al(t)
 x=3
-return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,E.dJx(new B.jMg(),A.b([e.c],y.s),t).Z(new B.jMh(u),y.y),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$jMf)
+return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,E.dJx(new B.jMh(),A.b([e.c],y.s),t).Z(new B.jMi(u),y.y),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$jMg)
 case 3:v=u.a
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$jMf,w)},
-jMg:function jMg(){},
-jMh:function jMh(d){this.a=d},
+return A.j($async$jMg,w)},
+jMh:function jMh(){},
+jMi:function jMi(d){this.a=d},
 dTC:function dTC(d,e,f,g,h,i,j,k){var _=this
 _.a=d
 _.b=e
@@ -28,7 +28,7 @@ _.w=$
 _.x=!0
 _.y=!1
 _.z=k},
-llk(d,e,f,g){return new B.bby(g,e,d,f,null)},
+lll(d,e,f,g){return new B.bby(g,e,d,f,null)},
 bby:function bby(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
@@ -36,10 +36,10 @@ _.e=f
 _.f=g
 _.a=h},
 d57:function d57(){this.c=this.a=null},
+ie_:function ie_(d){this.a=d},
+idY:function idY(){},
+idX:function idX(d){this.a=d},
 idZ:function idZ(d){this.a=d},
-idX:function idX(){},
-idW:function idW(d){this.a=d},
-idY:function idY(d){this.a=d},
 c_Q:function c_Q(d){this.a=d},
 bbx:function bbx(d){this.a=d},
 c_N:function c_N(d){this.a=d},
@@ -59,10 +59,10 @@ B=a.updateHolder(c[216],B)
 D=c[947]
 F=c[640]
 G=c[643]
-B.aE5.prototype={
+B.aE6.prototype={
 O(){return"AddCustomerOption."+this.b}}
 B.dTC.prototype={
-bzF(d){var x,w=this.c,v=d.b
+bzG(d){var x,w=this.c,v=d.b
 w.sb4(0,v===""?d.a:v)
 x=d.c.split("-")
 if(x.length<2||x[1].length===0)return
@@ -94,25 +94,25 @@ x.f=new A.I(t,v,y.m)
 x.r=new A.I(s,v,y.a)
 x.z=new A.I(D.a35,v,y.Q)
 x.y=!1
-if(!u){x.bzF(w)
+if(!u){x.bzG(w)
 x.y=x.d.a!=null}},
-k(d){var x,w,v=null,u=$.aa?$.fb.p():v,t=A.dz(!1,v,v,v,v,new B.idW(d),new B.idX(),!0,!0,!0,!1,v,v),s=A.u(A.d("addingCustomer",v,v,!1),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,18,v,v,!1,""),r=this.a.e,q=r?30:0
-if(r){r=Math.max(370,Math.min(700,$.bg.p()*0.53))
+k(d){var x,w,v=null,u=$.aa?$.fb.p():v,t=A.dz(!1,v,v,v,v,new B.idX(d),new B.idY(),!0,!0,!0,!1,v,v),s=A.u(A.d("addingCustomer",v,v,!1),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,18,v,v,!1,""),r=this.a.e,q=r?30:0
+if(r){r=Math.max(370,Math.min(700,$.bf.p()*0.53))
 x=C.c.bj(D.aBi,$.ajJ().z.a)
-w=$.bg.p()
-w=new A.n(v,r,new F.bhN(A.r([A.d("regularAddCustomerOption",v,v,!1),new B.bbx(v),A.d("casualAddCustomerOption",v,v,!1),new B.c_Q(v)],y.N,y.l),x,new A.r8(v),new B.idY(this),!1,w*0.003).buf(d),v)
+w=$.bf.p()
+w=new A.n(v,r,new F.bhN(A.r([A.d("regularAddCustomerOption",v,v,!1),new B.bbx(v),A.d("casualAddCustomerOption",v,v,!1),new B.c_Q(v)],y.N,y.l),x,new A.r9(v),new B.idZ(this),!1,w*0.003).bug(d),v)
 r=w}else r=new B.bbx(v)
-return new A.n(u,v,A.bJ(C.b4,A.G(A.b([t,s,new A.n(v,q,v,v),r,new B.c_N(v),new A.n(v,30,v,v)],y.p),C.e,v,C.d,C.j,v,C.f),C.M,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,new B.idZ(d),v,v,v,v,v,v,v,!1,C.a8),v)}}
+return new A.n(u,v,A.bJ(C.b4,A.G(A.b([t,s,new A.n(v,q,v,v),r,new B.c_N(v),new A.n(v,30,v,v)],y.p),C.e,v,C.d,C.j,v,C.f),C.M,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,new B.ie_(d),v,v,v,v,v,v,v,!1,C.a8),v)}}
 B.c_Q.prototype={
 k(d){var x=null,w=$.ajJ().b,v=A.q(d).ax,u=v.CW
 v=u==null?v.y:u
 u=y.p
-return A.hc(x,A.dM(A.G(A.b([A.a3(!0,C.q,x,x,C.G,x,new A.F(new A.D(15,15,15,13),A.G(A.b([new B.bbw(x)],u),C.e,x,C.d,C.j,x,C.f),x),v,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x),new B.c_P(x),new A.n(x,30,x,x)],u),C.e,x,C.d,C.j,x,C.f),C.J,x,C.M,x,x,x,x,!1,C.S),w)}}
+return A.hc(x,A.dL(A.G(A.b([A.a3(!0,C.q,x,x,C.G,x,new A.F(new A.D(15,15,15,13),A.G(A.b([new B.bbw(x)],u),C.e,x,C.d,C.j,x,C.f),x),v,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x),new B.c_P(x),new A.n(x,30,x,x)],u),C.e,x,C.d,C.j,x,C.f),C.J,x,C.M,x,x,x,x,!1,C.S),w)}}
 B.bbx.prototype={
 k(d){var x=null,w=$.ajJ().a,v=A.q(d).ax,u=v.CW
 v=u==null?v.y:u
 u=y.p
-return A.hc(x,A.dM(A.G(A.b([new B.c_O(x),A.a3(!0,C.q,x,x,C.G,x,new A.F(new A.D(15,15,15,13),A.G(A.b([new B.bbw(x),new A.n(x,20,x,x),new A.n(x,5,x,x),new B.c_T(x)],u),C.e,x,C.d,C.j,x,C.f),x),v,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x),new A.n(x,28,x,x),new B.c_R(x),new A.n(x,30,x,x)],u),C.e,x,C.d,C.j,x,C.f),C.J,x,C.M,x,x,x,x,!1,C.S),w)}}
+return A.hc(x,A.dL(A.G(A.b([new B.c_O(x),A.a3(!0,C.q,x,x,C.G,x,new A.F(new A.D(15,15,15,13),A.G(A.b([new B.bbw(x),new A.n(x,20,x,x),new A.n(x,5,x,x),new B.c_T(x)],u),C.e,x,C.d,C.j,x,C.f),x),v,0,"",!1,x,x,x,C.d,!1,x,x,!0,!0,x,x,x,x,!1,x,x,x,x,x),new A.n(x,28,x,x),new B.c_R(x),new A.n(x,30,x,x)],u),C.e,x,C.d,C.j,x,C.f),C.J,x,C.M,x,x,x,x,!1,C.S),w)}}
 B.c_N.prototype={
 k(d){var x=null
 return A.eO(x,x,!0,0.7,!0,x,x,new B.dTA(this,d),x,x,x,x,A.d("addCustomer",x,x,!1))}}
@@ -140,24 +140,24 @@ u=A.q(d).ax
 t=u.cx
 return A.W(A.b([new A.dW(C.o_,new A.ak(C.lG,24,!1,1,!1,!1,!1,C.I,s),s,s,!0,s),new A.n(10,s,s,s),A.aB(A.amn(!1,s,!1,!1,v,w,s,A.c2(s,s,(t==null?u.z:t).dH(200),s,s,s,s,s,s,s,s,14,C.jo,s,s,s,s,!0,s,s,s,s,s,s,s,s),A.d("phoneNumber",s,s,!0),!1,s,!0,s,s,!0,s,!0,21,!1,!0,!0,s),1)],y.p),C.e,s,C.d,C.j,0,s,s,C.f)}}
 var z=a.updateTypes([])
-B.jMg.prototype={
+B.jMh.prototype={
 $1(d){return d.c},
 $S:409}
-B.jMh.prototype={
+B.jMi.prototype={
 $1(d){this.a.a=d
 return!0},
 $S:834}
-B.idZ.prototype={
+B.ie_.prototype={
 $0(){return A.cE(this.a)},
 $S:0}
-B.idX.prototype={
+B.idY.prototype={
 $0(){},
 $S:7}
-B.idW.prototype={
+B.idX.prototype={
 $0(){A.R(this.a,!1).H(null)
 return null},
 $S:0}
-B.idY.prototype={
+B.idZ.prototype={
 $1(d){$.ajJ().z.sl(0,D.aBi[d])},
 $S:48}
 B.dTA.prototype={
@@ -178,7 +178,7 @@ break
 case 5:r=o.w
 r===$&&A.a()
 x=6
-return A.c(B.jMf(u.b,r),$async$$0)
+return A.c(B.jMg(u.b,r),$async$$0)
 case 6:s=e
 case 4:r=!n&&s.n(0,o.d.a.gp9())
 q=n?"casualCustomer_"+new A.iL().k_():o.d.a.gp9()
@@ -200,24 +200,24 @@ return A.c(G.dMy(null,r.x,s,!0,q),$async$$0)
 case 3:t=e
 if(t instanceof A.cu){if(t.R8){A.R(s,!1).H(t)
 x=1
-break}r.bzF(t)
+break}r.bzG(t)
 r.r.sl(0,t)
 r.r.t()}case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:6};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.aE5,A.ho)
-w(A.aH,[B.jMg,B.jMh,B.idY])
+x(B.aE6,A.ho)
+w(A.aH,[B.jMh,B.jMi,B.idZ])
 x(B.dTC,A.ap)
 x(B.bby,A.V)
 x(B.d57,A.X)
-w(A.aG,[B.idZ,B.idX,B.idW,B.dTA,B.dTB])
+w(A.aG,[B.ie_,B.idY,B.idX,B.dTA,B.dTB])
 w(A.o,[B.c_Q,B.bbx,B.c_N,B.c_O,B.c_P,B.c_R,B.bbw,B.c_T])})()
 A.au(b.typeUniverse,JSON.parse('{"bby":{"V":[],"e":[]},"d57":{"X":["bby"]},"c_Q":{"o":[],"e":[]},"bbx":{"o":[],"e":[]},"c_N":{"o":[],"e":[]},"c_O":{"o":[],"e":[]},"c_P":{"o":[],"e":[]},"c_R":{"o":[],"e":[]},"bbw":{"o":[],"e":[]},"c_T":{"o":[],"e":[]}}'))
 var y=(function rtii(){var x=A.t
-return{s:x("z<m>"),p:x("z<e>"),w:x("aS<iE>"),P:x("b5"),C:x("b4<m>"),N:x("m"),Q:x("I<aE5>"),m:x("I<ry>"),a:x("I<cu?>"),g:x("I<tp?>"),l:x("e"),y:x("B"),H:x("~")}})();(function constants(){var x=a.makeConstList
-D.a35=new B.aE5(0,"regular")
-D.ajP=new B.aE5(1,"casual")
-D.aBi=x([D.a35,D.ajP],A.t("z<aE5>"))})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"mQk","ajJ",()=>{var w=null,v=A.t("iE")
-return new B.dTC(A.a8p(w,v),A.a8p(w,v),A.a0i(w),A.aZ(w,A.t("tp?")),A.a0i(w),A.aZ(C.ci,A.t("ry")),A.aZ(w,A.t("cu?")),A.aZ(D.a35,A.t("aE5")))})})()};
-(a=>{a["zG/xi1HWD2zQkkJim/6U1D/SLQQ="]=a.current})($__dart_deferred_initializers__);
+return{s:x("z<m>"),p:x("z<e>"),w:x("aS<iE>"),P:x("b5"),C:x("b4<m>"),N:x("m"),Q:x("I<aE6>"),m:x("I<ry>"),a:x("I<cu?>"),g:x("I<tp?>"),l:x("e"),y:x("B"),H:x("~")}})();(function constants(){var x=a.makeConstList
+D.a35=new B.aE6(0,"regular")
+D.ajP=new B.aE6(1,"casual")
+D.aBi=x([D.a35,D.ajP],A.t("z<aE6>"))})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"mQl","ajJ",()=>{var w=null,v=A.t("iE")
+return new B.dTC(A.a8p(w,v),A.a8p(w,v),A.a0i(w),A.aZ(w,A.t("tp?")),A.a0i(w),A.aZ(C.ci,A.t("ry")),A.aZ(w,A.t("cu?")),A.aZ(D.a35,A.t("aE6")))})})()};
+(a=>{a["oiX9+FgBoUwZ0Zwr+zr7zM1Xr9w="]=a.current})($__dart_deferred_initializers__);

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-lsI(){return new C.cjC(null)},
+lsJ(){return new C.cjC(null)},
 cjC:function cjC(d){this.a=d},
 ePC:function ePC(d){this.a=d}}
 A=c[0]
@@ -15,7 +15,7 @@ w=A.u(A.d("downloadTheApp",q,q,!0),q,!1,!1,q,!1,q,!1,q,!1,!1,!1,!1,1,q,!1,!1,!1,
 v=$.aq.p()
 u=A.u(A.d("downloadTheAppExplain",q,q,!0),B.A,!1,!1,q,!1,q,!1,q,!1,!1,!1,!1,0.7,q,!1,!1,!1,14,q,q,!1,"")
 t=$.aa?$.fb.p():$.aq.p()
-s=$.aa?$.bg.p()*0.36:q
+s=$.aa?$.bf.p()*0.36:q
 t=A.iW("assets/smartphone.webp",q,q,q,!1,B.bU,q,q,!1,s,q,q,t*0.7)
 s=$.aa?$.fb.p():$.aq.p()
 r=A.q(d)
@@ -34,4 +34,4 @@ x(C.cjC,A.o)
 x(C.ePC,A.aG)})()
 A.au(b.typeUniverse,JSON.parse('{"cjC":{"o":[],"e":[]}}'))
 var y={e:A.t("z<e>"),h:A.t("b5")}};
-(a=>{a["tiWH+xWbfA/PDuQ7qFKdNRKWo6s="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["uXZQeCc+DeP58E0gietj7RNY9nc="]=a.current})($__dart_deferred_initializers__);

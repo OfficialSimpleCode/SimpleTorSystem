@@ -9,7 +9,7 @@ case 5:x=u.H(h,!0)?3:4
 break
 case 3:A.az("simpleInvoiceClassificationPage")
 x=6
-return A.c(A.cq(new B.k3Q(e,D.loQ(d,f)),"settings/invoices/expenses/classifications/edit",y.d),$async$b9S)
+return A.c(A.cq(new B.k3R(e,D.loR(d,f)),"settings/invoices/expenses/classifications/edit",y.d),$async$b9S)
 case 6:v=h
 x=1
 break
@@ -19,7 +19,7 @@ x=1
 break
 case 1:return A.i(v,w)}})
 return A.j($async$b9S,w)},
-k3Q:function k3Q(d,e){this.a=d
+k3R:function k3R(d,e){this.a=d
 this.b=e}}
 J=c[1]
 A=c[0]
@@ -27,7 +27,7 @@ C=c[2]
 D=c[378]
 B=a.updateHolder(c[661],B)
 var z=a.updateTypes([])
-B.k3Q.prototype={
+B.k3R.prototype={
 $0(){var x=0,w=A.k(y.d),v,u=this,t,s
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:t=u.a
@@ -46,6 +46,6 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:536};(function inheritance(){var x=a.inherit
-x(B.k3Q,A.aG)})()
+x(B.k3R,A.aG)})()
 var y={d:A.t("B?")}};
-(a=>{a["CFQMztylXMHxcXVp6RhNc7V5uhc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["bnv9grU+KMF1ZAlL8UhZ3iEMz8g="]=a.current})($__dart_deferred_initializers__);

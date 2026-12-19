@@ -7,7 +7,7 @@ return A.c(A.aP(e,A.aO("paymentMethodsPage","")),$async$aQT)
 case 6:x=j===!0?3:5
 break
 case 3:x=7
-return A.c(A.cq(new B.k2N(e,d,h,f,g),"settings/payments/methods",y.b),$async$aQT)
+return A.c(A.cq(new B.k2O(e,d,h,f,g),"settings/payments/methods",y.b),$async$aQT)
 case 7:v=j
 x=1
 break
@@ -16,7 +16,7 @@ break
 case 5:new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,e,!1,null).v()
 case 4:case 1:return A.i(v,w)}})
 return A.j($async$aQT,w)},
-k2N:function k2N(d,e,f,g,h){var _=this
+k2O:function k2O(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -27,11 +27,11 @@ C=c[2]
 D=c[436]
 B=a.updateHolder(c[657],B)
 var z=a.updateTypes([])
-B.k2N.prototype={
+B.k2O.prototype={
 $0(){var x=this,w=$.b2().ax
 A.az("paymentMethodsPage")
-return A.fM(x.a,w,D.lBI(x.b,x.d,x.e,x.c))},
+return A.fM(x.a,w,D.lBJ(x.b,x.d,x.e,x.c))},
 $S:8};(function inheritance(){var x=a.inherit
-x(B.k2N,A.aG)})()
+x(B.k2O,A.aG)})()
 var y={b:A.t("@")}};
-(a=>{a["DuTzoYDtXJTdpaobCPRlHsuFd7E="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["aQFO8oRSkg72yNpblRQrA6CsDvk="]=a.current})($__dart_deferred_initializers__);
