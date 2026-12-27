@@ -1,114 +1,67 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,D,E,C={
-dO9(d,e,f,g){return C.mAr(d,e,f,g)},
-mAr(d,e,f,g){var x=0,w=A.k(y.e),v,u,t
-var $async$dO9=A.f(function(h,i){if(h===1)return A.h(i,w)
-for(;;)switch(x){case 0:t={}
-if(e.dx===B.cv&&!E.bUm(e)){new A.S(A.d("simpleInvoiceDocumentPdfOnCreationProcess",null,null,!0),B.r,B.t,B.u,d).v()
-v=!1
-x=1
-break}t.a=null
-u=A.d("theEmailSendedSuccessfully",null,null,!0)
-x=3
-return A.c(A.aM("assets/animations/success_animation.json.zip",d,!1,B.O,$.du().zV(e.b,f,g).Y(new C.k5b(t),y.e),u,null,null,!0,null,!1,!1,null,!1,B.P,!1).ag(),$async$dO9)
-case 3:if(i==null){v=!1
-x=1
-break}u=t.a
-if(u==null){v=!1
-x=1
-break}if(u.gaLn()){v=!0
-x=1
-break}if(d.e==null){v=!1
-x=1
-break}x=4
-return A.c(C.dL5(d,e,f,t.a.a),$async$dO9)
-case 4:v=!1
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$dO9,w)},
-k5b:function k5b(d){this.a=d},
-lyR(d){return new C.by4(d,null)},
-by4:function by4(d,e){this.c=d
-this.a=e},
-dsC:function dsC(d,e,f){var _=this
-_.d=d
-_.e=e
-_.f=f
-_.c=_.a=null},
-j0r:function j0r(d){this.a=d},
-j0q:function j0q(d,e){this.a=d
-this.b=e},
-dL5(d,e,f,g){var x=0,w=A.k(y.f),v
-var $async$dL5=A.f(function(h,i){if(h===1)return A.h(i,w)
-for(;;)switch(x){case 0:x=3
-return A.c(A.aP(d,A.aO("emailRetrySheet","")),$async$dL5)
-case 3:if(i!==!0){new A.S(A.d("thereIsProblem",null,null,!0),B.r,B.t,B.u,d).v()
-x=1
-break}A.ay("emailRetrySheet")
-x=4
-return A.c(A.bB(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,D.llt(e,f,g),1,!0).b3(),$async$dL5)
-case 4:v=i
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$dL5,w)}},F,G
-J=c[1]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
+lCu(d,e,f,g,h,i){return new C.cx5(e,f,d,i,h,g,null)},
+cx5:function cx5(d,e,f,g,h,i,j){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.r=h
+_.w=i
+_.a=j},
+frJ:function frJ(d){this.a=d}},D
 A=c[0]
 B=c[2]
-D=c[292]
-E=c[726]
-C=a.updateHolder(c[293],C)
-F=c[800]
-G=c[859]
-C.by4.prototype={
-S(){var x=$.a_()
-return new C.dsC(new A.bI(B.b4,x),new A.bI(B.b4,x),new A.J(A.al(y.g),x,y.a))}}
-C.dsC.prototype={
-a5(){this.a8()},
-k(d){var x=this,w=null,v=A.u(A.d("sendingOnMail",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,16,w,w,!1,""),u=F.afK(x.d,10,"emailsThatTheDocumentWillSendTo","emailsPickerExplainForDocument",x.f,w,!0),t=A.q(d).ax,s=t.CW
-t=s==null?t.y:s
-s=y.l
-return A.bH(B.b3,A.G(A.b([new A.n(w,10,w,w),v,u,new A.bh(new A.F(B.pe,A.G(A.b([new A.n(w,25,w,w),A.cY(!1,!1,t,w,!0,w,w,x.e,w,w,w,w,w,w,w,w,A.d("additionalEmailContentForRegular",w,w,!1),w,!0,w,w,w,3,!1,w,w,w,w,!1,w,w,!0,w,!1,w,!0,!0,!0,!0,!0,!1,w,w,w,B.aD,w,w,w,B.aE),new A.aW(B.az,w,w,new A.F(G.HY,A.u(A.d("additionalEmailContentForRegularExplain",w,w,!1),B.aQ,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,0.5,w,!1,!1,!1,12,w,w,!1,""),w),w)],s),B.e,w,B.d,B.j,w,B.f),w),!0,!0,w,B.d,w),new A.ZV(A.eY(w,B.QV,!0,!0,w,w,new C.j0q(x,d),w,w,w,w,A.d("sendEmail",w,w,!0)),w),new A.n(w,30,w,w)],s),B.e,w,B.d,B.j,w,B.f),B.M,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,new C.j0r(d),w,w,w,w,w,w,w,!1,B.a8)},
-it(d){return this.eU1(d)},
-eU1(d){var x=0,w=A.k(y.f),v,u=this,t,s,r,q
-var $async$it=A.f(function(e,f){if(e===1)return A.h(f,w)
-for(;;)switch(x){case 0:r=u.d
-q=B.l.a3(r.a.a)
-if(q.length!==0&&A.a_j(q)==null){t=u.f
-s=t.a
-if(!s.n(0,q)){if(s.gH(s)>=10){r=A.d("youCanOnlyHaveMailsInList",null,null,!0)
-t=B.i.m(10)
-new A.S(A.a1(r,"AMOUNT",t),B.r,B.bZ,B.u,d).v()
-x=1
-break}r.hu(0,B.dD)
-r=A.cC(s,y.g)
-r.B(0,q)
-t.sl(0,r)
-t.t()}}r=u.f
-if(J.c7(r.a)){new A.S(A.d("mustChooseAtLeastOneEmail",null,null,!0),B.r,B.fi,B.u,d).v()
-x=1
-break}x=3
-return A.c(C.dO9(d,u.a.c,u.e.a.a,J.ez(r.a)),$async$it)
-case 3:if(!f){x=1
-break}A.R(d,!1).I(null)
-case 1:return A.i(v,w)}})
-return A.j($async$it,w)}}
+C=a.updateHolder(c[254],C)
+D=c[962]
+C.cx5.prototype={
+k(d){var w,v,u,t,s=null,r=$.a8?$.di.p():s,q=$.x()
+if(A.m0(q.a)>=7){w=A.d("maxSubscriptionPossible",s,s,!0)
+v=$.pL().h(0,q.a.xr.gic())
+if(v==null)v=""
+w=A.u(A.a1(w,"SUBTYPE",v),s,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,1,s,!1,!1,!1,20,s,s,!1,"")
+v=$.aq.p()
+u=A.u(A.d("maxSubscriptionPossibleExplain",s,s,!0),B.A,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,0.7,s,!1,!1,!1,16,s,s,!1,"")
+t=D.dR0.h(0,q.a.xr.gic())
+if(t==null)t="assets/animations/golden_coin.json.zip"
+t=A.G(A.b([new A.n(s,5,s,s),w,new A.n(s,1,s,s),new A.n(v*0.7,s,u,s),new A.n(s,10,s,s),new A.dO(t,s,$.bf.p()*0.3,B.aJ,s,s),new A.n(s,30,s,s)],x.e),B.e,s,B.d,B.j,s,B.f)
+w=t}else w=this.fmb(d)
+return new A.n(r,s,w,s)},
+fmb(d){var w,v,u,t,s,r=this,q=null,p="purchaseSub",o=r.w,n=A.u(A.d(o?p:"upgardeSub",q,q,!0),q,!1,!1,q,!1,q,!1,q,!1,!1,!0,!1,1,q,!1,!1,!1,20,q,q,!1,""),m=$.aq.p(),l=r.e
+if(l==null){if(r.d)l="lowSubPassedLimit"
+else l=r.c?"lowSubTypeAction":"lowSubTypeFeature"
+l=A.d(l,q,q,!0)}l=A.u(l,B.A,!1,!1,q,!1,q,!1,q,!1,!1,!0,!1,0.7,q,!1,!1,!1,16,q,q,!1,"")
+w=$.bf.p()
+v=r.r
+if(v!=null){u=$.aq.p()
+t=A.d("needToBuSubOrHigher",q,q,!0)
+s=$.pL().h(0,v)
+if(s==null)s=""
+t=A.a1(t,"SUB",s)
+v=B.ds.h(0,v)
+v=7>(v==null?0:v)?" "+A.d("orMore",q,q,!0):""
+v=new A.n(u*0.7,q,A.u(A.a1(t,"ORHIGHER",v),B.A,!1,!1,q,!1,q,!1,q,!1,!1,!0,!1,0.7,q,!1,!1,!1,14,q,q,!1,""),q)}else v=new A.n(q,q,q,q)
+if(r.f){u=$.x().gbG()?1:0.6
+t=$.aq.p()
+s=A.q(d)
+u=A.a6(B.q,q,0.3,q,q,A.u(A.d(o?p:"upgradeTheSub",q,q,!0),q,!1,!1,q,!1,q,!1,q,!1,!0,!1,!1,1,q,!1,!1,!1,16,q,q,!1,""),B.o,s.ax.y,q,0,!1,q,q,q,q,new A.D(0,10,0,0),!1,new C.frJ(d),u,new A.D(0,10,0,10),q,q,!1,!1,!1,t*0.6)
+o=u}else o=new A.n(q,q,q,q)
+return A.G(A.b([new A.n(q,5,q,q),n,new A.n(q,1,q,q),new A.n(m*0.7,q,l,q),new A.n(q,10,q,q),new A.dO("assets/animations/createBusinessAnimation.json.zip",q,w*0.34,B.aJ,q,q),new A.n(q,30,q,q),v,o,new A.n(q,30,q,q)],x.e),B.e,q,B.d,B.j,q,B.f)}}
 var z=a.updateTypes([])
-C.k5b.prototype={
-$1(d){this.a.a=d
-return d.gaLn()},
-$S:835}
-C.j0r.prototype={
-$0(){return A.cE(this.a)},
-$S:0}
-C.j0q.prototype={
-$0(){return this.a.it(this.b)},
-$S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.k5b,A.aH)
-x(C.by4,A.V)
-x(C.dsC,A.X)
-w(A.aF,[C.j0r,C.j0q])})()
-A.at(b.typeUniverse,JSON.parse('{"by4":{"V":[],"e":[]},"dsC":{"X":["by4"]}}'))
-var y={l:A.t("A<e>"),g:A.t("m"),a:A.t("J<b5<m>>"),e:A.t("B"),f:A.t("~")}};
-(a=>{a["H2K2Bb60PaVQKL94PRgkZ7LVu5Q="]=a.current})($__dart_deferred_initializers__);
+C.frJ.prototype={
+$0(){var w=0,v=A.k(x.h),u=this,t,s
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,v)
+for(;;)switch(w){case 0:s=u.a
+A.R(s,!1).H(null)
+t=$.x().a
+w=2
+return A.c(A.afL(t.rx,t.ry,s,!1,!0,null,!0,null),$async$$0)
+case 2:return A.i(null,v)}})
+return A.j($async$$0,v)},
+$S:6};(function inheritance(){var w=a.inherit
+w(C.cx5,A.o)
+w(C.frJ,A.aH)})()
+A.av(b.typeUniverse,JSON.parse('{"cx5":{"o":[],"e":[]}}'))
+var y={c:"assets/animations/subscription_animation.json.zip"}
+var x={e:A.t("z<e>"),h:A.t("b4")};(function constants(){D.dR0=new A.A([B.hi,"assets/animations/golden_coin.json.zip",B.hu,"assets/animations/pro_business_animation.json.zip",B.nM,y.c,B.e3,y.c,B.h7,y.c],A.t("A<k0,m>"))})()};
+(a=>{a["gSmH9ofFYdg+yT7efut3mUFCO24="]=a.current})($__dart_deferred_initializers__);

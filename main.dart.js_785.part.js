@@ -1,30 +1,27 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C,D={
-aQP(d,e,f,g){var x=0,w=A.k(y.b),v
-var $async$aQP=A.f(function(h,i){if(h===1)return A.h(i,w)
-for(;;)switch(x){case 0:x=6
-return A.c(A.aP(e,A.aO("makeSureDialog","")),$async$aQP)
-case 6:x=i===!0?3:5
-break
-case 3:A.az("makeSureDialog")
-x=9
-return A.c(C.ajs(e,d,g),$async$aQP)
-case 9:x=i===!0?7:8
-break
-case 7:x=10
-return A.c(f.$0(),$async$aQP)
-case 10:v=i
-x=1
-break
-case 8:x=4
-break
-case 5:new A.S(A.d("thereIsProblem",null,null,!0),B.r,B.t,B.u,e,!1,null).v()
-case 4:case 1:return A.i(v,w)}})
-return A.j($async$aQP,w)}}
-A=c[0]
-B=c[2]
-C=c[783]
-D=a.updateHolder(c[737],D)
-var z=a.updateTypes([])
-var y={b:A.t("@")}};
-(a=>{a["x6h9W7BlXDTIa9iEuz+is2CWyHE="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var C,B={
+kCf(d){var x,w,v,u=C.b([],y.d)
+for(x=!d,w=0;w<9;++w){v=A.dlc[w]
+if(!x||v!==A.Mf)u.push(v)}return u},
+q_:function q_(d,e){this.a=d
+this.b=e}},A
+C=c[0]
+B=a.updateHolder(c[602],B)
+A=c[1270]
+B.q_.prototype={
+O(){return"SortOptions."+this.b}}
+var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
+x(B.q_,C.hq)})()
+var y={d:C.t("z<q_>")};(function constants(){var x=a.makeConstList
+A.vd=new B.q_(0,"name")
+A.a1L=new B.q_(1,"NewToRegular")
+A.ahN=new B.q_(2,"RegularToNew")
+A.ahO=new B.q_(3,"maxBookings")
+A.a1M=new B.q_(4,"minBookings")
+A.ahP=new B.q_(5,"lastBookingNewest")
+A.a1N=new B.q_(6,"lastBookingOldest")
+A.Mf=new B.q_(7,"freeFromPayment")
+A.a1O=new B.q_(8,"filesSize")
+A.dlc=x([A.vd,A.a1L,A.ahN,A.ahO,A.a1M,A.ahP,A.a1N,A.Mf,A.a1O],y.d)
+A.aZd=new C.A([A.vd,"name",A.a1L,"NewToRegular",A.ahN,"RegularToNew",A.ahO,"maxBookings",A.a1M,"minBookings",A.ahP,"lastBookingNewest",A.a1N,"lastBookingOldest",A.Mf,"freeFromPayment",A.a1O,"filesSize"],C.t("A<q_,m>"))})()};
+(a=>{a["hpJIyW3jgPbc2quoZGsKnpCHG9M="]=a.current})($__dart_deferred_initializers__);

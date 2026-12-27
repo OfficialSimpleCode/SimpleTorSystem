@@ -1,53 +1,83 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dQy(d,e,f){var x=0,w=A.k(y.f)
-var $async$dQy=A.f(function(g,h){if(g===1)return A.h(h,w)
-for(;;)switch(x){case 0:x=A.a3z(d.a.w)!=null?2:4
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
+aQB(d,e,f){return B.m7m(d,e,f)},
+m7m(d,e,f){var x=0,w=A.k(y.b),v,u=2,t=[],s,r,q,p,o,n,m,l
+var $async$aQB=A.f(function(g,h){if(g===1){t.push(h)
+x=u}for(;;)switch(x){case 0:m=$.x()
+if(m.a.rx===""){x=1
+break}u=4
+x=7
+return A.c(A.aN("assets/animations/success_animation.json.zip",d,!1,C.N,$.f1().zq($.at().a,!0).Y(new B.jHd(),y.e),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ah(),$async$aQB)
+case 7:s=B.m4p()
+x=s!=null?8:9
 break
-case 2:x=5
-return A.c(E.aQU(d,e,!0,null,f),$async$dQy)
-case 5:x=3
+case 8:x=10
+return A.c(A.aQg(m.a.ry,d,s),$async$aQB)
+case 10:v=!1
+x=1
 break
-case 4:x=6
-return A.c(A.v8(d.a.a,d,e,!0,!1,!1,!1,!1,new B.kh0(e,d,f),null,null,null),$async$dQy)
-case 6:case 3:return A.i(null,w)}})
-return A.j($async$dQy,w)},
-kh0:function kh0(d,e,f){this.a=d
-this.b=e
-this.c=f},
-lAC(d,e,f){return new B.cAA(f,e,d,null)},
-cAA:function cAA(d,e,f,g){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.a=g},
-fCo:function fCo(d,e){this.a=d
-this.b=e}},D,E
+case 9:x=11
+return A.c(B.jYL(d),$async$aQB)
+case 11:r=h
+if(!J.H(r,!0)){x=1
+break}p=A.R(d,!1)
+x=12
+return A.c(A.aN("assets/animations/delete_animation.json.zip",d,!1,C.N,$.ajZ().a7J(m.a.rx,e,f),A.d("businessDeleted",null,null,!0),null,p,!0,null,!1,!0,new B.jHe(),!0,C.P,!1).ah(),$async$aQB)
+case 12:q=h
+x=!J.H(q,!0)&&$.dp().f==="business_has_active_subscription"&&d.e!=null?13:14
+break
+case 13:p=m.a.ry
+o=$.dp().d
+x=15
+return A.c(A.aQg(p,d,J.H(o==null?null:J.O(o.b,"reason"),"paid_plan")?"cannotDeleteBusinessPaidPlan":"cannotDeleteBusinessActiveSubscription"),$async$aQB)
+case 15:case 14:v=q
+x=1
+break
+u=2
+x=6
+break
+case 4:u=3
+l=t.pop()
+x=6
+break
+case 3:x=2
+break
+case 6:case 1:return A.i(v,w)
+case 2:return A.h(t.at(-1),w)}})
+return A.j($async$aQB,w)},
+m4p(){var x,w,v=null,u=$.x().a,t=$.at().a.aG
+if(t==null)x=v
+else{t=J.O(t,u.ry)
+x=t==null?v:t.y}if(x!=null){t=u.rx
+w=u.Q
+t=!(x.cip(t,v)||x.eLy(t,w))}else t=!0
+if(t)return v
+return x.eKN(u.rx)?"cannotDeleteBusinessActiveSubscription":"cannotDeleteBusinessPaidPlan"},
+jYL(d){var x=0,w=A.k(y.h),v,u,t
+var $async$jYL=A.f(function(e,f){if(e===1)return A.h(f,w)
+for(;;)switch(x){case 0:u=$.a_()
+t=A.d("buisnessDeletion",null,null,!0)
+x=3
+return A.c(A.a_y(null,A.u(A.d("ensureDeleteBusiness",null,null,!0),C.A,!1,!1,null,!1,null,!1,null,!1,!1,!1,!1,1,null,!1,!1,!1,15,null,null,!1,""),d,new A.I(null,u,y.m),null,!1,!0,t,25,$.at().a.k1.r),$async$jYL)
+case 3:v=f
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$jYL,w)},
+jHd:function jHd(){},
+jHe:function jHe(){}}
+J=c[1]
 A=c[0]
 C=c[2]
-B=a.updateHolder(c[202],B)
-D=c[711]
-E=c[657]
-B.cAA.prototype={
-k(d){var x=null
-return A.aV(A.G(A.b([new A.n(x,10,x,x),new A.n($.aq.p()*0.8,x,A.u(A.d("needToFixThePaymentMethod",x,x,!1),C.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,19,x,x,!1,""),x),new A.n(x,10,x,x),new A.dN("assets/animations/attention.json.zip",$.aq.p()*0.2,x,C.aI,x,x),new A.n(x,20,x,x),new A.n($.aq.p()*0.8,x,A.u(A.d("needToFixThePaymentMethodExplain",x,x,!1),C.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),x),new A.a_4(A.eO(x,x,!0,0.7,!0,x,x,new B.fCo(this,d),x,x,x,x,A.d("fixPaymentMethod",x,x,!0)),x),new A.n(x,30,x,x)],y.e),C.e,x,C.d,C.j,x,C.f),x,x)}}
+B=a.updateHolder(c[276],B)
 var z=a.updateTypes([])
-B.kh0.prototype={
-$1(d){return D.auE(d,this.b,this.a,!1,!1,null,this.c)},
-$S:118}
-B.fCo.prototype={
-$0(){var x=0,w=A.k(y.f),v=this,u
-var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
-for(;;)switch(x){case 0:A.R(v.b,!1).H(null)
-u=v.a
-x=2
-return A.c(B.dQy(u.d,u.e,u.c),$async$$0)
-case 2:return A.i(null,w)}})
-return A.j($async$$0,w)},
-$S:2};(function inheritance(){var x=a.inherit
-x(B.kh0,A.aH)
-x(B.cAA,A.o)
-x(B.fCo,A.aG)})()
-A.au(b.typeUniverse,JSON.parse('{"cAA":{"o":[],"e":[]}}'))
-var y={e:A.t("z<e>"),f:A.t("~")}};
-(a=>{a["aXOZJezSrBW7tFE7awq+v6KgbSU="]=a.current})($__dart_deferred_initializers__);
+B.jHd.prototype={
+$1(d){return!0},
+$S:190}
+B.jHe.prototype={
+$0(){return $.dp().f!=="business_has_active_subscription"},
+$S:5};(function inheritance(){var x=a.inherit
+x(B.jHd,A.aI)
+x(B.jHe,A.aH)})()
+var y={m:A.t("I<ty?>"),e:A.t("B"),b:A.t("@"),h:A.t("B?")}};
+(a=>{a["XusvWuNkW8rdJpWa8zxdkJSTqT4="]=a.current})($__dart_deferred_initializers__);

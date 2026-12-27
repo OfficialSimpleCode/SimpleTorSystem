@@ -1,59 +1,106 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-lec(){return new C.c_Y(null)},
-c_Y:function c_Y(d){this.a=d},
-dUW:function dUW(d,e,f){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,D,B={
+lOR(){return new B.bFq(null)},
+bFq:function bFq(d){this.a=d},
+bS4:function bS4(d){this.d=d
+this.c=this.a=null},
+jjz:function jjz(d){this.a=d},
+jjA:function jjA(d,e,f){this.a=d
 this.b=e
 this.c=f},
-dUX:function dUX(d,e,f){this.a=d
-this.b=e
-this.c=f},
-dUY:function dUY(d,e,f){this.a=d
-this.b=e
-this.c=f}},D
+jjy:function jjy(d,e){this.a=d
+this.b=e},
+jjC:function jjC(d,e){this.a=d
+this.b=e},
+jjB:function jjB(d){this.a=d}},E,G,H,F,C
 A=c[0]
-B=c[2]
-C=a.updateHolder(c[407],C)
-D=c[1215]
-C.c_Y.prototype={
-k(d){var x,w=null,v=y.e,u=A.b([],v)
-B.c.A(D.dkD,new C.dUW(this,u,d))
-x=$.aa?$.fa.p():w
-return new A.n(x,w,new A.F(B.tU,A.G(A.b([new A.n(w,10,w,w),A.u(A.d("slotsLimitationType",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,16,w,w,!1,""),new A.n($.aq.p()*0.7,w,A.u(A.d("slotsLimitationTypeSubTitle",w,w,!0),B.A,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,0.7,w,!1,!1,!1,14,w,w,!1,""),w),A.G(u,B.e,w,B.d,B.j,w,B.f),new A.n(w,30,w,w)],v),B.e,w,B.d,B.j,w,B.f),w),w)},
-L0(d,e){var x,w,v,u,t=null,s=B.ZJ.h(0,e)
-s.toString
-s=A.d(s+"Explain",t,t,!0)
-x=A.hF(A.q(d))
-w=this.Vj(e)
-v=B.ZJ.h(0,e)
-v.toString
-u=$.aI()
-return A.a3(!0,B.q,t,t,B.G,t,new A.by(A.ab(!1,t,!1,!1,!1,!1,B.C,t,!0,!1,w,10,!0,t,!0,!0,t,t,t,v+"Limitation",!1,!1,!1,!0,!1,t,t,t,new C.dUX(this,d,e),!1,!1,t,!0,!1,t,t,!0,t,t,t,t,t,!0,!0,t,A.fq(t,!1,t,t,t,!1,t,t,new C.dUY(this,d,e),t,t,new A.eQ(0,B.ab),t,t,!1,e===$.x().b.h(0,u.b.a).y.w,B.nC),t,t,!0,t,0.3,t),t,!1,t),x,0,s,!1,t,t,t,B.d,!1,t,t,!0,!0,t,t,t,t,!1,t,t,t,t,t)},
-Vj(d){switch(d.a){case 0:return D.cmi
-case 1:return D.cmV}},
-d8(d,e){return this.eUO(d,e)},
-eUO(d,e){var x=0,w=A.k(y.f)
-var $async$d8=A.f(function(f,g){if(f===1)return A.h(g,w)
-for(;;)switch(x){case 0:A.a_K()
-A.R(d,!1).I(e)
-return A.i(null,w)}})
-return A.j($async$d8,w)}}
-var z=a.updateTypes([])
-C.dUW.prototype={
-$1(d){this.b.push(this.a.L0(this.c,d))},
-$S:3649}
-C.dUX.prototype={
-$0(){return this.a.d8(this.b,this.c)},
-$S:0}
-C.dUY.prototype={
-$1(d){return this.a.d8(this.b,this.c)},
-$S:21};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.c_Y,A.o)
-w(A.aH,[C.dUW,C.dUY])
-x(C.dUX,A.aF)})()
-A.at(b.typeUniverse,JSON.parse('{"c_Y":{"o":[],"e":[]}}'))
-var y={e:A.t("A<e>"),f:A.t("~")};(function constants(){var x=a.makeConstList
-D.cmi=new A.af(983615,"MaterialIcons",null,!1)
-D.cmV=new A.af(985139,"MaterialIcons",null,!1)
-D.dkD=x([B.qg,B.MH],A.t("A<ajH>"))})()};
-(a=>{a["mwVfKFnVMxeMDdjcS2dJIaA+SLM="]=a.current})($__dart_deferred_initializers__);
+D=c[2]
+B=a.updateHolder(c[94],B)
+E=c[1256]
+G=c[778]
+H=c[793]
+F=c[566]
+C=c[1197]
+B.bFq.prototype={
+P(){return new B.bS4(new A.I(!1,$.a_(),y.f))}}
+B.bS4.prototype={
+k(d){var x,w,v,u,t=this,s=null,r=$.ZL(),q=r.ax,p=$.a_()
+r.CW=new A.I(new A.uN(q),p,y.O)
+t.iC(q).Y(new B.jjz(t),y.P)
+x=new A.I(C.Dj,p,y._)
+q=A.b([],y.F)
+w=Math.max(30,Math.min($.l6,47))
+v=t.vd(d)
+u=A.u(A.d("paymentRequests",s,s,!0),s,!1,!1,s,!1,s,!1,s,!1,!1,!1,!1,1,s,!1,!1,!1,16,s,s,!1,"")
+return A.bX(A.cD(A.b([A.l7(s,s,D.cr,A.d("userPaymentsRequestsInfo",s,s,!0))],y.p),s,v,s,73+w*0.8,!1,s,!0,u,!0),s,new A.w(x,new B.jjA(t,new A.d4(0,!0,s,s,s,q,p),x),s,s,y.E),t.d,!1,s,23,!1,!1,s,!0,!1,s,!0)},
+a12(d){return new A.ks(new B.jjC(this,d),80,null)},
+Jr(d,e,f){if(e instanceof A.j3)switch(f.a){case C.Dj:return!0
+case C.axp:return e.y
+case C.axq:return!e.y
+case E.chk:return e.ch
+case E.chl:return!e.ch}return!0},
+iC(d){return this.eYQ(d)},
+eYQ(d){var x=0,w=A.k(y.K),v
+var $async$iC=A.f(function(e,f){if(e===1)return A.h(f,w)
+for(;;)switch(x){case 0:$.ZL().ax=d
+x=3
+return A.c($.aag().acE(d,$.at().a),$async$iC)
+case 3:v=f
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$iC,w)},
+vd(d){var x,w=null,v=$.at().a.id,u=$.ZL(),t=u.ay
+if(t===$)t=u.ay=new A.I(u.ax,$.a_(),y.C)
+x=u.CW
+x===$&&A.a()
+return new A.qj(H.ayS(this.d,!0,new B.jjB(this),x,v,this.gxN(),w,w,w,t),new A.aM(1/0,40),w)}}
+var z=a.updateTypes(["ad<ia>(d9)","Zu(v,a6v,e?)"])
+B.jjz.prototype={
+$1(d){var x=$.ZL(),w=x.CW
+w===$&&A.a()
+w.sl(0,d)
+x.CW.t()},
+$S:289}
+B.jjA.prototype={
+$3(d,e,f){var x,w,v,u,t=null,s=this.b,r=A.lZ(!1,t,t,t,t,0,t,!1,t,t,!1,t,!1,t,0),q=this.a,p=$.ZL(),o=p.CW
+o===$&&A.a()
+x=q.a12(o)
+e=p.at
+if(e===$)e=p.at=new A.I(p.a,$.a_(),y.l)
+w=this.c
+v=w.a
+u=A.d("noPaymentRequests",t,t,!0)
+return A.nc(A.iZ(0,t,t,s,D.M,t,t,new A.lP(D.dL,new A.kr(t)),t,!1,t,t,D.S,t,!1,A.b([r,x,G.aZP(0,A.d("noPaymentRequestUser",t,t,!0),u,new B.jjy(q,w),v!==C.Dj,!0,o,t,e,s,new A.a3O(p.ax))],y.p)),!0,60,s)},
+$S:z+1}
+B.jjy.prototype={
+$1(d){return this.a.Jr(0,d,this.b)},
+$S:189}
+B.jjC.prototype={
+$0(){var x=0,w=A.k(y.H),v,u=this,t,s,r
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:t=$.aag()
+s=$.at().a
+x=3
+return A.c(t.atz($.ZL().y,s),$async$$0)
+case 3:r=e
+if(r==null){x=1
+break}s=u.b
+s.sl(0,r)
+s.t()
+case 1:return A.i(v,w)}})
+return A.j($async$$0,w)},
+$S:2}
+B.jjB.prototype={
+$0(){return $.ZL().e},
+$S:200};(function installTearOffs(){var x=a._instance_1u
+x(B.bS4.prototype,"gxN","iC",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.bFq,A.U)
+x(B.bS4,A.W)
+w(A.aI,[B.jjz,B.jjA,B.jjy])
+w(A.aH,[B.jjC,B.jjB])})()
+A.av(b.typeUniverse,JSON.parse('{"bFq":{"U":[],"e":[]},"bS4":{"W":["bFq"]}}'))
+var y=(function rtii(){var x=A.t
+return{F:x("z<fm>"),p:x("z<e>"),K:x("ia"),P:x("b4"),E:x("w<a6v>"),C:x("I<d9>"),_:x("I<a6v>"),O:x("I<ia>"),l:x("I<lX>"),f:x("I<B>"),H:x("~")}})();(function constants(){E.chk=new F.a6v(3,"declined")
+E.chl=new F.a6v(4,"notDeclined")})()};
+(a=>{a["DnrnW860ySBDeq4Ceu5PX1GS9YU="]=a.current})($__dart_deferred_initializers__);

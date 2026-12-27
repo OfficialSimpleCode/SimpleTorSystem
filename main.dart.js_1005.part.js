@@ -1,10 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-m_7(d){var y,x=null
-if(d==null)y=A.d("apiTokenNeverExpires",x,x,!0)
-else{y=A.d("apiTokenExpiresInDays",x,x,!0)
-y=A.a1(y,"{days}",A.T(d))}return y}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=a.updateHolder(c[595],B)
-var z=a.updateTypes([])};
-(a=>{a["QBVAM+QMGkNbiHuxyxwfDbsZLMY="]=a.current})($__dart_deferred_initializers__);
+B=c[1060]
+var z=a.updateTypes([]);(function constants(){B.av7=new A.D(15,18,15,18)})()};
+(a=>{a["yra6Z+93huaAe8sn7O5FE/kJPEw="]=a.current})($__dart_deferred_initializers__);

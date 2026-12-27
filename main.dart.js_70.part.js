@@ -1,0 +1,25 @@
+((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
+lEf(){return new B.cBT(null)},
+cBT:function cBT(d){this.a=d},
+fEZ:function fEZ(d){this.a=d},
+fF_:function fF_(d){this.a=d}}
+A=c[0]
+C=c[2]
+B=a.updateHolder(c[233],B)
+B.cBT.prototype={
+k(d){var x=null,w=$.a8?$.fd.p():x,v=$.aq.p(),u=A.u(A.d("youSignedAsWorker",x,x,!0),C.A,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,1,x,!1,!1,!1,19,x,x,!1,""),t=$.aq.p(),s=A.u(A.d("youSignedAsWorkerExplain",x,x,!0),C.A,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),r=$.aq.p(),q=$.aq.p(),p=A.q(d)
+return new A.n(w,x,A.aT(A.G(A.b([new A.n(x,10,x,x),new A.n(v*0.8,x,u,x),new A.n(x,8,x,x),new A.n(t*0.7,x,s,x),new A.n(x,15,x,x),new A.dO("assets/animations/new_worker.json.zip",r*0.65,x,C.aJ,x,x),new A.n(x,40,x,x),A.a6(C.q,x,0.3,x,x,A.u(A.d("continueToGuide",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!0,!1,!1,1,x,!1,!1,!1,16,x,x,!1,""),C.o,p.ax.y,x,0,!1,x,x,x,x,x,!1,new B.fEZ(d),x,new A.D(0,10,0,10),x,x,!1,!1,!1,q*0.4),new A.n(x,8,x,x),A.dU(A.u(A.d("skipTheGuide",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,1,x,!1,!1,!1,14,x,x,!1,""),C.Q,x,new B.fF_(d),0.3),new A.n(x,30,x,x)],y.a),C.e,x,C.d,C.j,x,C.f),x,x),x)}}
+var z=a.updateTypes([])
+B.fEZ.prototype={
+$0(){A.R(this.a,!1).H(null)
+$.bV().ae3()},
+$S:7}
+B.fF_.prototype={
+$0(){A.R(this.a,!1).H(null)},
+$S:7};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.cBT,A.o)
+w(A.aH,[B.fEZ,B.fF_])})()
+A.av(b.typeUniverse,JSON.parse('{"cBT":{"o":[],"e":[]}}'))
+var y={a:A.t("z<e>")}};
+(a=>{a["W1yqhG+bQX8j+7Mq1pIvp8AiyWE="]=a.current})($__dart_deferred_initializers__);

@@ -1,36 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,D,A={
-lpB(d,e,f,g,h){return new A.caa(e,g,f,h,d,null)},
-caa:function caa(d,e,f,g,h,i){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.f=g
-_.r=h
-_.a=i},
-esV:function esV(d){this.a=d},
-esW:function esW(d){this.a=d}},E
-B=c[0]
-C=c[2]
-D=c[731]
-A=a.updateHolder(c[224],A)
-E=c[948]
-A.caa.prototype={
-k(d){var x,w=this,v=null,u=w.r,t=B.d("contact",v,v,!1),s=w.f
-if(s==null)s=B.d("contactBusinessOwner",v,v,!1)
-x=B.b([],y.a)
-if(w.d)x.push(new D.ajY(C.h6,B.d("sendMessage",v,v,!0),new A.esV(w),v,u,v))
-if(w.e)x.push(new D.ajY(C.a9g,B.d("call",v,v,!1),new A.esW(w),v,u,v))
-return D.c_p(E.a4F,u,C.aza,x,s,t)}}
-var z=a.updateTypes([])
-A.esV.prototype={
-$0(){return $.kW().a_B(this.a.c)},
-$S:0}
-A.esW.prototype={
-$0(){return $.kW().xA(this.a.c)},
-$S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.caa,B.o)
-w(B.aG,[A.esV,A.esW])})()
-B.au(b.typeUniverse,JSON.parse('{"caa":{"o":[],"e":[]}}'))
-var y={a:B.t("z<e>")}};
-(a=>{a["C/MNOGtiQft6Lqzyjgmng25sfL4="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
+A=c[0]
+B=c[881]
+var z=a.updateTypes([]);(function constants(){B.IC=new A.D(20,4,20,4)})()};
+(a=>{a["oYwD+1SxqjlmxlHSn4EpK+vUUdI="]=a.current})($__dart_deferred_initializers__);

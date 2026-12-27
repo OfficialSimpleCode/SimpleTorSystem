@@ -1,67 +1,51 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={bqV:function bqV(d,e,f,g,h,i){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.f=g
-_.r=h
-_.a=i},cym:function cym(d,e,f,g){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.a=g},cyz:function cyz(d,e,f){this.c=d
-this.d=e
-this.a=f},fuC:function fuC(d){this.a=d},cys:function cys(d,e,f,g){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.a=g},
-m9J(d){var x=null,w=d.length
-if(w>C.c.gad(E.JG))return A.d("toLong",x,x,!0)
-if(w<10)return A.d("toShort",x,x,!0)
-return x},
-m9L(d){var x,w=null,v=d.length
-if(v>11)return A.d("toLong",w,w,!0)
-if(C.k.n(d," "))return A.d("cantWriteSpaces",w,w,!0)
-x=A.b6("^[A-Za-z\\s]+$",!0,!1,!1,!1)
-if(!x.b.test(d))return A.d("canContainOnlyEnglishChars",w,w,!0)
-if(v<3)return A.d("toShort",w,w,!0)
-return w}},D,E
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
+lpg(d){return new B.c1N(d,null)},
+c1N:function c1N(d,e){this.c=d
+this.a=e},
+dXS:function dXS(d){this.a=d},
+dXT:function dXT(){},
+dXU:function dXU(d,e){this.a=d
+this.b=e}}
 A=c[0]
 C=c[2]
-B=a.updateHolder(c[614],B)
-D=c[1388]
-E=c[1324]
-B.bqV.prototype={
-k(d){var x=this,w=null,v=x.f
-return A.a3(!0,C.q,w,w,C.G,w,new A.F(D.c6q,A.G(A.b([new A.aX(C.az,w,w,A.u(A.d("senderNameExplain",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,14,w,w,!1,""),w),new A.n(w,5,w,w),new B.cys(v,x.d,!1,w),new A.n(w,10,w,w),new A.aX(C.az,w,w,A.u(A.d("messageContent",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,14,w,w,!1,""),w),new A.n(w,5,w,w),new B.cym(v,x.c,!1,w),new A.n(w,15,w,w),new B.cyz(x.e,!1,w),new A.n(w,10,w,w)],y.e),C.e,w,C.d,C.j,w,C.f),w),w,0,"",!1,w,w,w,C.d,!1,w,w,!0,!0,w,w,w,w,!1,w,w,w,w,w)}}
-B.cym.prototype={
-k(d){var x,w,v,u,t=null,s=this.c
-if(!s){x=$.hP()
-w=x.w
-w===$&&A.a()
-w=w.a.a===""&&!x.y}else w=!1
-v=A.d("messageExample",t,t,!1)
-u=C.c.gad(E.JG)
-return A.d_(!1,w,t,A.dB(A.q(d)).L(0.7),!0,t,t,this.d,t,t,t,t,v,t,B.mNE(),t,t,t,!0,t,u,12,4,!1,t,t,t,t,!0,t,t,!1,t,s,t,!0,!0,!0,!0,!0,!1,t,t,t,C.aD,t,t,t,C.dA)}}
-B.cyz.prototype={
-k(d){return new A.w(this.c,new B.fuC(this),null,null,y.h)}}
-B.cys.prototype={
-k(d){var x=null
-return A.d_(!1,!1,x,A.dB(A.q(d)).L(0.7),!0,x,x,this.d,x,x,x,x,"SimpleTor",x,B.mNF(),x,x,x,!1,x,11,x,x,!1,x,x,x,x,!0,x,x,!1,x,this.c,x,!0,!0,!0,!0,!0,!1,x,x,x,C.aD,x,x,x,C.li)}}
-var z=a.updateTypes(["m?(m?)"])
-B.fuC.prototype={
-$3(d,e,f){var x,w,v=null,u=A.q(d).ax,t=u.CW
-u=t==null?u.y:t
-t=A.d("maxLengthMessageCampaign",v,v,!0)
-x=A.d(e===1?"maxLengthOneMessageCampaignExplain":"maxLengthMessageCampaignExplain",v,v,!1)
-w=C.i.m(e)
-return A.a6(v,v,0.3,v,v,A.b3(!1,!1,!1,C.d,C.e,v,!0,!1,!1,!1,v,v,8,!1,!0,!0,!1,!0,v,!1,new A.D(15,10,15,10),v,5,v,v,!1,A.a1(x,"COUNTER",w),!1,v,v,v,13,A.u(C.i.m(e),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,13,v,v,!1,""),v,v,t,15,v,0,v),C.o,u,v,0,!1,v,v,v,v,v,!1,v,v,v,v,v,!1,!1,!1,v)},
-$S:298};(function installTearOffs(){var x=a._static_1
-x(B,"mNE","m9J",0)
-x(B,"mNF","m9L",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.o,[B.bqV,B.cym,B.cyz,B.cys])
-w(B.fuC,A.aH)})()
-A.au(b.typeUniverse,JSON.parse('{"bqV":{"o":[],"e":[]},"cym":{"o":[],"e":[]},"cyz":{"o":[],"e":[]},"cys":{"o":[],"e":[]}}'))
-var y={e:A.t("z<e>"),h:A.t("w<y>")};(function constants(){D.c6q=new A.D(20,20,20,8)})()};
-(a=>{a["JSt+qN5bcB4xalOcTIiWwaL49yI="]=a.current})($__dart_deferred_initializers__);
+B=a.updateHolder(c[403],B)
+B.c1N.prototype={
+k(d){var x=null,w=A.dC(!1,x,x,x,x,new B.dXS(d),new B.dXT(),!0,!0,!0,!1,x,x),v=A.u(A.d("crewMemberInvited",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,1,x,!1,!1,!1,18,x,x,!1,""),u=$.aq.p(),t=A.d("crewMemberInvitedExplain",x,x,!0),s=A.tF(this.c.b)
+return A.G(A.b([w,new A.n(x,15,x,x),v,new A.n(u*0.7,x,A.u(A.a1(t,"PHONE_NUMBER",s),C.A,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,1,x,!1,!1,!1,14,x,x,!0,""),x),new A.n(x,15,x,x),A.eJ(x,x,!0,0.7,!0,x,!0,x,new B.dXU(this,d),x,x,x,x,A.d("shareInviteLink",x,x,!0)),new A.n(x,30,x,x)],y.e),C.e,x,C.d,C.j,x,C.f)}}
+var z=a.updateTypes([])
+B.dXS.prototype={
+$0(){A.R(this.a,!1).H(null)
+return null},
+$S:0}
+B.dXT.prototype={
+$0(){},
+$S:7}
+B.dXU.prototype={
+$0(){var x=0,w=A.k(y.f),v=this,u,t,s,r,q,p,o,n
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:q=y.h.a(v.b.gb4())
+p=$.aph()
+o=A.d("shareBusinessCrewMemberLink",null,null,!0)
+n=A.tF(v.a.c.b)
+o=A.a1(o,"PHONE_NUMBER",n)
+u=$.x()
+n=u.a.k3
+o=A.a1(o,"BUSINESS_NAME",n)
+n=u.a
+t=n.ay
+n=t==null?n.rx:t
+n=A.a1("https://simpletor.app/business/BUSINESS_URL/add-crew-member","BUSINESS_URL",n)
+t=A.ed(q.ck(0,null),C.R)
+s=q.gV(0)
+r=t.a
+t=t.b
+p.p8(0,A.asU(null,new A.ak(r,t,r+s.a,t+s.b),null,o+"\n"+n))
+return A.i(null,w)}})
+return A.j($async$$0,w)},
+$S:2};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.c1N,A.o)
+w(A.aH,[B.dXS,B.dXT,B.dXU])})()
+A.av(b.typeUniverse,JSON.parse('{"c1N":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),h:A.t("aw?"),f:A.t("~")}};
+(a=>{a["PNNcv2eo86Lni8KjpH4jfEv78UY="]=a.current})($__dart_deferred_initializers__);

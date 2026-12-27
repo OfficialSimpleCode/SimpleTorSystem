@@ -1,16 +1,43 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
-B=c[0]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,B={biz:function biz(d,e,f,g,h,i){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.r=h
+_.a=i},
+m6M(d){var x=null
+switch(d.a){case 0:return A.d("customerTermsSigned",x,x,!1)
+case 1:return A.d("customerTermsSignedOlderVersion",x,x,!1)
+case 2:return A.d("customerTermsNotSigned",x,x,!1)}},
+m6L(d){switch(d.a){case 0:return D.co3
+case 1:return C.a9L
+case 2:return C.a9J}},
+m6K(d){switch(d.a){case 0:return C.aY
+case 1:return C.bM
+case 2:return C.bu}},
+bXJ(d,e,f){var x=0,w=A.k(y.b),v
+var $async$bXJ=A.f(function(g,h){if(g===1)return A.h(h,w)
+for(;;)switch(x){case 0:x=3
+return A.c(A.aP(d,A.aO("customerTermsSheet","")),$async$bXJ)
+case 3:if(h!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
+x=1
+break}A.az("customerTermsSheet")
+x=4
+return A.c(A.bC(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,E.lu2(e,f),1,!0).b5(),$async$bXJ)
+case 4:case 1:return A.i(v,w)}})
+return A.j($async$bXJ,w)}},D
+A=c[0]
 C=c[2]
-A=c[918]
-var z=a.updateTypes([]);(function constants(){A.bL3=new B.C(1,0.9098039215686274,0.9176470588235294,0.9647058823529412,C.n)
-A.bLl=new B.C(1,0.7725490196078432,0.792156862745098,0.9137254901960784,C.n)
-A.bSm=new B.C(1,0.6235294117647059,0.6588235294117647,0.8549019607843137,C.n)
-A.bNx=new B.C(1,0.3607843137254902,0.4196078431372549,0.7529411764705882,C.n)
-A.bPl=new B.C(1,0.24705882352941178,0.3176470588235294,0.7098039215686275,C.n)
-A.bpX=new B.C(1,0.2235294117647059,0.28627450980392155,0.6705882352941176,C.n)
-A.bIi=new B.C(1,0.1568627450980392,0.20784313725490197,0.5764705882352941,C.n)
-A.bDs=new B.C(1,0.10196078431372549,0.13725490196078433,0.49411764705882355,C.n)
-A.dSM=new B.A([50,A.bL3,100,A.bLl,200,A.bSm,300,C.aoj,400,A.bNx,500,A.bPl,600,A.bpX,700,C.aos,800,A.bIi,900,A.bDs],B.t("A<y,C>"))
-A.Aa=new B.tb(A.dSM,1,0.24705882352941178,0.3176470588235294,0.7098039215686275,C.n)})()};
-(a=>{a["3Jy0tye8Gnjd5Kp9H6Ysbg+R0Es="]=a.current})($__dart_deferred_initializers__);
+E=c[451]
+B=a.updateHolder(c[692],B)
+D=c[1277]
+B.biz.prototype={
+k(d){var x=this,w=x.c,v=B.m6M(w),u=B.m6L(w)
+return A.aBm(180,B.m6K(w),u,x.f,null,v,!1,x.d,1,x.e,null,x.r)}}
+var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
+x(B.biz,A.o)})()
+A.av(b.typeUniverse,JSON.parse('{"biz":{"o":[],"e":[]}}'))
+var y={b:A.t("~")};(function constants(){D.azX=new A.af(983069,"MaterialIcons",null,!1)
+D.co3=new A.af(983578,"MaterialIcons",null,!1)})()};
+(a=>{a["WyE/BpP8+vh2tEREww2bgChYkzo="]=a.current})($__dart_deferred_initializers__);

@@ -1,20 +1,40 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-ltk(){return new C.cll(null)},
-cll:function cll(d){this.a=d},
-eUc:function eUc(d){this.a=d}}
+lEH(){return new C.cDP(null)},
+cDP:function cDP(d){this.a=d},
+fIB:function fIB(d){this.a=d},
+fIC:function fIC(d){this.a=d}}
 A=c[0]
 B=c[2]
-C=a.updateHolder(c[235],C)
-C.cll.prototype={
-k(d){var x=null,w=$.aa?$.dg.p():x,v=$.aq.p(),u=A.u(A.d("guideFinish",x,x,!0),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,19,x,x,!1,""),t=$.aq.p(),s=A.u(A.d("guideFinishExplain",x,x,!0),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,14,x,x,!1,""),r=$.aq.p(),q=A.ej(!1,x,!1,!0,x,!1,x,x,!0,!1,0.7,B.b3,!1,14,A.d("youCanFindTheGuidesInSetting",x,x,!0),x),p=$.aq.p(),o=A.q(d)
-return new A.n(w,x,A.aV(A.G(A.b([new A.n(x,10,x,x),new A.n(v*0.8,x,u,x),new A.n(x,3,x,x),new A.n(t*0.7,x,s,x),new A.n(x,15,x,x),new A.dN("assets/animations/finish_create_business.json.zip",r*0.55,x,B.aI,x,x),new A.n(x,40,x,x),q,A.a6(B.q,x,0.3,x,x,A.u(A.d("ok",x,x,!0),x,!1,!1,x,!1,x,!1,x,!1,!0,!1,!1,1,x,!1,!1,!1,16,x,x,!1,""),B.o,o.ax.y,x,0,!1,x,x,x,x,x,!1,new C.eUc(d),x,new A.D(0,10,0,10),x,x,!1,!1,!1,p*0.4),new A.n(x,30,x,x)],y.a),B.e,x,B.d,B.j,x,B.f),x,x),x)}}
+C=a.updateHolder(c[252],C)
+C.cDP.prototype={
+k(d){var x,w,v=null,u=A.u(A.d("menu",v,v,!0),v,!1,!1,v,!1,v,!1,v,!1,!1,!0,!1,1,v,!1,!1,!1,16,v,v,!1,""),t=A.q(d).ax,s=t.CW
+t=s==null?t.y:s
+s=$.hM()
+t=A.a6(v,v,0.3,v,v,A.b2(!1,!0,!1,B.d,B.e,v,!0,!0,!0,!1,v,v,8,!1,!0,!0,!1,!0,new C.fIB(d),!0,new A.D(14,18,14,18),A.c_(B.on,v,v,v,v,v,v,v,v,v,v,v,v,v),5,v,v,!1,v,!1,v,v,v,13,B.cQ,v,v,A.d("passedBookings",v,v,!0),15,v,0,v),B.o,t,v,0,!1,v,v,v,v,v,!1,v,v,v,v,v,!1,!1,!1,s)
+x=A.q(d).ax
+w=x.CW
+x=w==null?x.y:w
+return A.aT(A.G(A.b([u,new A.n(v,20,v,v),t,new A.n(v,10,v,v),A.a6(v,v,0.3,v,v,A.b2(!1,!0,!1,B.d,B.e,v,!0,!0,!0,!1,v,v,8,!1,!0,!0,!1,!0,new C.fIC(d),!0,new A.D(14,18,14,18),A.c_(B.jx,v,v,v,v,v,v,v,v,v,v,v,v,v),5,v,v,!1,v,!1,v,v,v,13,B.cQ,v,v,A.d("recurringBookings",v,v,!0),15,v,0,v),B.o,x,v,0,!1,v,v,v,v,v,!1,v,v,v,v,v,!1,!1,!1,s),new A.n(v,30,v,v)],y.e),B.e,v,B.d,B.j,v,B.f),v,v)}}
 var z=a.updateTypes([])
-C.eUc.prototype={
-$0(){A.R(this.a,!1).H(null)},
-$S:7};(function inheritance(){var x=a.inherit
-x(C.cll,A.o)
-x(C.eUc,A.aG)})()
-A.au(b.typeUniverse,JSON.parse('{"cll":{"o":[],"e":[]}}'))
-var y={a:A.t("z<e>")}};
-(a=>{a["RN8aHzV4n1B7Ndll01kjffziCds="]=a.current})($__dart_deferred_initializers__);
+C.fIB.prototype={
+$0(){var x=0,w=A.k(y.h),v=this
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:x=2
+return A.c(A.bYt(v.a),$async$$0)
+case 2:return A.i(null,w)}})
+return A.j($async$$0,w)},
+$S:6}
+C.fIC.prototype={
+$0(){var x=0,w=A.k(y.h),v=this
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:x=2
+return A.c(A.bYH(v.a),$async$$0)
+case 2:return A.i(null,w)}})
+return A.j($async$$0,w)},
+$S:6};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(C.cDP,A.o)
+w(A.aH,[C.fIB,C.fIC])})()
+A.av(b.typeUniverse,JSON.parse('{"cDP":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),h:A.t("b4")}};
+(a=>{a["Z0p54P3edEKJiAZcTwFYMDOC0p8="]=a.current})($__dart_deferred_initializers__);

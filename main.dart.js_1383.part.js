@@ -1,60 +1,60 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-lCG(d,e){return new C.cGv(e,d,null)},
-cGv:function cGv(d,e,f){this.c=d
-this.d=e
-this.a=f},
-fTQ:function fTQ(){},
-fTP:function fTP(d){this.a=d},
-fTS:function fTS(d,e,f){this.a=d
-this.b=e
-this.c=f},
-fTR:function fTR(d,e,f){this.a=d
-this.b=e
-this.c=f}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,E,C={
+lRc(){return new C.d1e(null)},
+d1e:function d1e(d){this.a=d},
+c33:function c33(d){this.a=d},
+cUg:function cUg(d){this.a=d},
+bQY:function bQY(d,e,f,g){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.a=g},
+jdW:function jdW(d){this.a=d}},D,F
 A=c[0]
 B=c[2]
-C=a.updateHolder(c[206],C)
-C.cGv.prototype={
-k(d){var x=null,w=$.aa?$.fb.p():x
-return A.ax(x,A.G(A.b([A.dz(!1,x,x,x,x,new C.fTP(d),new C.fTQ(),!0,!0,!0,!1,x,x),new A.n($.aq.p()*0.7,x,A.u(this.d,B.A,!1,!1,x,!1,x,!1,x,!1,!1,!0,!1,1,x,!1,!1,!1,16,x,x,!1,""),x),new A.n(x,17,x,x),A.G(this.flu(d),B.e,x,B.d,B.j,x,B.f),new A.n(x,30,x,x)],y.e),B.e,x,B.d,B.j,x,B.f),B.o,x,x,x,x,x,x,x,x,x,x,w)},
-flu(d){var x=A.b([],y.e),w=$.x(),v=w.a,u=w.b
-B.c.B(A.ace(v,new A.a7(u,A.K(u).j("a7<2>"))),new C.fTS(this,x,d))
-return x},
-uj(d,e){var x,w,v=null,u=A.q(d).ax,t=u.CW
-u=t==null?u.y:t
-t=e.k2
-x=A.q(d)
-w=e.id
-return A.a3(!0,B.q,v,v,B.G,v,A.b3(!1,!0,!1,B.d,B.e,v,!0,!0,!0,!1,v,v,8,!1,!0,!0,!1,!0,new C.fTR(this,d,e),!0,new A.D(10,8,10,8),A.ax(v,A.nP(v,2,e.aK===B.c3?"assets/woman_profile.webp":"assets/man_profile.webp",20,!1,!1,w,!1),B.o,v,v,new A.bi(x.ax.k2,v,v,v,v,v,v,B.aN),v,v,v,v,v,v,v,v),5,v,v,!1,v,!1,v,v,v,13,B.fS,v,v,t,16,v,0,v),u,0,"",!1,v,v,v,B.d,!1,v,new A.D(0,10,0,10),!1,!0,v,v,v,v,!1,v,v,v,v,v)},
-brQ(d,e){return this.f0W(d,e)},
-f0W(d,e){var x=0,w=A.k(y.f)
-var $async$brQ=A.f(function(f,g){if(f===1)return A.h(g,w)
-for(;;)switch(x){case 0:A.R(d,!1).H(e)
-return A.i(null,w)}})
-return A.j($async$brQ,w)}}
+E=c[898]
+C=a.updateHolder(c[155],C)
+D=c[916]
+F=c[740]
+C.d1e.prototype={
+k(d){var x=null
+return A.bX(A.cD(x,x,x,x,x,!1,x,!0,A.u(A.d("loggin",x,x,!1),x,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,16,x,x,!1,""),!0),x,A.aT(A.dL(new A.ds(D.bik,D.bWK,x),B.I,x,B.M,x,D.c7X,x,x,!1,B.S),x,x),x,!1,x,23,!1,!1,x,!0,!1,x,!0)}}
+C.c33.prototype={
+k(d){var x=null
+return A.G(A.b([D.enG,B.oT,A.u(A.d("webLoginLinkPageTitle",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,1,x,!1,!1,!1,22,x,x,!1,""),B.d7,A.u(A.d("webLoginLinkPageBody",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.7,x,!1,!1,!1,15,x,x,!1,"")],y.e),B.e,x,B.d,B.G,x,B.f)}}
+C.cUg.prototype={
+k(d){var x=null,w=y.e
+return A.G(A.b([A.u(A.d("webLoginLinkPageNoApp",x,x,!1),B.A,!1,!1,x,!1,x,!1,x,!1,!1,!1,!1,0.6,x,!1,!1,!1,14,x,x,!1,""),B.hT,A.e0(B.hV,A.b([new C.bQY(B.RR,"App Store","https://apps.apple.com/il/app/simple-tor/id6444347892",D.eCX),new C.bQY(D.coU,"Google Play","https://play.google.com/store/apps/details?id=com.simpletor.management_system_app",D.eCY)],w),B.b6,B.a9,B.ai,12,12,x)],w),B.e,x,B.d,B.G,x,B.f)}}
+C.bQY.prototype={
+k(d){var x,w=null,v=A.q(d).ax,u=v.CW
+if(u==null)u=v.y
+x=v.cx
+return A.a6(w,w,0.3,A.dh((x==null?v.z:x).K(0.4),-1,1),w,A.b9(new A.F(B.w8,A.X(A.b([new A.ai(this.c,22,!1,1,!1,!0,!1,w,w),B.cx,A.u(this.d,w,!1,!1,w,!0,w,!1,w,!1,!1,!1,!0,1,w,!1,!1,!1,15,w,w,!1,"")],y.e),B.e,w,B.T,B.j,0,w,w,B.f),w),w,w,!1,!1,!1,w,w,w,w,new C.jdW(this),w,!1,w),B.o,u,w,0,!1,w,w,w,w,w,!1,w,w,w,w,w,!1,!1,!1,180)}}
 var z=a.updateTypes([])
-C.fTQ.prototype={
-$0(){},
-$S:7}
-C.fTP.prototype={
-$0(){A.R(this.a,!1).H(null)
-return null},
-$S:0}
-C.fTS.prototype={
-$1(d){var x=this.a
-if(B.c.n(x.c,d.c))this.b.push(x.uj(this.c,d))},
-$S:95}
-C.fTR.prototype={
-$0(){var x=0,w=A.k(y.p),v=this
+C.jdW.prototype={
+$0(){var x=0,w=A.k(y.f),v,u=this
 var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
-for(;;)switch(x){case 0:v.a.brQ(v.b,v.c.c)
-return A.i(null,w)}})
+for(;;)switch(x){case 0:x=3
+return A.c($.kL().Ob(u.a.e),$async$$0)
+case 3:v=e
+x=1
+break
+case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
-$S:6};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.cGv,A.o)
-w(A.aG,[C.fTQ,C.fTP,C.fTR])
-x(C.fTS,A.aH)})()
-A.au(b.typeUniverse,JSON.parse('{"cGv":{"o":[],"e":[]}}'))
-var y={e:A.t("z<e>"),p:A.t("b5"),f:A.t("~")}};
-(a=>{a["1AbW27rqp5JEx1uwOOaA4czRnR8="]=a.current})($__dart_deferred_initializers__);
+$S:2};(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.o,[C.d1e,C.c33,C.cUg,C.bQY])
+w(C.jdW,A.aH)})()
+A.av(b.typeUniverse,JSON.parse('{"d1e":{"o":[],"e":[]},"c33":{"o":[],"e":[]},"cUg":{"o":[],"e":[]},"bQY":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),a:A.t("aG<m>"),f:A.t("~")};(function constants(){var x=a.makeConstList
+D.bik=new A.b0(0,460,0,1/0)
+D.bgw=new C.c33(null)
+D.epA=new A.n(null,36,null,null)
+D.eqJ=new C.cUg(null)
+D.dg_=x([D.bgw,D.epA,D.eqJ],y.e)
+D.bWK=new A.dx(B.S,B.d,B.G,B.e,null,B.f,null,0,D.dg_,null)
+D.c7X=new A.D(24,32,24,32)
+D.coU=new A.af(62379,"FontAwesomeBrands","font_awesome_flutter",!1)
+D.enG=new F.aB4(136,E.aA6,null)
+D.eCX=new A.aG("webLoginLinkAppStore",y.a)
+D.eCY=new A.aG("webLoginLinkGooglePlay",y.a)})()};
+(a=>{a["p5lU0Dwwgib4JbDlhJqAjG3GT2E="]=a.current})($__dart_deferred_initializers__);

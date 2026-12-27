@@ -1,143 +1,52 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,D,B={
-aQx(d,e,f){return B.maS(d,e,f)},
-maS(d,e,f){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o,n
-var $async$aQx=A.f(function(g,h){if(g===1)return A.h(h,w)
-for(;;)switch(x){case 0:q={}
-p=$.aI()
-o=$.x().b.h(0,p.b.a)
-if(o==null){v=!1
-x=1
-break}x=3
-return A.c(B.jVH(e,f),$async$aQx)
-case 3:if(h!==!0){v=!1
-x=1
-break}n=J
-x=4
-return A.c(B.jxZ(),$async$aQx)
-case 4:if(n.H(h,!1)){v=!1
-x=1
-break}q.a=null
-x=5
-return A.c(A.aN("assets/animations/success_animation.json.zip",e,!1,C.N,$.a7J().L9(f).Z(new B.jZf(q),y.e),"",null,null,!0,null,!0,!0,null,!1,C.P,!1).ag(),$async$aQx)
-case 5:if(q.a==null){v=!1
-x=1
-break}u=o.x.gVT()
-t=u.a
-s=q.a.z
-if(t.h(0,s)==null)t.i(0,s,A.p(y.w,y.t))
-t=u.a.h(0,q.a.z)
-t.toString
-s=q.a.f
-r=J.a2(t)
-if(r.h(t,s)==null)r.i(t,s,A.p(y.w,y.x))
-t=u.a.h(0,q.a.z)
-t.toString
-t=J.O(t,q.a.f)
-t.toString
-s=q.a
-J.aK(t,s.a,s)
-o.x=u
-u.ap5()
-A.bs(C.b0)
-A.cj(e,null)
-if(q.a.at){if(d.a==null)d.sl(0,A.b([],y.F))
-t=d.a
-t.toString
-s=q.a
-s.toString
-J.ck(t,s)
-d.t()}t=$.b7
-x=t!=null?6:7
-break
-case 6:q=q.a
-q.toString
-x=8
-return A.c(B.dLp(q,t,!1),$async$aQx)
-case 8:case 7:v=!0
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$aQx,w)},
-jxZ(){var x=0,w=A.k(y.e),v,u,t,s,r,q,p,o
-var $async$jxZ=A.f(function(d,e){if(d===1)return A.h(e,w)
-for(;;)switch(x){case 0:q=$.aI()
-p=$.x()
-o=p.b.h(0,q.b.a)
-if(o==null){v=!1
-x=1
-break}u=p.a.aD.h(0,C.lX)
-if(u==null)u=0
-x=u<=o.x.gbuW()?3:4
-break
-case 3:x=A.lX(p.a)>=7?5:7
-break
-case 5:t=$.nd.p()
-s=A.d("cantAddMoreThanCalendars",null,null,!0)
-r=C.i.m(u)
-new A.S(A.a1(s,"AMOUNT",r),C.r,C.t,C.u,t,!1,null).v()
-x=6
-break
-case 7:x=8
-return A.c(A.jz($.aCH.p(),A.d("forAddingImportNewCalendarNeedGolden",null,null,!1),!1,!1,!1,null,!0),$async$jxZ)
-case 8:case 6:v=!1
-x=1
-break
-case 4:v=!0
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$jxZ,w)},
-jVH(d,e){var x=0,w=A.k(y.h),v,u,t,s
-var $async$jVH=A.f(function(f,g){if(f===1)return A.h(g,w)
-for(;;)switch(x){case 0:u=A.d("exportingCalendar",null,null,!1)
-t=A.d("explainCalendarExplanation",null,null,!1)
-s=e.r
-t=A.bV(A.a1(t,"CALENDAR",s),null,null,null,null,null,null,null,C.A,null,null,null)
-s=A.d("yes",null,null,!0)
-x=3
-return A.c(A.d0(!0,C.aJ,!1,!0,null,A.d("no",null,null,!0),null,t,d,C.an,null,!0,!0,C.Q,new B.jVI(),new B.jVJ(),!1,s,u),$async$jVH)
-case 3:v=g
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$jVH,w)},
-jZf:function jZf(d){this.a=d},
-jVI:function jVI(){},
-jVJ:function jVJ(){},
-dLp(d,e,f){var x=0,w=A.k(y.v),v
-var $async$dLp=A.f(function(g,h){if(g===1)return A.h(h,w)
-for(;;)switch(x){case 0:x=3
-return A.c(A.aP(e,A.aO("afterLoggedToExternalCalendarSheet","")),$async$dLp)
-case 3:if(h!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,e,!1,null).v()
-v=null
-x=1
-break}A.az("afterLoggedToExternalCalendarSheet")
-x=4
-return A.c(A.bB(e,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,D.llK(d,!1),1,!0).b5(),$async$dLp)
-case 4:v=h
-x=1
-break
-case 1:return A.i(v,w)}})
-return A.j($async$dLp,w)}}
-J=c[1]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
+lrI(){return new C.c7G(null)},
+c7G:function c7G(d){this.a=d},
+emy:function emy(){},
+emx:function emx(d){this.a=d},
+emz:function emz(d,e){this.a=d
+this.b=e},
+emA:function emA(d,e){this.a=d
+this.b=e}},D,F,E
 A=c[0]
-C=c[2]
-D=c[320]
-B=a.updateHolder(c[591],B)
-var z=a.updateTypes([])
-B.jZf.prototype={
-$1(d){this.a.a=d
-return!0},
-$S:1404}
-B.jVI.prototype={
-$1(d){A.R(d,!1).H(!1)
+B=c[2]
+C=a.updateHolder(c[432],C)
+D=c[1255]
+F=c[590]
+E=c[1254]
+C.c7G.prototype={
+k(d){var x=null
+return A.G(A.b([A.dC(!1,x,x,x,x,new C.emx(d),new C.emy(),!0,!0,!0,!1,x,x),A.jz(A.d("cancelingImporting",x,x,!1),x,!1,x,!1,x,!1,!0,!1,1,x,!1,16,x,!1),new A.n(x,3,x,x),new A.bh(A.jz(A.d("cancelingImportingExplain",x,x,!1),B.A,!1,x,!1,x,!1,!0,!1,1,x,!1,14,x,!0),!0,!0,x,B.d,x),new A.n(x,20,x,x),A.G(this.cJs(d),B.e,x,B.d,B.j,x,B.f),new A.n(x,30,x,x)],y.e),B.e,x,B.d,B.j,x,B.f)},
+cJs(d){var x=y.h
+x=A.N(new A.a4(D.dqa,new C.emz(this,d),x),x.j("au.E"))
+return x},
+aaw(d,e){var x,w,v=null,u=A.q(d).ax,t=u.CW
+u=t==null?u.y:t
+t=A.d(e.b+"CancelImportOption",v,v,!1)
+x=A.fi(!1,!1,!1,!0,0.7,20,!1)
+w=D.dZo.h(0,e)
+if(w==null)w=B.Jt
+return A.a3(!0,B.q,v,v,B.H,v,A.b2(!1,!0,!1,B.d,B.e,v,!0,!0,!0,!1,v,v,8,!1,!0,!0,!1,!0,new C.emA(d,e),!0,B.bj,new A.dX(B.a1,new A.ai(w,24,!1,1,!1,!1,!1,B.J,v),v,v,!0,v),10,v,v,!1,v,!1,v,v,v,13,x,v,v,t,15,v,0,v),u,0,"",!1,v,v,v,B.d,!1,v,new A.D(0,10,0,0),!1,!0,v,v,v,v,!1,v,v,v,v,v)}}
+var z=a.updateTypes(["e(akF)"])
+C.emy.prototype={
+$0(){},
+$S:7}
+C.emx.prototype={
+$0(){A.R(this.a,!1).H(null)
 return null},
-$S:4}
-B.jVJ.prototype={
-$1(d){A.R(d,!1).H(!0)
-return null},
-$S:4};(function inheritance(){var x=a.inheritMany
-x(A.aH,[B.jZf,B.jVI,B.jVJ])})()
-var y={x:A.t("nS"),F:A.t("z<qW>"),t:A.t("E<m,nS>"),w:A.t("m"),e:A.t("B"),h:A.t("B?"),v:A.t("~")}};
-(a=>{a["HIx9uS8KqHVE0D8nnBN1VTBarHo="]=a.current})($__dart_deferred_initializers__);
+$S:0}
+C.emz.prototype={
+$1(d){return this.a.aaw(this.b,d)},
+$S:z+0}
+C.emA.prototype={
+$0(){A.R(this.a,!1).H(this.b)},
+$S:7};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(C.c7G,A.o)
+w(A.aH,[C.emy,C.emx,C.emA])
+x(C.emz,A.aI)})()
+A.av(b.typeUniverse,JSON.parse('{"c7G":{"o":[],"e":[]}}'))
+var y={e:A.t("z<e>"),h:A.t("a4<akF,e>")};(function constants(){var x=a.makeConstList
+D.an6=new F.akF(1,"withoutDelete")
+D.dqa=x([E.a4B,D.an6],A.t("z<akF>"))
+D.dZo=new A.A([E.a4B,B.dy,D.an6,B.lG],A.t("A<akF,af>"))})()};
+(a=>{a["e5DrklKrqOuNbbkiIjwiJQHV91s="]=a.current})($__dart_deferred_initializers__);

@@ -1,21 +1,12 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
-aok(d,e){var y=B.d("deletingProgress",null,null,!1)
-y=B.a1(y,"DONE",""+d)
-return B.a1(y,"TOTAL",""+e)},
-auC(d,e){return B.ac(0,0,0,0,0,20+(e<=0?1:C.m.fa(e/d))*12)},
-aqa(d){return new A.eHa(d)},
-eHa:function eHa(d){this.a=d}}
-B=c[0]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={aSQ:function aSQ(d,e){this.c=d
+this.a=e}}
+A=c[0]
 C=c[2]
-A=a.updateHolder(c[798],A)
-var z=a.updateTypes([])
-A.eHa.prototype={
-$2(d,e){var y,x=this.a
-if(x==null)x=null
-else{y=A.aok(d,e)
-x.c.sl(0,y)
-x=y}return x},
-$S:147};(function inheritance(){var y=a.inherit
-y(A.eHa,B.bj)})()};
-(a=>{a["z4x9t7w2qy7NfCmt49gGYu1FPN8="]=a.current})($__dart_deferred_initializers__);
+B=a.updateHolder(c[830],B)
+B.aSQ.prototype={
+k(d){return new A.n(null,C.i.aE(28-this.c,0,28),null,null)}}
+var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
+y(B.aSQ,A.o)})()
+A.av(b.typeUniverse,JSON.parse('{"aSQ":{"o":[],"e":[]}}'))};
+(a=>{a["XTWEghTJlQoB2tllsMIpUl/STO0="]=a.current})($__dart_deferred_initializers__);

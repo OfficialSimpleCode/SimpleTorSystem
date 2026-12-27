@@ -1,24 +1,48 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={adk:function adk(d,e,f,g,h,i){var _=this
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,D,B={bbY:function bbY(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
-_.f=g
-_.r=h
-_.a=i}}
+_.a=g},dVR:function dVR(){},dVS:function dVS(d,e){this.a=d
+this.b=e},
+bXk(d,e,f){var x=0,w=A.k(y.b),v
+var $async$bXk=A.f(function(g,h){if(g===1)return A.h(h,w)
+for(;;)switch(x){case 0:x=3
+return A.c(A.aP(d,A.aO("addOrEditItemInvoice","")),$async$bXk)
+case 3:if(h!==!0){new A.S(A.d("thereIsProblem",null,null,!0),C.r,C.t,C.u,d,!1,null).v()
+x=1
+break}A.az("addOrEditItemInvoice")
+x=4
+return A.c(A.bC(d,null,!0,0.85,!1,0.7,!1,null,!0,!0,null,!0,!0,D.lp_(e,f),1,!0).b5(),$async$bXk)
+case 4:v=h
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$bXk,w)}},E
 A=c[0]
-B=c[2]
-C=a.updateHolder(c[628],C)
-C.adk.prototype={
-k(d){var x,w,v,u,t=this,s=null,r=t.f
-if(r==null)r=A.q(d).ax.z
-x=r.e3()>0.5?B.ag:B.I
-w=t.r
-v=x.L(0.15)
-u=w*10
-return A.a6(s,s,0.3,s,s,A.ba(new A.F(new A.D(u,0,u,0),A.W(A.b([A.u(t.c,s,!1,!1,x,!1,s,!1,s,!1,!1,!0,!1,1,s,!1,!1,!1,w*12,s,s,!1,""),new A.n(5,s,s,s),t.d.$2(x,w*15)],y.a),B.e,s,B.T,B.H,0,s,s,B.f),s),v,s,!1,!1,!1,s,s,s,s,t.e,5,!1,s),B.o,r,s,0,!1,s,w*28,s,s,s,!1,s,s,s,5,s,!1,!1,!1,s)}}
-var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(C.adk,A.o)})()
-A.au(b.typeUniverse,JSON.parse('{"adk":{"o":[],"e":[]}}'))
-var y={a:A.t("z<e>")}};
-(a=>{a["K27FhGZCaED7zslk3XuNjcxn7uw="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+D=c[290]
+B=a.updateHolder(c[484],B)
+E=c[628]
+B.bbY.prototype={
+k(d){return new E.ads(A.d("addItem",null,null,!0),new B.dVR(),new B.dVS(this,d),this.d,this.c,null)}}
+var z=a.updateTypes([])
+B.dVR.prototype={
+$2(d,e){var x=null
+return A.c_(C.c2,x,x,d,x,x,x,x,x,x,x,e,x,x)},
+$S:505}
+B.dVS.prototype={
+$0(){var x=0,w=A.k(y.b),v,u=this
+var $async$$0=A.f(function(d,e){if(d===1)return A.h(e,w)
+for(;;)switch(x){case 0:v=B.bXk(u.b,u.a.e,null)
+x=1
+break
+case 1:return A.i(v,w)}})
+return A.j($async$$0,w)},
+$S:2};(function inheritance(){var x=a.inherit
+x(B.bbY,A.o)
+x(B.dVR,A.bi)
+x(B.dVS,A.aH)})()
+A.av(b.typeUniverse,JSON.parse('{"bbY":{"o":[],"e":[]}}'))
+var y={b:A.t("~")}};
+(a=>{a["1kULIMczcFRzdvrbv8eo3MxcjXA="]=a.current})($__dart_deferred_initializers__);

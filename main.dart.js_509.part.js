@@ -1,12 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
-mHA(d){var y=null,x=C.k.a2(d).length
-if(x===0)return y
-if(x>64)return B.d("toLong",y,y,!0)
-return y}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={a5k:function a5k(d,e,f,g,h,i){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g
+_.e=h
+_.f=i}}
 B=c[0]
-C=c[2]
-A=a.updateHolder(c[703],A)
-var z=a.updateTypes(["m?(m?)"]);(function installTearOffs(){var y=a._static_1
-y(A,"law","mHA",0)})()};
-(a=>{a["uOUF8AzPsJeqSUXVwEg+Nmet/g8="]=a.current})($__dart_deferred_initializers__);
+A=a.updateHolder(c[792],A)
+A.a5k.prototype={
+gl5(){return this.a}}
+var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
+y(A.a5k,B.ao)})()};
+(a=>{a["f7P8m3jBqDTnDMnnvE6z8rQrzMM="]=a.current})($__dart_deferred_initializers__);

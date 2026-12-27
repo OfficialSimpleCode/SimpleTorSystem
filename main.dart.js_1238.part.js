@@ -1,86 +1,71 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-lsd(){return new B.bjV(null)},
-bjV:function bjV(d){this.a=d},
-der:function der(d,e,f,g){var _=this
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
+lvN(){return new B.bkk(null)},
+bkk:function bkk(d){this.a=d},
+dfK:function dfK(d,e,f,g){var _=this
 _.d=d
 _.e=e
 _.f=f
 _.r=g
 _.c=_.a=null},
-izH:function izH(d){this.a=d},
-izD:function izD(d){this.a=d},
-izC:function izC(d){this.a=d},
-izE:function izE(){},
-izF:function izF(){},
-izG:function izG(){}},D
+iC7:function iC7(d){this.a=d},
+iC5:function iC5(d){this.a=d},
+iC4:function iC4(d){this.a=d},
+iC6:function iC6(){}},D,E
+J=c[1]
 A=c[0]
 C=c[2]
-B=a.updateHolder(c[285],B)
-D=c[864]
-B.bjV.prototype={
-R(){var x=$.a_()
-return new B.der(new A.bI(C.b5,x),new A.bI(C.b5,x),new A.bI(C.b5,x),new A.aS(null,y.g))}}
-B.der.prototype={
-a6(){var x,w=this
-w.a9()
-x=$.c0()
-w.d.sb4(0,x.bf)
-w.e.sb4(0,x.bN)
-w.f.sb4(0,x.c2)},
-k(d){var x,w,v,u,t=this,s=null,r=$.aa?$.fb.p():s,q=A.dz(!1,s,s,s,s,new B.izC(d),new B.izD(t),!0,!0,!1,!0,s,s),p=A.u(A.d("notesWillShowOnDoc",s,s,!0),s,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,1,s,!1,!1,!1,16,s,s,!1,""),o=A.q(d).ax,n=o.CW
-o=n==null?o.y:n
-o=A.d_(!1,!1,o,s,!0,s,s,t.f,s,s,s,s,s,s,new B.izE(),s,A.d("descriptionOfDocument",s,s,!0),s,!0,s,s,5,3,!1,s,s,s,s,!1,s,s,!0,s,!1,s,!0,!0,!0,!0,!0,!1,s,s,s,C.aD,s,s,s,C.aE)
-n=A.u(A.d("descriptionOfDocumentExplain",s,s,!0),C.aR,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,0.5,s,!1,!1,!1,12,s,s,!1,"")
-x=A.q(d).ax
-w=x.CW
-x=w==null?x.y:w
-x=A.d_(!1,!1,x,s,!0,s,s,t.e,s,s,s,s,s,s,new B.izF(),s,A.d("contentBelowInvoiceItems",s,s,!0),s,!0,s,s,5,3,!1,s,s,s,s,!1,s,s,!0,s,!1,s,!0,!0,!0,!0,!0,!1,s,s,s,C.aD,s,s,s,C.aE)
-w=A.u(A.d("contentBelowInvoiceItemsExplain",s,s,!0),C.aR,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,0.5,s,!1,!1,!1,12,s,s,!1,"")
-v=A.q(d).ax
-u=v.CW
-v=u==null?v.y:u
-u=y.e
-return new A.n(r,s,A.bJ(C.b4,A.hc(C.Bv,A.G(A.b([q,new A.bh(A.G(A.b([p,new A.n(s,20,s,s),o,new A.aX(C.az,s,s,new A.F(D.Ic,n,s),s),new A.n(s,25,s,s),x,new A.aX(C.az,s,s,new A.F(D.Ic,w,s),s),new A.n(s,25,s,s),A.d_(!1,!1,v,s,!0,s,s,t.d,s,s,s,s,s,s,new B.izG(),s,A.d("footerOnBottomOfDocument",s,s,!0),s,!0,s,s,5,3,!1,s,s,s,s,!1,s,s,!0,s,!1,s,!0,!0,!0,!0,!0,!1,s,s,s,C.aD,s,s,s,C.aE),new A.aX(C.az,s,s,new A.F(D.Ic,A.u(A.d("footerOnBottomOfDocumentExplain",s,s,!0),C.aR,!1,!1,s,!1,s,!1,s,!1,!1,!0,!1,0.5,s,!1,!1,!1,12,s,s,!1,""),s),s),new A.n(s,30,s,s)],u),C.e,s,C.d,C.j,s,C.f),!0,!0,s,C.d,s)],u),C.e,s,C.d,C.j,s,C.f),t.r),C.M,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new B.izH(d),s,s,s,s,s,s,s,!1,C.a8),s)},
-tW(){var x,w,v=this,u=null,t=v.r.gaf()
-if(t!=null&&!t.eD()){x=v.c
+B=a.updateHolder(c[284],B)
+D=c[805]
+E=c[864]
+B.bkk.prototype={
+P(){var x=$.a_()
+return new B.dfK(new A.bI(C.b5,x),new A.bI(C.b5,x),new A.I(A.al(y.g),x,y.f),new A.aR(null,y.o))}}
+B.dfK.prototype={
+a5(){var x,w
+this.a8()
+x=$.c1()
+w=x.cm
+this.f.sl(0,A.et(w,A.aa(w).c))
+this.d.sb3(0,x.ba)},
+k(d){var x=this,w=null,v=$.a8?$.fd.p():w,u=A.dC(!1,w,w,w,w,new B.iC4(d),new B.iC5(x),!0,!0,!1,!0,w,w),t=A.u(A.d("sendingOnMail",w,w,!0),w,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,1,w,!1,!1,!1,16,w,w,!1,""),s=D.age(x.e,5,"emailsThatTheDocumentWillSendTo","emailsPickerExplainForDocument",x.f,w,!0),r=A.q(d).ax,q=r.CW
+r=q==null?r.y:q
+q=y.e
+return new A.n(v,w,A.bJ(C.b4,A.hd(C.BG,A.G(A.b([u,t,s,new A.bh(new A.F(C.pm,A.G(A.b([new A.n(w,25,w,w),A.d0(!1,!1,r,w,!0,w,w,x.d,w,w,w,w,w,w,new B.iC6(),w,A.d("additionalEmailContent",w,w,!1),w,!0,w,w,w,3,!1,w,w,w,w,!1,w,w,!0,w,!1,w,!0,!0,!0,!0,!0,!1,w,w,w,C.aD,w,w,w,C.aE),new A.aW(C.az,w,w,new A.F(E.Ir,A.u(A.d("additionalEmailContentExplain",w,w,!1),C.aQ,!1,!1,w,!1,w,!1,w,!1,!1,!0,!1,0.5,w,!1,!1,!1,12,w,w,!1,""),w),w),new A.n(w,30,w,w)],q),C.e,w,C.d,C.j,w,C.f),w),!0,!0,w,C.d,w)],q),C.e,w,C.d,C.j,w,C.f),x.r),C.M,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,new B.iC7(d),w,w,w,w,w,w,w,!1,C.a8),w)},
+u3(){var x,w,v,u,t=this,s=null,r=t.r.gag()
+if(r!=null&&!r.eF()){x=t.c
 x.toString
-new A.S(A.d("ToLongField",u,u,!0),C.r,C.t,C.u,x,!1,u).v()
-return}w=$.c0()
-w.bN=v.e.a.a
-w.bf=v.d.a.a
-w.c2=v.f.a.a
-w.a6z()
-x=v.c
+new A.S(A.d("ToLongField",s,s,!0),C.r,C.t,C.u,x,!1,s).v()
+return}x=t.e
+w=C.k.a1(x.a.a)
+if(w.length!==0&&A.a_A(w)==null){v=t.c
+v.toString
+D.jv4(v,t.f,5,s,x)}u=$.c1()
+u.cm=J.eE(t.f.a)
+u.ba=t.d.a.a
+u.a71()
+x=t.c
 x.toString
-A.R(x,!1).H(u)}}
+A.R(x,!1).H(s)}}
 var z=a.updateTypes([])
-B.izH.prototype={
+B.iC7.prototype={
 $0(){return A.cE(this.a)},
 $S:0}
-B.izD.prototype={
-$0(){return this.a.tW()},
+B.iC5.prototype={
+$0(){return this.a.u3()},
 $S:0}
-B.izC.prototype={
+B.iC4.prototype={
 $0(){A.R(this.a,!1).H(null)
 return null},
 $S:0}
-B.izE.prototype={
+B.iC6.prototype={
 $1(d){var x=d.length
-return x>1000?A.d("ToLongField",null,null,!0):null},
-$S:24}
-B.izF.prototype={
-$1(d){var x=d.length
-return x>1000?A.d("ToLongField",null,null,!0):null},
-$S:24}
-B.izG.prototype={
-$1(d){var x=d.length
-return x>1000?A.d("ToLongField",null,null,!0):null},
+return x>2000?A.d("ToLongField",null,null,!0):null},
 $S:24};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.bjV,A.V)
-x(B.der,A.X)
-w(A.aG,[B.izH,B.izD,B.izC])
-w(A.aH,[B.izE,B.izF,B.izG])})()
-A.au(b.typeUniverse,JSON.parse('{"bjV":{"V":[],"e":[]},"der":{"X":["bjV"]}}'))
-var y={e:A.t("z<e>"),g:A.t("aS<iE>")}};
-(a=>{a["xQDVb184NuiLu/FMhENLXP7oeok="]=a.current})($__dart_deferred_initializers__);
+x(B.bkk,A.U)
+x(B.dfK,A.W)
+w(A.aH,[B.iC7,B.iC5,B.iC4])
+x(B.iC6,A.aI)})()
+A.av(b.typeUniverse,JSON.parse('{"bkk":{"U":[],"e":[]},"dfK":{"W":["bkk"]}}'))
+var y={e:A.t("z<e>"),o:A.t("aR<iH>"),g:A.t("m"),f:A.t("I<b3<m>>")}};
+(a=>{a["G6WpC5R78KEBKm/tLLSHBH5BFYA="]=a.current})($__dart_deferred_initializers__);

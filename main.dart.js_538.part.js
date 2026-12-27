@@ -1,0 +1,16 @@
+((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
+B=c[0]
+C=c[2]
+A=c[919]
+var z=a.updateTypes([]);(function constants(){A.bPd=new B.C(1,0.8784313725490196,0.9686274509803922,0.9803921568627451,C.n)
+A.bRs=new B.C(1,0.6980392156862745,0.9215686274509803,0.9490196078431372,C.n)
+A.bwV=new B.C(1,0.5019607843137255,0.8705882352941177,0.9176470588235294,C.n)
+A.bFM=new B.C(1,0.30196078431372547,0.8156862745098039,0.8823529411764706,C.n)
+A.bIB=new B.C(1,0.14901960784313725,0.7764705882352941,0.8549019607843137,C.n)
+A.bra=new B.C(1,0,0.6745098039215687,0.7568627450980392,C.n)
+A.bG3=new B.C(1,0,0.592156862745098,0.6549019607843137,C.n)
+A.bNi=new B.C(1,0,0.3764705882352941,0.39215686274509803,C.n)
+A.dU9=new B.A([50,A.bPd,100,A.bRs,200,A.bwV,300,A.bFM,400,A.bIB,500,C.aoV,600,A.bra,700,A.bG3,800,C.aon,900,A.bNi],B.t("A<y,C>"))
+A.uH=new B.tj(A.dU9,1,0,0.7372549019607844,0.8313725490196079,C.n)})()};
+(a=>{a["fErMyOn9YftT/dqikhIl86qVb7k="]=a.current})($__dart_deferred_initializers__);

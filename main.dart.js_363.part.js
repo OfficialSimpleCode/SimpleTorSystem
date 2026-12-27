@@ -1,37 +1,21 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-kzy(d){var x,w,v,u,t,s,r=null,q="dd-MM-yyyy",p=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0),o=Date.now()
-o=A.fv(A.L(q,r).ao(A.L(q,r).E(new A.Y(o,0,!1)),!1,!1),A.ac(7,0,0,0,0,0))
-A.a0(0,1,1,0,0,0,0,0)
-A.a0(0,1,1,0,0,0,0,0)
-A.ZS()
-x=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0)
-w=Date.now()
-w=A.fv(A.L(q,r).ao(A.L(q,r).E(new A.Y(w,0,!1)),!1,!1),A.ac(30,0,0,0,0,0))
-A.a0(0,1,1,0,0,0,0,0)
-A.a0(0,1,1,0,0,0,0,0)
-A.ZS()
-v=A.a0(A.cP(new A.Y(Date.now(),0,!1)),A.cZ(new A.Y(Date.now(),0,!1)),A.dm(new A.Y(Date.now(),0,!1)),23,59,59,0,0)
-u=Date.now()
-u=A.i8(A.L(q,r).ao(A.L(q,r).E(new A.Y(u,0,!1)),!1,!1)).CJ(0,-1)
-u.a===$&&A.a()
-u=u.w
-u===$&&A.a()
-u=A.fh(u,r,r,r,r,r,r,r,r,r)
-A.a0(0,1,1,0,0,0,0,0)
-A.a0(0,1,1,0,0,0,0,0)
-A.ZS()
-t=$.x().a.U
-s=$.aY().x1$.a.gaY()
-t=t.b.n(0,s)?"fromBeginOfBusiness":"fromBeginOfWorker"
-s=Date.now()
-s=A.L(q,r).ao(A.L(q,r).E(new A.Y(s,0,!1)),!1,!1)
-A.a0(0,1,1,0,0,0,0,0)
-A.a0(0,1,1,0,0,0,0,0)
-A.ZS()
-return A.b([new A.uu("last7Days",new A.d9(o,p,r),!0,r),new A.uu("last30Days",new A.d9(w,x,r),!0,r),new A.uu("lastYear",new A.d9(u,v,r),!0,r),new A.uu(t,new A.d9(d,s,r),!0,r)],y.d)}}
-A=c[0]
-B=a.updateHolder(c[672],B)
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
+aoB(d,e){var y=B.d("deletingProgress",null,null,!1)
+y=B.a1(y,"DONE",""+d)
+return B.a1(y,"TOTAL",""+e)},
+auR(d,e){return B.ac(0,0,0,0,0,20+(e<=0?1:C.m.fc(e/d))*12)},
+aqu(d){return new A.eJ4(d)},
+eJ4:function eJ4(d){this.a=d}}
+B=c[0]
+C=c[2]
+A=a.updateHolder(c[799],A)
 var z=a.updateTypes([])
-var y={d:A.t("z<uu>")}};
-(a=>{a["iQPLblTQFD+jSyjM9fd1pKlw9HE="]=a.current})($__dart_deferred_initializers__);
+A.eJ4.prototype={
+$2(d,e){var y,x=this.a
+if(x==null)x=null
+else{y=A.aoB(d,e)
+x.c.sl(0,y)
+x=y}return x},
+$S:138};(function inheritance(){var y=a.inherit
+y(A.eJ4,B.bi)})()};
+(a=>{a["XpXicXbyligKyrdrfctifxrBOqM="]=a.current})($__dart_deferred_initializers__);

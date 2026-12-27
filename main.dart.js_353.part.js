@@ -1,7 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={alv:function alv(d){this.a=d}}
 A=c[0]
-B=c[911]
-C=c[885]
-var z=a.updateTypes([]);(function constants(){C.ahc=new A.dw(B.AN,null)})()};
-(a=>{a["MvXy/OCiBop/qhm6bK2qxVW4i+o="]=a.current})($__dart_deferred_initializers__);
+B=a.updateHolder(c[772],B)
+B.alv.prototype={
+k(d){var y=null
+return A.u(A.d("thisIsTheFinalPriceWithVat",y,y,!0),y,!1,!1,y,!1,y,!1,y,!1,!0,!1,!1,0.9,y,!1,!1,!1,13,y,y,!1,"")}}
+var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
+y(B.alv,A.o)})()
+A.av(b.typeUniverse,JSON.parse('{"alv":{"o":[],"e":[]}}'))};
+(a=>{a["GouT/BsrdjFYCx35TDU53qCh9Aw="]=a.current})($__dart_deferred_initializers__);

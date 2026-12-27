@@ -1,10 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-bZA(d){var y,x=d.clo($.cO().c)
-if(x==null){x=A.d("whatsappAiBotPackageCallsName",null,null,!1)
-y=A.lR("#,##0",null).E(d.b)
-x=A.a1(x,"CALLS",y)}return x}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=a.updateHolder(c[742],B)
-var z=a.updateTypes([])};
-(a=>{a["PlCHlGXRY9KeCUW3MKg0K7cfl5I="]=a.current})($__dart_deferred_initializers__);
+B=c[907]
+var z=a.updateTypes([]);(function constants(){B.n9=new A.D(13,0,13,0)})()};
+(a=>{a["Ity1eBb4qXUcceyfjsw8IW1lZ9I="]=a.current})($__dart_deferred_initializers__);
